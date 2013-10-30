@@ -1,7 +1,5 @@
 # Configuration
-
-__TODO__:  Presentation
-  
+ 
 ## Say git who you are
 First thing first, you need to tell git who you are. 
 But you only need to do this _once_, so that it remembers 
