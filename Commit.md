@@ -25,7 +25,7 @@ In the above example, the commit referenced by HEAD contains 2 files `README.md`
 
 ## List the files modified in a commit
 
-`git diff-tree --no-commit-id --name-only -r  <commit-ish>̀  
+`git diff-tree --no-commit-id --name-only -r  <commit-ish>`
 
 ```
 git diff-tree --no-commit-id --name-only -r  HEAD
