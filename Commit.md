@@ -13,7 +13,6 @@ and [Revisions Selection in the Pro-Git book](http://git-scm.com/book/en/Git-Too
 ## Convert a Ref-name into a SHA1, back and forth
 
 To get the SHA1 that corresponds to a ref-name like _master_.
-You can also use this to get the SHA1 of a tag.
 
 ```Shell
 # Convert ref-name ==> SHA1
@@ -22,6 +21,7 @@ You can also use this to get the SHA1 of a tag.
 git rev-parse master
 43dc2f87931f720f348c9a6ab4c67aa825afac18
 ```
+You can also use this to get the SHA1 of a tag.
 
 To get the list of ref-names that correspond to a SHA1:
 ```Shell
