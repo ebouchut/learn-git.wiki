@@ -1,6 +1,8 @@
 # Configuration
+
  
 ## Say git who you are
+
 First thing first, you need to tell git who you are. 
 But you only need to do this _once_, so that it remembers 
 and uses this afterwards anytime it needs your name and email,
@@ -11,13 +13,29 @@ like for instance when you commit.
 
 
 ## Colour
+
 Switching to colour mode really pays off when you are staring at the output 
 of git status all day long.
 
     git config --global color.ui true
 
 
+## Merge Tool
+
+Configure git to use your preferred merge tool, which is `meld` in my case:
+
+```Shell
+git config --global  merge.tool meld
+```
+
+Later on when a conflict arises, ask git to launch your merge tool to resolve the conflict like so:
+```Shell
+git mergetool
+```
+
+
 ## More
+
 To read more about git's configuration:
 
 * [Pro Git][progit_config]
