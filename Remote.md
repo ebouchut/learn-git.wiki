@@ -24,7 +24,7 @@ git config  --local --get-regex remote.origin.\*
   remote.origin.pushurl ssh://git@bitbucket.org/ebouchut/learning-git.git
 ```
 
-Now here is what happens when I do a git push. I ask git to be a bit verbose `-v` so that it mention where it is pushing to.
+Now here is what happens when I do a git push. I ask git to be a bit verbose `-v` so that it mentions where it is pushing to.
 ```shell
 git push -v
   Pushing to git@github.com:ebouchut/learning-git.git
