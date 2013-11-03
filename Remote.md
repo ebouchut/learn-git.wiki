@@ -1,4 +1,4 @@
-## Push to 2 remotes
+## Pushing to 2 remotes
 
 Say I clone a repository from github.
 ```shell
