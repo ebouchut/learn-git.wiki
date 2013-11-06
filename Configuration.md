@@ -1,5 +1,3 @@
-# Configuration
-
  
 ## Say git who you are
 
