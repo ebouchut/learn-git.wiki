@@ -47,7 +47,7 @@ Say you are on `master` and merge in the feature branch `my_branch`, like so:
 git checkout master
 git merge --no-ff my_branch
 ```
-The commit at the tip of the master branch is a merge commit saying _"Merge branch my_branch into master"_. 
+The commit at the tip of the master branch is a merge commit saying "Merge branch my_branch into master".
 
 You now want to push your changes upstream (ie. push master up to origin/master).
 But `origin/master` has moved since the last time you pulled it off.
@@ -69,3 +69,4 @@ git rebase -p origin/master
 
 As far as I know, there is no shorter way to do this.
 
+[Source](http://notes.envato.com/developers/rebasing-merge-commits-in-git/)
