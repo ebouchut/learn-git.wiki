@@ -38,3 +38,34 @@ git branch my-branch
 ```shell
 git reset --hard a123456
 ```
+
+## Keeping merge commits when doing a git pull --rebase
+
+Say you are on `master` and merge in the feature branch `my_branch`, like so:
+
+```shell
+git checkout master
+git merge --no-ff my_branch
+```
+The commit at the tip of the master branch is a merge commit saying _"Merge branch my_branch into master"_. 
+
+You now want to push your changes upstream (ie. push master up to origin/master).
+But `origin/master` has moved since the last time you pulled it off.
+To be able to push, you first need to pull `origin/master`.
+
+But, if you do `git pull --rebase`, you will notice the merge commit(s) gets removed.
+This default behaviour is a bit annoying at first, here is the workaround to keep the merge commits.
+
+Instead of `git pull --rebase` you need to do this 2 steps process:
+
+1. fetch (origin/master)
+2. rebase master (against origin/master) using the magic incantation `-p` asking git to preserve the merge commit(s)
+
+```shell
+# git checkout master
+git fetch
+git rebase -p origin/master
+```
+
+As far as I know, there is no shorter way to do this.
+
