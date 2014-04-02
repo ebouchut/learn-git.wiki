@@ -22,6 +22,43 @@ Please note the colon `:` preceding the name of the branch.
 The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it.
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
+When a remote branch that you previously pulled off, has been removed, your local remote cache contains a stale reference to a branch no longer exists on the remote. 
+To clean things up, use this:
+```shell
+git remote prune origin
+```
+
+
+## Renaming a Local Branch
+
+To rename the local branch `old` to `new`, proceed as follows:
+```shell
+git branch -m old new
+```
+
+
+## Renaming both a Local and Remote Branch
+
+Say you want to rename the branch `old` to `new`.
+This branch also exists on the remote repository named `origin`.
+
+* Rename the local branch (old -> new)
+```shell
+git branch -m old new
+```
+
+* Delete the remote branch (old)
+```shell
+git push origin :old          # if git version < 1.7.0
+git push origin --delete old  # if git version >= 1.7.0
+```
+No need to say that as this branch is public, this may cause problem if someone has cloned the repository and is working on this branch. Coordinate in advance with users working with this branch to reduce the impact"
+
+* Push the renamed branch (new)
+```shell
+git push -u origin new
+```
+
 
 ## Creating a Branch after the fact
 
