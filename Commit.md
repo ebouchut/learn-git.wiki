@@ -36,8 +36,24 @@ master
 ```
 
 
+## Show the content of a file at a given commit
 
-## List all the files in a commit
+Say you want to see what the file `foo/bar/joe` looks like at the commit `1825098`.
+```Shell
+git show 1825098:foo/bar/joe
+```
+
+
+## Retrieve the content of a file at a given commit
+
+Say you want to get the file `foo/bar/joe` at the commit `1825098`.
+```Shell
+git checkout 1825098 -- foo/bar/joe
+```
+This will overwrite the working copy of the file `foo/bar/joe` with what it looked like at commit `1825098`.
+
+
+## List all the files available at a given commit
 
 `git ls-tree --name-only -r  <commit-ish>`
 
