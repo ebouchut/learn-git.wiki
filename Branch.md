@@ -180,6 +180,14 @@ git branch --set-upstream-to=origin/my_branch my_branch
 git branch --set-upstream my_branch origin/my_branch
 ```
 
+## Listing Tracked Branches
+
+```shell
+git branch -lvv    # "lvv" as in  list verbose verbose
+```
+
+[Source](http://serverfault.com/questions/175052/how-to-tell-which-local-branch-is-tracking-which-remote-branch-in-git)
+
 
 ## Stop Tracking a Remote Branch
 
