@@ -1,9 +1,55 @@
+## Creating a Local Branch
+
+```shell
+git branch my_branch
+```
+
+
+## List the Local Branches
+## What is the current Branch?
+
+The below command list the local branches and gives you a hint about the branch you are currently sitting on. 
+```shell
+git branch
+ * master
+   my_branch
+```
+There are 2 local branches `master`and `my_branch`.
+The star next to `master` indicates it is the current branch.
+
+
+## List the Remote Branches
+
+```shell
+git branch -r
+  origin/batch-to-cassandra
+  origin/json-serialization-tests
+  origin/master
+```
+Each remote branch is prefixed with the remote name followed by a slash ('/').
+
+
+## Jumping on a Branch
+
+To change the current change and switch to the branch `my_branch`:
+
+```shell
+git checkout my_branch
+```
+
+
 ## Removing a Local Branch
 
 To remove a local branch (say my_branch) from my local git repository:
 
 ```shell
 git branch -d my_branch
+```
+
+Up until a local branch has been merged in somewhere else git refuses to remove it.
+If you are sure about what you are doing, you can ask git to force its removal it using the option capital `D`.
+```shell
+git branch -D my_branch
 ```
 
 
@@ -22,7 +68,10 @@ Please note the colon `:` preceding the name of the branch.
 The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it.
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
-When a remote branch that you previously pulled off, has been removed, your local remote cache contains a stale reference to a branch no longer exists on the remote. 
+
+## Removing Stale Branches
+
+When a remote branch that you previously pulled off, has been removed from the remote repository, your local remote cache contains a stale reference to a branch no longer exists on the remote. 
 To clean things up, use this:
 ```shell
 git remote prune origin
@@ -75,6 +124,7 @@ git branch my-branch
 ```shell
 git reset --hard a123456
 ```
+
 
 ## Keeping merge commits when doing a git pull --rebase
 
