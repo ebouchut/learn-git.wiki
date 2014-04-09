@@ -109,6 +109,28 @@ As far as I know, there is no shorter way to do this.
 [Source](http://notes.envato.com/developers/rebasing-merge-commits-in-git/)
 
 
+## Tracking a Remote Branch
+
+Here is how to make the existing local branch `my_branch` to track the remote branch `origin/my_branch`,
+depending on the version of git you are using:
+
+* git version >= 1.8
+
+```shell
+# This is the shorter form
+git -u origin/my_branch my_branch
+
+# or the longer and more verbose form (which does the same thing)
+git branch --set-upstream-to=origin/my_branch my_branch
+```
+
+* git version >= 1.7.0 
+
+```shell
+git branch --set-upstream my_branch origin/my_branch
+```
+
+
 ## Stop Tracking a Remote Branch
 
 Assuming you want to no longer track the branch `my_branch` from the remote `origin`.
