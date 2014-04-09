@@ -107,3 +107,28 @@ git rebase -p origin/master
 As far as I know, there is no shorter way to do this.
 
 [Source](http://notes.envato.com/developers/rebasing-merge-commits-in-git/)
+
+
+## Stop Tracking a Remote Branch
+
+Assuming you want to no longer track the branch `my_branch` from the remote `origin`.
+Here is how to do this depending on the version of git you are using.
+
+```shell
+# git version < 1.8
+
+git config --unset branch.my_branch.remote
+git config --unset branch.my_branch.merge
+```
+
+```shell
+# git version >= 1.8
+git branch --unset-upstream my_branch
+```
+
+You may also want to remove you local cache of the remote branch.
+This does *not* delete `my_branch` on the remote `origin`.
+```shell
+git branch -d -r origin/my_branch
+```
+
