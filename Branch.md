@@ -1,5 +1,4 @@
 
-
 ## Creating a Local Branch
 
 ```shell
