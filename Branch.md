@@ -1,5 +1,5 @@
 
-## Creating a Local Branch
+## [[Creating a Local Branch]]
 
 ```shell
 git branch my_branch
