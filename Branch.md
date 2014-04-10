@@ -126,6 +126,22 @@ git reset --hard a123456
 ```
 
 
+## Rebasing a Branch
+
+Say I want to rebase the branch `master` onto `my_branch`.
+
+```shell
+git checkout master
+git rebase my_branch
+
+# Equivalent to
+git rebase my_branch master
+```
+
+
+
+See: http://www.wei-wang.com/ExplainGitWithD3/#
+
 ## Keeping merge commits when doing a git pull --rebase
 
 Say you are on `master` and merge in the feature branch `my_branch`, like so:
