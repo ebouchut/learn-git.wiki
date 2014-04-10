@@ -184,7 +184,12 @@ git branch --set-upstream my_branch origin/my_branch
 
 ```shell
 git branch -lvv    # "lvv" as in  list verbose verbose
+
+* my_branch 479916b [origin/my_branch] Fix typo
+  master    6209803                    
 ```
+
+The branch `my_branch` is configured to track `origin/my_branch`.
 
 [Source](http://serverfault.com/questions/175052/how-to-tell-which-local-branch-is-tracking-which-remote-branch-in-git)
 
