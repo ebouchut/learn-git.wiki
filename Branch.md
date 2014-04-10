@@ -231,12 +231,18 @@ git clone git@github.com:user1/repo1.git
 
 cd repo1
 
-# Add user2/repo2 as remote
+# Add a remote named repo2 pointing to user2/repo2
 git remote add user2 https://github.com/user2/repo2.git
 
-# Populate the local cache of user2/repo2
+# Populate user2 the the local cache of the remote repository user2/repo2
 git fetch user2
 
-# Now comparing the branches
+
+# Comparing branches now.
+
+# Changes in branch2 that are not in branch1
 git log --oneline --decorate --graph origin/branch1..user2/branch2
+
+# Changes in branch1 that are not in branch2
+git log --oneline --decorate --graph origin/branch2..user2/branch1
 ```
