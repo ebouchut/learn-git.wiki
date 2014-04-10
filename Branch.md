@@ -217,3 +217,26 @@ This does *not* delete `my_branch` on the remote `origin`.
 git branch -d -r origin/my_branch
 ```
 
+## Comparing Branches across Repositories
+
+When you want to compare branches from different github repositories **none of the repository being a fork of the other**.
+I did not manage to find a way to do this using Github's UI.
+I needed to go back to git's CLI to do this and here is my recipe.
+
+Say I need to compare the differences between branch `branch1` from `user1/repo1` and `branch2`from `user2/repo2`.
+
+```shell
+# Clone the user1/repo1 (assuming we have write permission on this one)
+git clone git@github.com:user1/repo1.git
+
+cd repo1
+
+# Add user2/repo2 as remote
+git remote add user2 https://github.com/user2/repo2.git
+
+# Populate the local cache of user2/repo2
+git fetch user2
+
+# Now comparing the branches
+git log --oneline --decorate --graph origin/branch1..user2/branch2
+```
