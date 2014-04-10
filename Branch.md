@@ -1,6 +1,3 @@
-{:toc}
-
-
 ## Creating a Local Branch
 
 ```shell
