@@ -71,7 +71,7 @@ In the example above pushing nothing (no local branch) to the remote branch `my_
 
 ## Removing Stale Branches
 
-When a remote branch that you previously pulled off, has been removed from the remote repository, your local remote cache contains a stale reference to a branch no longer exists on the remote. 
+When a remote branch that you previously pulled off, has been removed from the remote repository (say `origin` in our example), your local remote cache contains a stale reference to a branch no longer exists on the remote. 
 To clean things up, use this:
 ```shell
 git remote prune origin
