@@ -1,3 +1,7 @@
+* auto-gen TOC:
+{:toc}
+
+
 ## Creating a Local Branch
 
 ```shell
