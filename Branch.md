@@ -1,4 +1,4 @@
-* {:toc}
+{:toc}
 
 
 ## Creating a Local Branch
