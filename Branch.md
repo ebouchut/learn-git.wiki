@@ -1,4 +1,3 @@
-
 ## Creating a Local Branch
 
 ```shell
@@ -169,7 +168,7 @@ depending on the version of git you are using:
 
 ```shell
 # This is the shorter form
-git -u origin/my_branch my_branch
+git branch -u origin/my_branch my_branch
 
 # or the longer and more verbose form (which does the same thing)
 git branch --set-upstream-to=origin/my_branch my_branch
