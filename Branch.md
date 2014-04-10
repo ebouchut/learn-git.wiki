@@ -1,5 +1,4 @@
-* auto-gen TOC:
-{:toc}
+* auto-gen TOC: {:toc}
 
 
 ## Creating a Local Branch
