@@ -131,13 +131,13 @@ git reset --hard a123456
 Say I want to rebase the branch `master` onto `my_branch`.
 
 ```shell
-git checkout master  # make sure you are on the branch you want to rebase
-git rebase my_branch # Where to rebase the current branch (master)?
+git checkout my_branch  # Jump on the branch you want to rebase onto
+git rebase master # rebase master onto the current branch (my_branch)
 ```
 
 There is another variant to do the same thing that works whatever the current branch.
 ```shell
-git rebase my_branch master
+git rebase --onto=my_branch  master 
 ```
 
 Sources:
