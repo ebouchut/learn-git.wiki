@@ -257,7 +257,6 @@ git remote add user2 https://github.com/user2/repo2.git
 # Populate user2 the the local cache of the remote repository user2/repo2
 git fetch user2
 
-
 # Comparing branches now.
 
 # Changes in branch2 that are not in branch1
@@ -266,3 +265,75 @@ git log --oneline --decorate --graph origin/branch1..user2/branch2
 # Changes in branch1 that are not in branch2
 git log --oneline --decorate --graph origin/branch2..user2/branch1
 ```
+
+## FAQ Error: "refname origin/XXX is ambiguous"
+
+You may end up with this error after attempting to create a local from a remote branch.
+However if you use the wrong syntax, `git branch  origin/my_branch` instead of `git branch my_branch origin/my_branch`. 
+
+```shell
+# We intend to create a local branch "my_branch" out of the remote "origin/my_branch"
+# But... we use the wrong syntax
+git branch origin/my_branch 
+```
+We end up with a local branch named `origin/my_branch`.
+
+From now on each time you interact with the remote (`git push`, `git pull`) you will should this error.
+Git finds a local branch named `origin/my_branch` which is an **ambiguous** name reference because of the remote branch named `origin/my_branch`.
+
+### What is happening here?
+
+I found 2 ways to find out what is the problem:
+
+* branch -lvv
+* git for-each-ref
+
+```shell
+git branch -lvv  # Output: branch_name SHA1 [tracked_remote_branch] latest_commit_message 
+
+* master           bf3d207 [origin/master] Add postgres support
+  origin/my_branch abc1234                 Fix Bug #12345
+```
+You can see the misnamed local branch `origin/my_branch` does **not** track a remote branch.
+
+
+```shell
+git for-each-ref  # Ouput: SHA1 type ref_name
+
+bf3d20793885415d89d70dcad55e561ccd0df417 commit	refs/heads/master
+abc123493885415d89d70dcad55e561ccd0df417 commit	refs/heads/origin/my_branch
+5ffc7c6c294baece6741eb3035e110d506c60397 commit	refs/remotes/origin/HEAD
+5ffc7c6c294baece6741eb3035e110d506c60397 commit	refs/remotes/origin/master
+aab15e599727918323b7fd7604df536cae316b2c commit	refs/remotes/origin/my_branch
+```
+
+My understanding is that the ref_name of a:
+
+* *local*  branch start with `refs/heads/`
+* *remote* branch (from the remote `origin`) start with `refs/remotes/origin`
+
+Most of the time we do not use the full ref name of a branch `ref/heads/master` but its shorter form `master`.
+This works as long as there is no ambiguity!
+
+The shortcut `origin/my_branch` is ambiguous here because it may refer to both full ref names `ref/heads/origin/my_branch` and `ref/remotes/origin/my_branch`.
+
+
+### Fix the problem
+
+I see two options:
+
+* You do not have modifications on this local branch, remove it and recreate it this time using the correct syntax, like so:
+
+```shell
+git branch -d origin/my_branch
+git branch my_branch origin/my_branch
+```
+
+* You have made modifications on this branch
+
+Rename the branch using its non ambiguous name (the long ref name: `ref/heads/origin/my_branch`)
+```shell
+git branch -m ref/heads/origin/my_branch  my_branch
+```
+
+
