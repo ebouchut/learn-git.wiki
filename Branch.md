@@ -131,24 +131,17 @@ git reset --hard a123456
 Say I want to rebase the branch `master` onto `my_branch`.
 
 ```shell
-git checkout master  # To make sure you are on the branch you want to rebase
-git rebase my_branch # Which branch you want to rebase the current branch (master) onto
-
-#  Fast forward my_branch
-git checkout my_branch
-git merge master
+git checkout master  # make sure you are on the branch you want to rebase
+git rebase my_branch # Where to rebase the current branch (master)?
 ```
 
-There is another variant to do the same thing. 
+There is another variant to do the same thing that works whatever the current branch.
 ```shell
-git rebase my_branch master  # works whatever branch you are on
-
-#  Fast forward my_branch
-git checkout my_branch
-git merge master
+git rebase my_branch master
 ```
 
 Sources:
+* [Atlassian Rewriting History](https://www.atlassian.com/fr/git/tutorial/rewriting-git-history#!rebase)
 * [Pro-Git](http://git-scm.com/book/en/Git-Branching-Rebasing)
 * [Visual demonstration of what a git rebase does](http://www.wei-wang.com/ExplainGitWithD3/#)  (click git rebase)
 
