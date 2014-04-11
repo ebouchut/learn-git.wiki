@@ -283,7 +283,7 @@ Git finds a local branch named `origin/my_branch` which is an **ambiguous** name
 
 ### What is happening here?
 
-I found 2 ways to find out what is the problem:
+I found 2 ways to find to spot the problem:
 
 * branch -lvv
 * git for-each-ref
@@ -309,8 +309,8 @@ aab15e599727918323b7fd7604df536cae316b2c commit	refs/remotes/origin/my_branch
 
 My understanding is that the ref_name of a:
 
-* *local*  branch start with `refs/heads/`
-* *remote* branch (from the remote `origin`) start with `refs/remotes/origin`
+* *local*  branch starts with `refs/heads/`
+* *remote* branch (from the remote `origin`) starts with `refs/remotes/origin`
 
 Most of the time we do not use the full ref name of a branch `ref/heads/master` but its shorter form `master`.
 This works as long as there is no ambiguity!
