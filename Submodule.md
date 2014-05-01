@@ -1,4 +1,3 @@
-
 ## Updating a submodule (git version >= 1.8.2)
 
 Here is how to update the existing git submodule located in `source/css/pygments-css`.
@@ -19,6 +18,7 @@ git submodule
   232c5d1112e05011ccd97e6172ea2d23ec0f2440 source/css/pygments-css (heads/master)
 ```
 
+
 * Go to the module directory
 ```shell
 cd source/css/pygments-css
@@ -29,6 +29,7 @@ git remote -v
   origin	git@github.com:ebouchut/pygments-css.git (fetch)
   origin	git@github.com:ebouchut/pygments-css.git (push) 
 ```
+
 * Pull the latest modifications from the branch (`master` in my case)
 ```shell
 git pull origin master
@@ -60,15 +61,19 @@ git pull origin master
  zenburn.css  |   2 +-
    21 files changed, 1118 insertions(+), 1118 deletions(-)
 ```
+
 * Go to the main project (the one containing the submodule)
 ```shell
 cd ../../..           # Back to the main project
 ```
-* Commit and push the updated submodule
+
+* Commit the updated submodule
 ```shell
 git add source/css/pygments-css   # Add the updated module
 git commit -m "Update submodule pygments-css to the latest version"
-
+```
+* Push upstream
+```shell
 git push
 ```
 
