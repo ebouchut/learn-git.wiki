@@ -8,7 +8,7 @@ I forgot to use hub's `-p` option to make a private (ie. read-write) copy.
 ```shell
 git clone -p ebouchut/pygments-css # <=> git clone git@github.com:ebouchut/pygments-css.git
 ``` 
-I therefore ended up with a read only remote with the `git` scheme (`git://github.com/ebouchut/pygments-css.git`) instead of the `ssh` one (`git@github.com:ebouchut/pygments-css.git`) which is read-write. 
+I therefore ended up with a read only remote using the `git` scheme (`git://github.com/ebouchut/pygments-css.git`) instead of the `ssh` one (`git@github.com:ebouchut/pygments-css.git`) which is read-write. 
 ```shell
 git remote -v
   origin	git://github.com/ebouchut/pygments-css.git (fetch)
