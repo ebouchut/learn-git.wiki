@@ -1,3 +1,38 @@
+## Changing the URL of a remote
+
+I recently cloned one of my github repository with hub using the wrong URL.
+```shell
+git clone ebouchut/pygments-css
+```
+I forgot to use hub's `-p` option to make a private (ie. read-write) copy.
+In case you do not yet know [hub](https://github.com/github/hub) and are using github. 
+It is in my opinion a must have because it adds many useful subcommands to git to perform github operations like creating, cloning, forking, browsing a repository, making pull request, pushing to multiple remotes... 
+I therefore ended up with a read only remote with the `git` scheme (`git://github.com/ebouchut/pygments-css.git`) instead of the `ssh` one (`git@github.com:ebouchut/pygments-css.git`) which is read-write. 
+```shell
+git remote -v
+  origin	git://github.com/ebouchut/pygments-css.git (fetch)
+  origin	git://github.com/ebouchut/pygments-css.git (push)
+```
+But I only figured it out when git refused to `push`.
+```shell
+git push
+
+  fatal: remote error:
+    You can't push to git://github.com/ebouchut/pygments-css.git
+    Use https://github.com/ebouchut/pygments-css.git
+```
+
+The fix consists in changing the remote URL of the remote `origin`, like so:
+```shell
+git remote set-url origin git@github.com:ebouchut/pygments-css.git
+```
+I now have the correct read-write ssh remote URL.
+```shell
+git remote -v
+  origin	git@github.com:ebouchut/pygments-css.git (fetch)
+  origin	git@github.com:ebouchut/pygments-css.git (push)
+```
+
 ## Pushing to 2 remotes
 
 Say I clone a repository from github.
