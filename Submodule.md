@@ -1,4 +1,4 @@
-## Update a Submodule (git before version 1.8.2)
+## Update a Submodule (git version <= 1.8.2)
 
 Here is how to update the git submodule `source/css/pygments-css`.
 ```shell
@@ -16,7 +16,7 @@ git remote -v
   origin	git@github.com:ebouchut/pygments-css.git (fetch)
   origin	git@github.com:ebouchut/pygments-css.git (push) 
 ```
-* Pull the latest modifications from the branch (`master`in my case)
+* Pull the latest modifications from the branch (`master` in my case)
 ```shell
 git pull origin master
 
@@ -48,7 +48,7 @@ git pull origin master
    21 files changed, 1118 insertions(+), 1118 deletions(-)
 ```
 * Go to the main project (the one containing the submodule)
-``shell
+```shell
 cd ../../..           # Back to the main project
 ```
 * Commit and push the updated submodule
@@ -60,3 +60,12 @@ git push
 ```
 
 [Source](http://stackoverflow.com/questions/5828324/update-git-submodule/5828561#5828561)
+
+
+## Updating a submodule (git version >= 1.8.2)
+
+```shell
+git submodule update --remote --merge source/css/pygments-css
+```
+
+To update all the submodules in a row, do not specify any module name.
