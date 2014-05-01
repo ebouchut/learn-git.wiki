@@ -37,7 +37,7 @@ git remote -v
 In case you do not yet know [hub](https://github.com/github/hub) and are using github daily, I encourage you to give it a try. I find it is a must have because it adds many useful git subcommands to  create, clone (the command I used above), fork, browse a github repository, make github pull requests, push to multiple github remotes...
 
 
-## Pushing to 2 remotes
+## Pushing to 2 remotes (using git)
 
 Say I clone a repository from github.
 ```shell
@@ -52,7 +52,10 @@ git set-url --add --push origin git@github.com/ebouchut/learning-git.git
 git set-url --add --push origin git@bitbucket.org/ebouchut/learning-git.git
 ```
 
-This adds 2 push urls `remote.origin.pushurl` , the first one for github (`git@github.com:ebouchut/learning-git.git`) the second one for bitbucket (`ssh://git@bitbucket.org/ebouchut/learning-git.git`).
+This adds 2 push URLs `remote.origin.pushurl`:
+* the first one for github: `git@github.com:ebouchut/learning-git.git`
+* the second one for bitbucket: `ssh://git@bitbucket.org/ebouchut/learning-git.git`.
+
 Adding a `remote.origin.pushurl` overrides the default `remote.origin.url` for the push action.
 
 ```shell
@@ -78,3 +81,31 @@ git push -v
     Everything up-to-date
 ```
 [Source](http://stackoverflow.com/questions/14290113/git-pushing-code-to-two-remotes/14290145#14290145)
+
+
+## Pushing to 2 remotes using hub
+
+First of make a private clone of your github repository.
+```shell
+git clone -p ebouchut/learning-git
+```
+You now have a remote named `origin` pointing to your repository on github.
+```shell
+git remote -v 
+  origin	git@github.com:ebouchut/learning-git.git (fetch)
+  origin	git@github.com:ebouchut/learning-git.git (push)
+```
+Then, add the other remote (bitbucket) in this case.
+```shell
+git remote add bitbucket ssh://git@bitbucket.org/ebouchut/learning-git.git
+```
+From now on, you can fetch and pull from the two repositories in one go like so:
+```shell
+git fetch origin,bitbucket
+#...
+# Hackety hack...
+# Commit
+#...
+git pull origin,bitbucket
+```
+Please note there is no space in between the names of the repositories.
