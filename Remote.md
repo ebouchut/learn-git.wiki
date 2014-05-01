@@ -5,13 +5,16 @@ I recently cloned one of my github repository with hub using the wrong URL.
 git clone ebouchut/pygments-css # <=> git clone git://github.com/ebouchut/pygments-css.git
 ``` 
 I forgot to use hub's `-p` option to make a private (ie. read-write) copy.
+```shell
+git clone -p ebouchut/pygments-css # <=> git clone git@github.com:ebouchut/pygments-css.git
+``` 
 I therefore ended up with a read only remote with the `git` scheme (`git://github.com/ebouchut/pygments-css.git`) instead of the `ssh` one (`git@github.com:ebouchut/pygments-css.git`) which is read-write. 
 ```shell
 git remote -v
   origin	git://github.com/ebouchut/pygments-css.git (fetch)
   origin	git://github.com/ebouchut/pygments-css.git (push)
 ```
-But I only figured it out when git refused to `push`.
+But I only figured it out when git refused to `push` because I was using the public git URL.
 ```shell
 git push
 
@@ -20,7 +23,7 @@ git push
     Use https://github.com/ebouchut/pygments-css.git
 ```
 
-The fix consists in changing the remote URL of the remote `origin`, like so:
+The fix consisted in changing the remote URL of the remote `origin`, like so:
 ```shell
 git remote set-url origin git@github.com:ebouchut/pygments-css.git
 ```
