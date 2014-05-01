@@ -1,6 +1,19 @@
+
+## Updating a submodule (git version >= 1.8.2)
+
+Here is how to update the existing git submodule located in `source/css/pygments-css`.
+```shell
+git submodule update --remote --merge source/css/pygments-css
+```
+
+To update all the submodules in a row, do not specify any module name.
+
+[Source](http://stackoverflow.com/a/21195182/386517)
+
+
 ## Update a Submodule (git version <= 1.8.2)
 
-Here is how to update the git submodule `source/css/pygments-css`.
+Here is how to update the existing git submodule located in `source/css/pygments-css`.
 ```shell
 git submodule  
   232c5d1112e05011ccd97e6172ea2d23ec0f2440 source/css/pygments-css (heads/master)
@@ -61,11 +74,3 @@ git push
 
 [Source](http://stackoverflow.com/questions/5828324/update-git-submodule/5828561#5828561)
 
-
-## Updating a submodule (git version >= 1.8.2)
-
-```shell
-git submodule update --remote --merge source/css/pygments-css
-```
-
-To update all the submodules in a row, do not specify any module name.
