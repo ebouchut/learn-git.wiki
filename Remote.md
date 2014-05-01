@@ -2,11 +2,9 @@
 
 I recently cloned one of my github repository with hub using the wrong URL.
 ```shell
-git clone ebouchut/pygments-css
-```
+git clone ebouchut/pygments-css # <=> git clone git://github.com/ebouchut/pygments-css.git
+``` 
 I forgot to use hub's `-p` option to make a private (ie. read-write) copy.
-In case you do not yet know [hub](https://github.com/github/hub) and are using github. 
-It is in my opinion a must have because it adds many useful subcommands to git to perform github operations like creating, cloning, forking, browsing a repository, making pull request, pushing to multiple remotes... 
 I therefore ended up with a read only remote with the `git` scheme (`git://github.com/ebouchut/pygments-css.git`) instead of the `ssh` one (`git@github.com:ebouchut/pygments-css.git`) which is read-write. 
 ```shell
 git remote -v
@@ -32,6 +30,9 @@ git remote -v
   origin	git@github.com:ebouchut/pygments-css.git (fetch)
   origin	git@github.com:ebouchut/pygments-css.git (push)
 ```
+
+In case you do not yet know [hub](https://github.com/github/hub) and are using github daily, I encourage you to give it a try. I find it is a must have because it adds many useful git subcommands to  create, clone (the command I used above), fork, browse a github repository, make github pull requests, push to multiple github remotes...
+
 
 ## Pushing to 2 remotes
 
