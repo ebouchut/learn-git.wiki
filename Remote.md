@@ -108,4 +108,4 @@ git fetch origin,bitbucket
 #...
 git pull origin,bitbucket
 ```
-Please note there is no space in between the names of the repositories.
+Please note there is no space in between the name of the repositories and the comma.
