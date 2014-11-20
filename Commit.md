@@ -78,6 +78,7 @@ README.md
 Here the only file modified in the commit referenced by HEAD is `README.md`.
 
 ## Revert to a given commit
+
 I want to restore the working tree to the state it was in at commit `1234567` because what I have done after this commit is either buggy or does not work.
 I however do not want to rewrite the history by removing commits (`1661fc2` and `59e2e45`) because I already have pushed them upstream.
 `git revert` will undo the modifications up to but not including commit `1234567`.
@@ -103,4 +104,8 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 git commit -m "Revert to 1234567"
 ```
 
+## Change the author of the last commit
 
+```
+git commit --amend --author "Luke Skywalker <luke@tatoine.org>" 
+```
