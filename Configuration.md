@@ -32,6 +32,15 @@ git mergetool
 ```
 
 
+## Disable fast-forward during merges
+
+You should do this once in your repository to preserve the entire commit history and properly track file changes when you merge.
+
+```Shell
+git config --add merge.ff false
+```
+
+
 ## More
 
 To read more about git's configuration:
