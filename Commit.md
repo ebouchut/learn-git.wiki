@@ -75,6 +75,17 @@ git diff-tree --no-commit-id --name-only -r  HEAD
 
 README.md
 ```
+
+```
+git log --name-only -1 HEAD
+commit 36718c78caf9247c7dfb81a3844fa2c781bdee17                                                     
+Author: Eric Bouchut <eric@example.com>
+Date:   Mon Jan 26 22:19:49 2015 -0500
+
+    Updated README
+
+README.md
+```
 Here the only file modified in the commit referenced by HEAD is `README.md`.
 
 ## Revert to a given commit
