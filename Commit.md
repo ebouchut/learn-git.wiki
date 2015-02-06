@@ -1,7 +1,7 @@
 # Commit
 
 In this section 
-* **`<commit-ish>`** denotes any revision that refers to a commit.
+* **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
 ## How to refer to a commit
