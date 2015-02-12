@@ -69,10 +69,35 @@ The colon acts as a separator in between the name of the local branch to push an
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
 
-## Removing Stale Branches
+## Stale Branches
 
-When a remote branch that you previously pulled off, has been removed from the remote repository (say `origin` in our example), your local remote cache contains a stale reference to a branch no longer exists on the remote. 
-To clean things up, use this:
+When a remote branch that you previously pulled off, has been removed from the remote repository (say `origin` in this example), your local remote cache contains a stale reference to a branch that no longer exists on the remote. 
+
+### Listing Stale Branches
+
+The branches `patch-2` and `1.1.2` are stale because they no longer exist on the remote `origin`.
+```shell
+git remote show origin
+
+* remote origin
+  Fetch URL: git://github.com/ebouchut/rickshaw_rails.git
+  Push  URL: git://github.com/ebouchut/rickshaw_rails.git
+  HEAD branch: master
+  Remote branches:
+    master                      tracked
+    patch-1                     tracked
+    refs/remotes/origin/1.1.2   stale (use 'git remote prune' to remove)
+    refs/remotes/origin/patch-2 stale (use 'git remote prune' to remove)
+    typo-fix                    tracked
+  Local branch configured for 'git pull':
+    master merges with remote master
+  Local ref configured for 'git push':
+    master pushes to master (up to date)
+```
+
+### Removing Stale Branches
+
+To clean things up and remove all (local) stale branches for the remote `origin`, use this:
 ```shell
 git remote prune origin
 ```
