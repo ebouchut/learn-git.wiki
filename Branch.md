@@ -47,7 +47,7 @@ git branch -d my_branch
 ```
 
 Up until a local branch has been merged in somewhere else git refuses to remove it.
-If you are sure about what you are doing, you can ask git to force its removal it using the option capital `D`.
+If you are sure about what you are doing, you can ask git to force its removal using the option capital `D`.
 ```shell
 git branch -D my_branch
 ```
