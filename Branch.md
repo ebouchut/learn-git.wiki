@@ -31,7 +31,7 @@ Each remote branch is prefixed with the remote name followed by a slash ('/').
 
 ## Jumping on a Branch
 
-To change the current change and switch to the branch `my_branch`:
+To change the current branch and switch to the branch `my_branch`:
 
 ```shell
 git checkout my_branch
