@@ -259,7 +259,7 @@ git config --unset branch.my_branch.merge
 git branch --unset-upstream my_branch
 ```
 
-You may also want to remove you local cache of the remote branch.
+You may also want to remove your local cache of the remote branch.
 This does *not* delete `my_branch` on the remote `origin`.
 ```shell
 git branch -d -r origin/my_branch
