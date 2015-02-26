@@ -58,11 +58,11 @@ git branch -D my_branch
 To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
 
 ```shell
-git push --delete origin my_branch
+git push --delete origin my_branch  # if git version >= 1.7.0
 ```
-If you are using an old version of git and the previous command did not work saying the `--delete` option is not supported, use the following command instead.
+If you are using git version < 1.7.0, then the previous command should not have worked saying the `--delete` option is not supported, use the following command instead.
 ```shell
-git push origin :my_branch
+git push origin :my_branch  # if git version < 1.7.0
 ```
 Please note the colon `:` preceding the name of the branch. 
 The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it.
