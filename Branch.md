@@ -116,7 +116,7 @@ git branch -m old new
 Say you want to rename the branch `old` to `new`.
 This branch also exists on the remote repository named `origin`.
 
-* Rename the local branch (old -> new)
+* Rename the local branch (old ➞ new)
 ```shell
 git branch -m old new
 ```
