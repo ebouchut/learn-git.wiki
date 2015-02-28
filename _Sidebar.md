@@ -1,6 +1,7 @@
 * [[Configuration]]
+* [[Encoding]]
 * [[Commit]]
 * [[Branch]]
 * [[Remote]]
-* [[Encoding]]
+* [[Submodule]]
 
