@@ -40,6 +40,9 @@ You should do this once in your repository to preserve the entire commit history
 git config --add merge.ff false
 ```
 
+## Ignoring Files and Folders
+
+[[Read More|Ignoring Files and Folders]]
 
 ## More
 
