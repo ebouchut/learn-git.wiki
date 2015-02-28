@@ -1,6 +1,6 @@
 * [[Configuration]]
   * [[Ignoring Files and Folders]]
-* [[Encoding]]
+  * [[Encoding]]
 * [[Commit]]
 * [[Branch]]
 * [[Remote]]
