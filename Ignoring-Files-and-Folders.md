@@ -8,4 +8,4 @@ Edit the file:
 
 * `.gitignore`  to ignore files in your local repository **and** in any clone of your repository.
   (This file contains files ignored by default for anyone cloning (or pulling from) this repository)
-
+  `.gitignore` is under version control and shared by anyone using the repository.
