@@ -48,8 +48,8 @@ Every time I ask git to push to the remote _origin_, I want git to push to 2 rep
 
 Here is how to do this:
 ```shell
-git set-url --add --push origin git@github.com/ebouchut/learning-git.git
-git set-url --add --push origin git@bitbucket.org/ebouchut/learning-git.git
+git remote set-url --add --push origin git@github.com/ebouchut/learning-git.git
+git remote set-url --add --push origin git@bitbucket.org/ebouchut/learning-git.git
 ```
 
 This adds 2 push URLs `remote.origin.pushurl`:
