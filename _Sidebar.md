@@ -1,5 +1,5 @@
 * [[Configuration]]
-** [[Ignoring Files and Folders]]
+  * [[Ignoring Files and Folders]]
 * [[Encoding]]
 * [[Commit]]
 * [[Branch]]
