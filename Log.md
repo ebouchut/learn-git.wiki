@@ -1,5 +1,3 @@
-# Log
-
 
 ## List files in the repository 
 
