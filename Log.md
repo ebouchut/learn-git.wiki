@@ -5,7 +5,7 @@
 
 ###List files in the repository for the current branch
 
-```shell
+```Shell
 git ls-files  
 
 #  git ls-files -r HEAD --name-only   # a more verbose alternative
@@ -15,8 +15,8 @@ git ls-files
 
 List the files in the repository for the branch `my_branch`.
 
-```shell
-#  git ls-files -r my_branch --name-only 
+```Shell
+git ls-files -r my_branch --name-only 
 ```
 
 Source: http://superuser.com/a/429694/67956
