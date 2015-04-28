@@ -25,6 +25,13 @@ git tag inception 1337
 
 Tags are not pushed to remotes by default when doing `git push`.
 
+Delete a local tag
+-------------------
+Here is how to remove the local tag `inception`.
+```shell
+git tag -d inception
+```
+
 Pushing all tags to a remote
 -----------------------------
 
@@ -40,7 +47,7 @@ Here is how to push all local tags to the remote ` origin`.
 git push --tags origin
 ```
 
-Remove a remote tag
+Delete a remote tag
 -------------------
 Here is how to remove the tag `inception` from the remote ` origin`.
 ```shell
