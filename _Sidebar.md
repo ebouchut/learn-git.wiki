@@ -5,5 +5,6 @@
 * [[Log]]
 * [[Branch]]
 * [[Remote]]
+* [[Tags]]
 * [[Submodule]]
 
