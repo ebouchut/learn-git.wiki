@@ -23,7 +23,7 @@ Here is how to create a tag named `inception` to make it reference the commit wi
 git tag inception 1337
 ```
 
-Tags are not pushed to remotes by default when doing `git push`.
+Local tags are not pushed to remotes by default when doing `git push`.
 
 Delete a local tag
 -------------------
@@ -34,7 +34,6 @@ git tag -d inception
 
 Pushing all tags to a remote
 -----------------------------
-
 Here is how to push all local tags to the remote ` origin`.
 ```shell
 git push --tags origin
