@@ -18,18 +18,24 @@ git tag
 Create a tag
 ------------
 Here is how to create a tag named `inception` to make it reference the commit with the SHA1 `1337`.
-
 ```shell
 git tag -a inception 1337
 ```
+When using the `-a` option, the tag contains the creation date, creator name and e-mail.
 
-Local tags are not pushed to remotes by default when doing `git push`.
+Local **tags are not pushed by default** to remote repositories  when doing `git push`.
 
 Delete a local tag
 -------------------
 Here is how to remove the local tag `inception`.
 ```shell
 git tag -d inception
+```
+Push a single tag to a remote
+-----------------------------
+Here is how to push the local tag named `inception` to the remote ` origin`.
+```shell
+git push origin inception
 ```
 
 Pushing all tags to a remote
@@ -38,13 +44,7 @@ Here is how to push all local tags to the remote ` origin`.
 ```shell
 git push --tags origin
 ```
-
-Push a single tag to a remote
------------------------------
-Here is how to push all local tags to the remote ` origin`.
-```shell
-git push --tags origin
-```
+You should not push all your local tags to remote repository, but pick only specific tags.
 
 Delete a remote tag
 -------------------
