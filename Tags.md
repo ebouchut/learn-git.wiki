@@ -38,13 +38,23 @@ Here is how to push the local tag named `inception` to the remote ` origin`.
 git push origin inception
 ```
 
-Pushing all tags to a remote
------------------------------
+Push all tags to a remote
+--------------------------
 Here is how to push all local tags to the remote ` origin`.
 ```shell
 git push --tags origin
 ```
 You should not push all your local tags to remote repository, but pick only specific tags.
+
+Push both commits and related tags to a remote
+-----------------------------------------------
+Since git 1.8.3+, you can use the option `--follow-tags`  to push both commits from a branch and only tags that are annotated and related to these commits.
+```ruby
+git push --follow-tags  origin  my_branch
+```
+This pushes to the remote `origin` both:
+* the commits of the branch `my_branch`
+* only the annotated tags related to pushed commits from the branch `my_branch`
 
 Delete a remote tag
 -------------------
