@@ -20,7 +20,7 @@ Create a tag
 Here is how to create a tag named `inception` to make it reference the commit with the SHA1 `1337`.
 
 ```shell
-git tag inception 1337
+git tag -a inception 1337
 ```
 
 Local tags are not pushed to remotes by default when doing `git push`.
