@@ -18,7 +18,7 @@ git tag
 Create a tag
 ------------
 Here is how to create a tag named `inception` to make it reference the commit with the SHA1 `1337`.
-Depending on whether or not you want to track who created it use the `-a`option.
+Depending on whether or not you want to track who created it use the `-a` option.
 
 * Create a **anonymous** tags (no way to know who created it and when)
 ```shell
