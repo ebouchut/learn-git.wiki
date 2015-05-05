@@ -56,7 +56,7 @@ This pushes to the remote `origin` both:
 * the commits of the branch `my_branch`
 * only the annotated tags related to pushed commits from the branch `my_branch`
 
-In order to make this a default every time you push to a remote, without having to specify the option `--follow-tags`, set the global git configuration option `push.followTags` to `true, like so:
+In order to make this a default every time you push to a remote, without having to specify the option `--follow-tags`, set the global git configuration option `push.followTags` to `true`, like so:
 ```shell
 git config --global push.followTags true
 ```
