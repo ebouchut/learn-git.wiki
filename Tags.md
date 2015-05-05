@@ -48,13 +48,18 @@ You should not push all your local tags to remote repository, but pick only spec
 
 Push both commits and related tags to a remote
 -----------------------------------------------
-Since git 1.8.3+, you can use the option `--follow-tags`  to push both commits from a branch and only tags that are annotated and related to these commits.
-```ruby
+From git 1.8.3 onwards, you can use the option `--follow-tags`  to push both commits from a branch and only tags that are annotated and related to these commits.
+```shell
 git push --follow-tags  origin  my_branch
 ```
 This pushes to the remote `origin` both:
 * the commits of the branch `my_branch`
 * only the annotated tags related to pushed commits from the branch `my_branch`
+
+In order to make this a default every time you push to a remote, without having to specify the option `--follow-tags`, set the global git configuration option `push.followTags` to `true, like so:
+```shell
+git config --global push.followTags true
+```
 
 Delete a remote tag
 -------------------
