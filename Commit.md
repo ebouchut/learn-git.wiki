@@ -122,3 +122,14 @@ git commit -m "Revert to 1234567"
 ```
 git commit --amend --author "Luke Skywalker <luke@tatoine.org>" 
 ```
+
+## Search for a commit in the repository
+
+To determine if a Git repository contains a particular commit, use the following:
+```
+git branch -a --contains 123456   # replace 123456 with the SHA1 of the commit
+ 
+* search_query
+  remotes/origin/search_query
+```
+Here the branches search_query and origin/search_query contains the commit whose SHA1 is `123456`.
