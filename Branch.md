@@ -363,5 +363,54 @@ Rename the branch using its non ambiguous name (the long ref name: `ref/heads/or
 ```shell
 git branch -m ref/heads/origin/my_branch  my_branch
 ```
+## Keeping files aside
 
+Say you want to set aside your current work in order to fix a bug, or jump on another branch temporarily then come back to what you were doing later on.
+The stash git subcommand offers you  way to keep aside the files of the working area.
 
+In the example below, my repository is _dirty_. 
+There are two files that I'm currently working on `README.md` (tracked ie. under version control) and `Gemfile` (which is fresh new, not under version that is an untracked file). 
+
+```shell
+git status
+
+On branch master
+Your branch is up-to-date with 'origin/master'.
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	LICENSE.md
+```
+
+By default `git stash` only sets aside the *tracked* files like `README.md`, but not the files that have never been committed yet like `LICENSE.md`.
+```shell
+git stash
+
+git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	LICENSE.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+
+If instead I want to stash both tracked and untracked files, that is all my current work in progress (both `README.md` and `LICENSE.md`) I need to use the `-u` flag, like so:
+```shell
+$ git stash -u
+
+$ git status
+
+On branch master
+Your branch is up-to-date with 'origin/master'.
+nothing to commit, working directory clean
+```
+Long story short, use `-u` not to forget to stash untracked files.
