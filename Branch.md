@@ -369,7 +369,7 @@ Say you want to set aside your current work in order to fix a bug, or jump on an
 The stash git subcommand offers you  way to keep aside the files of the working area.
 
 In the example below, my repository is _dirty_. 
-There are two files that I'm currently working on `README.md` (tracked ie. under version control) and `Gemfile` (which is fresh new, not under version that is an untracked file). 
+There are two files that I'm currently working on `README.md` (tracked ie. under version control) and `LICENSE.md` (which is fresh new, not under version that is an untracked file). 
 
 ```shell
 git status
