@@ -8,7 +8,8 @@ To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
 Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
 Typing `:q!<CR>` will not prevent the commit from being done.
-You can instead type `:cquit!<CR>` which will exit without saving the current file but with an error code.
+You can instead type `:cquit!<CR>` which will exit vim without saving the current file with an error code.
+Git will then figure out vim _failed_ and cancel the commit.
 
 ```sh
 git commit
