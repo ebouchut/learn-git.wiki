@@ -4,6 +4,20 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
+## Cancel the current while editing the commit message in vim
+
+Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
+Typing `:q!<CR>` will not prevent the commit from being done.
+You can instead type `:cquit!<CR>` which will exit without saving the current file but with an error code.
+
+```sh
+git commit
+# You are now in vim typing your commit message 
+# and figure out you would like to prevent the commit from being made
+# Type this:
+
+:cquit!<CR>
+```
 ## How to refer to a commit
 
 See [girevisions(7)](https://www.kernel.org/pub/software/scm/git/docs/gitrevisions.html) 
