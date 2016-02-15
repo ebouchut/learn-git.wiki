@@ -4,7 +4,7 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
-## Cancel the current while editing the commit message in vim
+## Cancel the current commit while editing the commit message in vim
 
 Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
 Typing `:q!<CR>` will not prevent the commit from being done.
