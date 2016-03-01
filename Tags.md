@@ -83,3 +83,10 @@ git push origin :inception
 ```
 This basically says push noting (on the left side of the colon sign `:`) to the remote tag  named `inception` (on the right side of the colon sign (`:` ).
 
+
+Show the tag message
+--------------------
+List the tags along with the associated message (the first 99 lines)
+```shell
+git tag -n99  
+```
