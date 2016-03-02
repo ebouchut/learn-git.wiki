@@ -40,6 +40,15 @@ You should do this once in your repository to preserve the entire commit history
 git config --add merge.ff false
 ```
 
+## Rebase by default when doing git pull
+
+To prevent unnecessary merge commits when doing a `git pull`, you can either do `git pull --rebase` every time, or configure it once and for all like so.
+
+```Shell
+git config --global pull.rebase true
+```
+Remove `--global` if you only want this setting for the current repository.
+
 ## Ignoring Files and Folders
 
 [[Read More|Ignoring Files and Folders]]
