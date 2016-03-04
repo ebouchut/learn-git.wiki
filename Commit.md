@@ -90,7 +90,7 @@ To get the SHA1 that corresponds to a ref-name like _master_.
 
 ```Shell
 # Convert ref-name ==> SHA1
-# master ==> 43dc2f87931f720f348c9a6ab4c67aa825afac18
+# master ==> ?
 
 git rev-parse master
 43dc2f87931f720f348c9a6ab4c67aa825afac18
@@ -100,7 +100,7 @@ You can also use this to get the SHA1 of a tag.
 To get the list of ref-names that correspond to a SHA1:
 ```Shell
 # Convert SHA1 ==> ref-name(s)
-# 43dc2f87931f720f348c9a6ab4c67aa825afac18 ==> master
+# 43dc2f87931f720f348c9a6ab4c67aa825afac18 ==> ?
 
 git name-rev --name-only 43dc2f87931f720f348c9a6ab4c67aa825afac18
 master
