@@ -43,6 +43,7 @@ I then fix the author name and email of the very last commit, like so
 ```Shell
 git commit --amend --reset-author --no-edit
 ```
+The option `--amend` asks git to change the most recent commit, `--no-edit` left the commit message unchanged and `--reset-author` replaces the author user name and e-mail address with the one in the local git configuration, that is `Eric Bouchut <eric@corp.example.com>`.
 The above command basically does the same thing as:
 ```Shell
 git commit --amend --author "$(git config --local user.name) <$(git config --local user.email)>"
