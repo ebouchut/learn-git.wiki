@@ -166,29 +166,29 @@ Here the only file modified in the commit referenced by HEAD is `README.md`.
 
 ## Revert to a given commit
 
-I want to restore the working tree to the state it was in at commit `1234567` because what I have done after this commit is either buggy or does not work.
+I want to restore the working tree to the state it was in at commit `1234560` because what I have done after this commit is either buggy or does not work.
 I however do not want to rewrite the history by removing commits (`1661fc2` and `59e2e45`) because I already have pushed them upstream.
-`git revert` will undo the modifications up to but not including commit `1234567`.
+`git revert` will undo the modifications up to but not including commit `1234560`.
 
 ```
 git log --oneline --decorate
   1661fc2 (HEAD, master) New layout engine
   59e2e45 Tweak settings panel
-  1234567 Finalized UI
+  1234560 Finalized UI
   ...
   3e06842 First commit
 ```
 
 * Ensure you working tree is clean by either ignoring, stashing or committing the files that are not yet in the repository.
-* Revert to the commit `1234567`
+* Revert to the commit `1234560`
 ```
-git revert -n 1234567..HEAD
+git revert -n 1234560..HEAD
 ```
-This modifies the working tree to cancel the changes done after commit `1234567` and up to the tip of the current branch (`1661fc2` and `59e2e45`). 
+This modifies the working tree to cancel the changes done after commit `1234560` and up to the tip of the current branch (`1661fc2` and `59e2e45`). 
 The `-n` flag asks `git revert` not to commit the changes which gives us the opportunity to review them.
 * Commit the changes to the repository
 ```
-git commit -m "Revert to 1234567"
+git commit -m "Revert to 1234560"
 ```
 
 ## Change the author of the last commit
