@@ -38,7 +38,7 @@ First, when in the repository I set my corporate e-mail address for this corpora
 # git config user.name "Eric Bouchut"
 git config user.email eric@corp.example.com  
 ```
-I then fix the author name and email the very last commit, like so
+I then fix the author name and email of the very last commit, like so
 ```Shell
 git commit --amend --reset-author --no-edit
 ```
@@ -46,6 +46,17 @@ The above command basically does the same thing as:
 ```Shell
 git commit --amend --author "$(git config --local user.name) <$(git config --local user.email)>"
 ```
+
+This is now fixed, as I can see the email address changed.
+```Shell
+git log -1
+
+commit 77f5b4bd0f7813379dd9a2f6d8d2658a55e9cadc
+Author: Eric Bouchut <eric@corp.example.com>
+Date:   Fri Mar 4 14:49:01 2016 +0100                                                                  │
+Change settings
+```
+
 
 ## Cancel the current commit while editing the commit message in vim
 
