@@ -12,7 +12,7 @@ This may be useful when the very last commit does not contain the correct (user 
 Say for instance, I have on my computer both personal and corporate repositories.
 I need to use a distinct e-mail address for each kind:
 * personal:  eric@perso.example.org
-* corporate: eric@corp.example.com).
+* corporate: eric@corp.example.com
 
 I configured `user.email` and/or `user.email` **globally** with my **personal** name and email address like so.
 ```Shell
