@@ -46,7 +46,7 @@ git commit --amend --reset-author --no-edit
 The option `--amend` asks git to change the most recent commit, `--no-edit` left the commit message unchanged and `--reset-author` replaces the author user name and e-mail address with the one in the local git configuration, that is `Eric Bouchut <eric@corp.example.com>`.
 The above command basically does the same thing as:
 ```Shell
-git commit --amend --author "$(git config --local user.name) <$(git config --local user.email)>"
+git commit --amend --no-edit --author "Eric Bouchut <eric@corp.example.com>" 
 ```
 
 This is now fixed, as I can see the email address changed.
@@ -109,22 +109,21 @@ git describe --all --contains 43dc2f87931f720f348c9a6ab4c67aa825afac18
 master
 ```
 
-
 ## Show the content of a file at a given commit
 
-Say you want to see what the file `foo/bar/joe` looks like at the commit `1825098`.
+Say you want to see what the file `foo/bar/joe` looks like at the commit `1234560`.
 ```Shell
-git show 1825098:foo/bar/joe
+git show 1234560:foo/bar/joe
 ```
 
 
 ## Retrieve the content of a file at a given commit
 
-Say you want to get the file `foo/bar/joe` at the commit `1825098`.
+Say you want to get the file `foo/bar/joe` at the commit `1234560`.
 ```Shell
-git checkout 1825098 -- foo/bar/joe
+git checkout 1234560 -- foo/bar/joe
 ```
-This will overwrite the working copy of the file `foo/bar/joe` with what it looked like at commit `1825098`.
+This will overwrite the working copy of the file `foo/bar/joe` with what it looked like at commit `1234560`.
 
 
 ## List all the files available at a given commit
@@ -174,7 +173,7 @@ I however do not want to rewrite the history by removing commits (`1661fc2` and 
 git log --oneline --decorate
   1661fc2 (HEAD, master) New layout engine
   59e2e45 Tweak settings panel
-  1234560 Finalized UI
+  1234560 Finalize UI
   ...
   3e06842 First commit
 ```
@@ -189,12 +188,6 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 * Commit the changes to the repository
 ```
 git commit -m "Revert to 1234560"
-```
-
-## Change the author of the last commit
-
-```
-git commit --amend --author "Luke Skywalker <luke@tatoine.org>" 
 ```
 
 ## Search for a commit in the repository
