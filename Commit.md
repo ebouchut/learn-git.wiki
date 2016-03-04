@@ -9,8 +9,10 @@ To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 This may be useful when the very last commit does not contain the correct (user name or) user email because  you made a commit with the wrong user name and/or email.
 **This can be changed provided you did not pushed the commit a remote repository**.
 
-Say for instance, I have on my machine both personal and corporate repositories on my computer.
-I need to use a distinct e-mail address for each one (personal: eric@perso.example.org, corporate: eric@corp.example.com).
+Say for instance, I have on my computer both personal and corporate repositories.
+I need to use a distinct e-mail address for each kind:
+* personal:  eric@perso.example.org
+* corporate: eric@corp.example.com).
 
 I configured `user.email` and/or `user.email` **globally** with my **personal** name and email address like so.
 ```Shell
