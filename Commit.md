@@ -67,6 +67,7 @@ Typing `:q!<CR>` will not prevent the commit from being done.
 You can instead type `:cquit!<CR>`. In this case vim does:
 * not save the file
 * `exit with an error code`
+
 Git will then figure out vim _failed_ and cancel the commit.
 
 ```sh
