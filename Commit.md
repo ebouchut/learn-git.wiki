@@ -4,6 +4,49 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
+## Change the author name of the most recent commit
+
+This may be useful when the very last commit does not contain the correct user name or user email.
+This can be changed *provided you did not pushed the commit a remote repository*).
+This kind of situation arises when you made a commit with the wrong user name and/or email.
+
+Say for instance, I have on my machine both personal and corporate repositories on my computer.
+I need to use a distinct e-mail address for each one (personal: eric@perso.example.org, corporate: eric@corp.example.com).
+
+I configured `user.email` and/or `user.email` **globally** with my **personal** name and email address like so.
+```Shell
+git config --global user.name "Eric Bouchut"
+git config --global user.email eric@perso.example.org
+```
+Then I clone a **corporate** repository, commit a change.
+I notice immediately after while running git log that I forgot to set my corporate e-mail address (eric@corp.example.com) for this project. 
+```Shell
+git log -1
+
+commit 3c7abd382b653fc58f3ca890f220cb4de9adb65a
+Author: Eric Bouchut <eric@perso.example.org>
+Date:   Fri Mar 4 14:45:18 2016 +0100                                                                  │
+Change settings
+```
+The last commit (`git log -1`) contains my personal email address `eric.perso.example.org` instead of the corporate one `eric@corp.example.com`!
+
+Assuming I did not pushed this commit to any remote repository, here how to fix this.
+First, when in the repository I set my corporate e-mail address for this corporate repository.
+```Shell
+# cd into the repository beforehand
+#
+# git config user.name "Eric Bouchut"
+git config user.email eric@corp.example.com  
+```
+I then fix the author name and email the very last commit, like so
+```Shell
+git commit --amend --reset-author --no-edit
+```
+The above command basically does the same thing as:
+```Shell
+git commit --amend --author "$(git config --local user.name) <$(git config --local user.email)>"
+```
+
 ## Cancel the current commit while editing the commit message in vim
 
 Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
