@@ -190,7 +190,7 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 git commit -m "Revert to 1234560"
 ```
 
-## Search for a commit by SHA1 
+## Search for commit by SHA1 
 
 To determine if a Git repository contains a commit with a given SHA1 (say 123456 for instance), use the following:
 ```
