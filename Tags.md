@@ -88,5 +88,5 @@ Show the tag message
 --------------------
 List the tags along with the associated message (the first 99 lines)
 ```shell
-git tag -n99  
+git tag -ln99  
 ```
