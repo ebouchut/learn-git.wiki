@@ -39,6 +39,11 @@ You should do this once in your repository to preserve the entire commit history
 ```Shell
 git config --add merge.ff false
 ```
+With this in place, won't have to use the option `--no-ff` each time you merge a branch.
+```Shell
+git checkout master
+git merge --no-ff  my_feature_branch # Merge my_feature_branch into master without doing a fast forward
+```
 
 ## Rebase by default when doing git pull
 
