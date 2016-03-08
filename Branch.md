@@ -102,6 +102,10 @@ To clean things up and remove all (local) stale branches for the remote `origin`
 git remote prune origin
 ```
 
+You can also kill 2 birds with one stone, asking git to prune stale branches while fetching from a remote.
+```shell
+fetch -p origin
+```
 
 ## Renaming a Local Branch
 
