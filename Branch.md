@@ -65,7 +65,7 @@ If you are using git version < 1.7.0, then the previous command should not have 
 git push origin :my_branch  # if git version < 1.7.0
 ```
 Please note the colon `:` preceding the name of the branch. 
-The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it.
+The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it to.
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
 
