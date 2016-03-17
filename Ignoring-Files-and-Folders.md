@@ -13,6 +13,9 @@ Edit the file:
 
 
 You can also define a global gitignore that will apply to whatever repository.
-TODO: Document
+```Shell
+git config --global core.excludesfile ~/gitignore.global
+```
 
 Github contains a list of per language gitignore file templates: https://github.com/github/gitignore/tree/master/Global
+Use it as an inspiration as to what to put in `~/gitignore_global`.
