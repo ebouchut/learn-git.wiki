@@ -86,6 +86,8 @@ Source:
 * http://stackoverflow.com/a/15149253/386517
 * https://www.viget.com/articles/dress-up-your-git-diffs-with-word-level-highlights
 
+Thank you [Pat for sharing this tip](https://twitter.com/pat_shaughnessy/status/710067447257305088/photo/1).
+
 ## More
 
 To read more about git's configuration:
