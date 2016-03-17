@@ -64,6 +64,22 @@ Remove `--global` if you only want this setting for the current repository.
 
 [[Read More|Ignoring Files and Folders]]
 
+# Better Colored diff output
+
+```Shell
+cd ~/bin
+curl -O https://raw.githubusercontent.com/git/git/master/contrib/diff-highlight/diff-highlight
+chmod +x diff-highlight
+
+git config --global pager.log  'diff-highlight | less -FRSX'
+git config --global pager.show 'diff-highlight | less -FRSX'
+git config --global pager.diff 'diff-highlight | less -FRSX'
+```
+You get a better diff/log/show output.
+[[https://github.com/ebouchut/learning-git/blob/master/img/diff-highlight.png|alt=diff-hightlight]]
+
+
+
 ## More
 
 To read more about git's configuration:
