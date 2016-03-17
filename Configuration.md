@@ -64,7 +64,9 @@ Remove `--global` if you only want this setting for the current repository.
 
 [[Read More|Ignoring Files and Folders]]
 
-# Better Colored diff output
+# Better Coloured Diff Output
+
+When there a section of a line has changed git diff displays both the old line and new line, without any clue about what has changed inside. Using the following git contribution you will now be able to have a visual indication of what has been added / removed.
 
 ```Shell
 cd ~/bin
@@ -80,7 +82,9 @@ Congratulations. You now have a better diff/log/show output.
 
 [[https://github.com/ebouchut/learning-git/blob/master/img/diff-highlight.png|alt=diff-hightlight]]
 
-Source: http://stackoverflow.com/a/15149253/386517
+Source: 
+* http://stackoverflow.com/a/15149253/386517
+* https://www.viget.com/articles/dress-up-your-git-diffs-with-word-level-highlights
 
 ## More
 
