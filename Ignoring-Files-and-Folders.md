@@ -11,6 +11,7 @@ Edit the file:
   `.gitignore` is under version control and shared by anyone using the repository.
   Once commited and pushed to the repository, file exclusion configured in `.gitignore` applies to whoever uses the repository.
 
+
 You can also define a global gitignore that will apply to whatever repository.
 TODO: Document
 
