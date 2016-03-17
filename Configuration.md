@@ -75,10 +75,12 @@ git config --global pager.log  'diff-highlight | less -FRSX'
 git config --global pager.show 'diff-highlight | less -FRSX'
 git config --global pager.diff 'diff-highlight | less -FRSX'
 ```
-You get a better diff/log/show output.
+
+Congratulations. You now have a better diff/log/show output.
+
 [[https://github.com/ebouchut/learning-git/blob/master/img/diff-highlight.png|alt=diff-hightlight]]
 
-
+Source: http://stackoverflow.com/a/15149253/386517
 
 ## More
 
