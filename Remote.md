@@ -129,15 +129,16 @@ git archive --remote=ssh://git@git.bitbucket.com/username/project.git HEAD  file
 
 ### Github
 
-GitHub does not support remote git-archive.
-You can however get an archive from the project using either an HTTP endpoint or .. svn (no kidding ;-)
+Ulinke Bitbuket, GitHub does not support remote git-archive, but you have 2 options:
+
+* A dedicated **HTTP endpoint** to retrieve an *archive* of the project
 ```Shell
-curl -O https://github.com/username/projectname/archive/master.tar.gz
+curl -O https://github.com/username/project/archive/master.tar.gz
 ```
 
-Using `svn export` you can retrieve the project.
+* *svn export* 
 ```Shell
-svn export https://github.com/username/projectname/trunk projectname
+svn export https://github.com/username/project/trunk project
 ```
 
 Source: 
