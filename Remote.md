@@ -114,16 +114,17 @@ Please note there is no space in between the name of the repositories and the co
 
 ## Download a snapshot of a git repository 
 
-What I mean by that is getting the files without the `.git` repository.
+What I mean by snapshot is retrieving all the files without the `.git` repository.
+I the following examples `HEAD` denotes the branch you are in, you can replace it with the name of a branch or tag you want to retrieve.
 
-### Gitlab
+### Git
 
-Assuming your project is hosted on a Gitlab `git.example.com`.
+Assuming your project is hosted on a remote git repository.
 
 ```Shell
 mkdir project
 cd project
-git archive --remote=ssh://git@git.example.com/username/project.git HEAD  | tar xvf -
+git archive --remote=ssh://git@git-server.example.com/username/project.git HEAD  | tar xvf -
 ```
 
 ### Bitbucket
@@ -141,14 +142,16 @@ git archive --remote=ssh://git@git.bitbucket.com/username/project.git HEAD  file
 
 ### Github
 
-Ulinke Bitbuket, GitHub does not support remote git-archive, but you have 2 options:
+Ulinke Bitbuket, GitHub does not support remote git-archive, but offers 2 options:
 
 * A dedicated **HTTP endpoint** to retrieve an *archive* of the project
 ```Shell
 curl -O https://github.com/username/project/archive/master.tar.gz
 ```
+Replace master with whatever branch name if you do not want to get a snapshot of `master`.
 
-* *svn export* 
+* *svn export*
+Github provides _svn_ access to git repositories. No kidding...
 ```Shell
 svn export https://github.com/username/project/trunk project
 ```
