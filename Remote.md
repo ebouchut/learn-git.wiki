@@ -115,7 +115,7 @@ Please note there is no space in between the name of the repositories and the co
 ## Download a snapshot of a git repository 
 
 What I mean by snapshot is retrieving all the files without the `.git` repository.
-I the following examples `HEAD` denotes the branch you are in, you can replace it with the name of a branch or tag you want to retrieve.
+In the following examples `HEAD` denotes the branch you are in, you can replace it with the name of another branch or a tag you want to retrieve.
 
 ### Git
 
