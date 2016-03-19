@@ -37,7 +37,7 @@ git remote -v
 In case you do not yet know [hub](https://github.com/github/hub) and are using github daily, I encourage you to give it a try. I find it is a must have because it adds many useful git subcommands to  create, clone (the command I used above), fork, browse a github repository, make github pull requests, push to multiple github remotes...
 
 
-## Pushing to 2 remotes (using git)
+## Pushing to 2 remotes using git
 
 Say I clone a repository from github.
 ```shell
