@@ -112,7 +112,19 @@ Please note there is no space in between the name of the repositories and the co
 
 
 
-## Download files from a git repository without the repository files
+## Download a snapshot of a git repository 
+
+What I mean by that is getting the files without the `.git` repository.
+
+### Gitlab
+
+Assuming your project is hosted on a Gitlab `git.example.com`.
+
+```Shell
+mkdir project
+cd project
+git archive --remote=ssh://git@git.example.com/username/project.git HEAD  | tar xvf -
+```
 
 ### Bitbucket
 
