@@ -151,7 +151,7 @@ curl -O https://github.com/username/project/archive/master.tar.gz
 ```
 Replace master with whatever branch name if you do not want to get a snapshot of `master`.
 
-* *svn export*
+* **svn export**
 
 Github provides _svn_ access to git repositories. No kidding...
 ```Shell
