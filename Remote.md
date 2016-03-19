@@ -106,7 +106,7 @@ git fetch origin,bitbucket
 # Hackety hack...
 # Commit
 #...
-git pull origin,bitbucket
+git push origin,bitbucket
 ```
 Please note there is no space in between the name of the repositories and the comma.
 
