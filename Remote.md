@@ -109,3 +109,37 @@ git fetch origin,bitbucket
 git pull origin,bitbucket
 ```
 Please note there is no space in between the name of the repositories and the comma.
+
+
+
+## Download files from a git repository without the repository files
+
+### Bitbucket
+
+```Shell
+mkdir project
+cd project
+git archive --remote=ssh://git@git.bitbucket.com/username/project.git HEAD  | tar xvf -
+```
+If you want to get a single file instead of all the files of the repository, add the file path relative to the repository home.
+To get a single file from the root directory of the project:
+```Shell
+git archive --remote=ssh://git@git.bitbucket.com/username/project.git HEAD  file | tar xvf -
+```
+
+### Github
+
+GitHub does not support remote git-archive.
+You can however get an archive from the project using either an HTTP endpoint or .. svn (no kidding ;-)
+```Shell
+curl -O https://github.com/username/projectname/archive/master.tar.gz
+```
+
+Using `svn export` you can retrieve the project.
+```Shell
+svn export https://github.com/username/projectname/trunk projectname
+```
+
+Source: 
+* http://git.661346.n2.nabble.com/Can-t-get-git-archive-to-work-td7643772.html
+* https://notes.pinboard.in/u:ebouchut/7e7e72e67aec701849c0
