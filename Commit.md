@@ -200,3 +200,10 @@ git branch -a --contains 123456   # 123456 is the SHA1 of the commit I'm searchi
   remotes/origin/search_query
 ```
 In this example, the branches `search_query` and `origin/search_query` contains the commit whose SHA1 is `123456`.
+
+## Remove a file from the git history
+
+Say you comited a big file or a private file (including passwords...) a while ago.
+You now want to remove it from the repository so that it no longer exists.
+
+http://stackoverflow.com/a/15729420/386517
