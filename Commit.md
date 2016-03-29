@@ -15,11 +15,10 @@ git format-patch -1  1234567 --output - > file.patch
 * Apply the patch
 
 ```Shell
-# Apply the patch
-# show patch stats
+# Show patch stats
   git apply --stat file.patch
 
-# check for error before applying 
+# Check for error before applying 
   git apply --check file.patch 
 
 # Apply the patch
