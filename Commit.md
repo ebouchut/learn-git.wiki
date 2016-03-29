@@ -4,6 +4,27 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
+## Generate a patch for a commit
+
+* Generate a patch file for a commit (say the commit with the SHA1 `1234567` for instance).
+
+```Shell
+git format-patch -1  1234567 --output - > file.patch
+```
+
+* Apply the patch
+
+```Shell
+# Apply the patch
+# show patch stats
+  git apply --stat file.patch
+
+# check for error before applying 
+  git apply --check file.patch 
+
+# Apply the patch
+  git am < file.patch
+```
 ## Change the author e-mail of the most recent commit
 
 This may be useful when the very last commit does not contain the correct (user name or) user email because  you made a commit with the wrong user name and/or email.
