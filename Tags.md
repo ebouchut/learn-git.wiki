@@ -46,6 +46,15 @@ Here is how to remove the local tag `inception`.
 ```shell
 git tag -d inception
 ```
+Make sure this tag has not been pushed to any remote repository, or else you need to either:
+* create a new tag instead of removing the existing one
+* remove the tag `inception` (if you really want to go this route) and notify anyone working  with the remote that they need to delete the `inception`tag before fetching the new one like so:
+
+```Shell
+# See: man git-tag  # section "DISCUSSION"
+git tag -d inception
+get fetch origin  tag inception
+``` 
 
 Push a single tag to a remote
 -----------------------------
