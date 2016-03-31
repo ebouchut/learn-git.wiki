@@ -21,11 +21,11 @@ Create a tag
 Here is how to create a tag named `inception` to make it reference the commit with the SHA1 `1337`.
 Depending on whether or not you want to track who created it use the `-a` option.
 
-* Create a **anonymous** tags (no way to know who created it and when)
+* Create a **anonymous** tags (no way to know who created it and when), aka. **lightweight** tag
 ```shell
 git tag  inception 1337
 ```
-* Create a **annotated** tag
+* Create an **annotated** tag
 A tag created with the `-a` option will remember who created it (name, e-mail) and when (creation date).
 ```shell
 git tag -a inception 1337
@@ -39,6 +39,10 @@ git tag  -m "The very beginning..." inception 1337
 When using the `-a` option, the tag contains the creation date, creator name and e-mail.
 
 Local **tags are not pushed by default** to remote repositories  when doing `git push`.
+
+Difference between a lightweight/anonymous and a annotated tag
+--------------------------------------------------------------
+TODO
 
 Delete a local tag
 -------------------
