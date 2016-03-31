@@ -46,7 +46,7 @@ Here is how to remove the local tag `inception`.
 ```shell
 git tag -d inception
 ```
-Make sure this tag has not been pushed to any remote repository, or else you need to either:
+Make sure this tag has not been pushed to any remote repository, or else you instead need to do either:
 * create a new tag instead of removing the existing one
 
 ```Shell
