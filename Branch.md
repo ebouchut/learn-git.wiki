@@ -43,6 +43,14 @@ git checkout  -
 ```
 This is in the same vein as `cd -` in bash / zsh.
 
+```Shell
+git checkout master
+git checkout featureX
+
+git checkout -
+# You are now on the master branch
+```
+
 ## Removing a Local Branch
 
 To remove a local branch (say my_branch) from my local git repository:
