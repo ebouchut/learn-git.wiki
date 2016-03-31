@@ -27,7 +27,7 @@ git cherry-pick  a^..c
 Add the commits from SHA1 `a` up to and including `c` to the tip of the current branch.
 Commit `a` must be older than `c`.
 
-FYI, `a..c` denotes the commit `b` and `c`, that is from `a` (not included) up to and including  `c`.
+FYI, `a..c` denotes the commits `b` and `c`, that is from `a` (not included) up to and including  `c`.
 This is why I append a caret after `a` to make sure it is included in the range.
 
 ## Generate a patch for a commit
