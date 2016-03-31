@@ -4,6 +4,32 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
+## Cherry-Pick a commit and replay it on the current branch
+
+```Shell
+git cherry-pick  1234567
+```
+Add the commit with the SHA1 `1234567` to the tip of the current branch.
+The new commit has the same commit message and modification but a different SHA1, date.
+
+## Cherry-Pick multiple commits
+Assuming we want to pick the commits `a`, `b`, `c`  (ordered by date) to _rebase_ them on the current branch.
+```Shell
+git log -3 c   # ordered by reverse chronological order (most recent first) 
+  c
+  b
+  a
+```
+Here is how to do this.
+```Shell
+git cherry-pick  a^..c
+```
+Add the commits from SHA1 `a` up to and including `c` to the tip of the current branch.
+Commit `a` must be older than `c`.
+
+FYI, `a..c` denotes the commit `b` and `c`, that is from `a` (not included) up to and including  `c`.
+This is why I append a caret after `a` to make sure it is included in the range.
+
 ## Generate a patch for a commit
 
 * Generate a patch file for a commit (say the commit with the SHA1 `1234567` for instance).
