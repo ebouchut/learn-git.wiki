@@ -48,6 +48,11 @@ git tag -d inception
 ```
 Make sure this tag has not been pushed to any remote repository, or else you need to either:
 * create a new tag instead of removing the existing one
+
+```Shell
+git tag -a -m "The correct inception tag."  inception2
+```
+
 * remove the tag `inception` (if you really want to go this route) and notify anyone working  with the remote that they need to delete the `inception`tag before fetching the new one like so:
 
 ```Shell
