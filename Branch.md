@@ -37,6 +37,11 @@ To change the current branch and switch to the branch `my_branch`:
 git checkout my_branch
 ```
 
+To go to the  branch you were on previously (the branch before last you checked out).
+```Shell
+git checkout  -
+```
+This is in the same vein as `cd -` in bash / zsh.
 
 ## Removing a Local Branch
 
