@@ -46,11 +46,17 @@ Here is how to remove the local tag `inception`.
 ```shell
 git tag -d inception
 ```
+
 Push a single tag to a remote
 -----------------------------
 Here is how to push the local tag named `inception` to the remote ` origin`.
 ```shell
 git push origin inception
+```
+If the tag and a branch have the same name the command will fail with this error `git push fails with error: src refspec inception matches more than one.`.
+In this case you need to be explicit and tell git that you want to push the tag:
+```Shell
+git push origin  tag  inception
 ```
 
 Push all tags to a remote
@@ -59,7 +65,6 @@ Here is how to push all local tags to the remote ` origin`.
 ```shell
 git push --tags origin
 ```
-You should not push all your local tags to remote repository, but pick only specific tags.
 
 Push both commits and related tags to a remote
 -----------------------------------------------
@@ -75,6 +80,8 @@ In order to make this a default every time you push to a remote, without having 
 ```shell
 git config --global push.followTags true
 ```
+
+Source: http://stackoverflow.com/a/26438076/386517
 
 Delete a remote tag
 -------------------
