@@ -88,6 +88,11 @@ Source:
 
 Thank you [Pat for sharing this tip](https://twitter.com/pat_shaughnessy/status/710067447257305088/photo/1).
 
+## push.default
+
+TODO: https://notes.pinboard.in/u:ebouchut/3d0f62b1dc6f06f01dea
+
+
 ## More
 
 To read more about git's configuration:
