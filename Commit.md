@@ -109,9 +109,9 @@ Change settings
 ## Cancel the current commit while editing the commit message in vim
 
 Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
-Typing `:q!<CR>` will not prevent the commit from being done.
+Typing `:q!<CR>` will not prevent the commit from being made.
 You have two options:
-* Make sure the commit message is empty and save it using `:wq`
+* Make sure the commit message is empty and save it using `:wq<CR>`
 * or type `:cquit!<CR>`
 
 The latter does:
