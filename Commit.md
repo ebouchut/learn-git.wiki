@@ -165,14 +165,14 @@ Say you want to see what the file `foo/bar/joe` looks like at the commit `123456
 ```Shell
 git show 1234560:foo/bar/joe
 ```
-If you omit the SHA1, `HEAD` is used instead.
+If you omit the SHA1 commit, `HEAD` is used instead.
 _HEAD_ denotes the tip of the current branch, say `master` if you are on that branch.
 
 ```Shell
-git show :foo/bar.joe
+git show :foo/bar/joe
 
 # Same as
-#   git show HEAD:foo/bar.joe
+#   git show HEAD:foo/bar/joe
 ```
 
 ## Retrieve the content of a file at a given commit
