@@ -1,18 +1,30 @@
-# Commit
+Commit
+======
 
 In this section 
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
-## Cherry-Pick a commit and replay it on the current branch
+View the diff of changes while editing the commit message
+--------------------------------------------------------
+Using the `-v` option of `git commit` launch the editor with the usual list of modified files plus the difference (`git diff`) below, so that you can take a look at the difference while writing the commit message.
+Do not worry the diff is not part of the commit message when you save the file.
 
+```Shell
+git commit -v
+```
+
+Cherry-Pick a commit and replay it on the current branch
+--------------------------------------------------------
 ```Shell
 git cherry-pick  1234567
 ```
 Add the commit with the SHA1 `1234567` to the tip of the current branch.
 The new commit has the same commit message and modification but a different SHA1, date.
 
-## Cherry-Pick multiple commits
+Cherry-Pick multiple commits
+----------------------------
+
 Assuming we want to pick the commits `a`, `b`, `c`  (ordered by date) to _rebase_ them on the current branch.
 ```Shell
 git log -3 c   # ordered by reverse chronological order (most recent first) 
@@ -30,7 +42,8 @@ Commit `a` must be older than `c`.
 FYI, `a..c` denotes the commits `b` and `c`, that is from `a` (not included) up to and including  `c`.
 This is why I append a caret after `a` to make sure it is included in the range.
 
-## Generate a patch for a commit
+Generate a patch for a commit
+-----------------------------
 
 * Generate a patch file for a commit (say the commit with the SHA1 `1234567` for instance).
 
@@ -50,8 +63,9 @@ git format-patch -1  1234567 --output - > file.patch
 # Apply the patch
   git am < file.patch
 ```
-## Change the author e-mail of the most recent commit
 
+Change the author e-mail of the most recent commit
+--------------------------------------------------
 This may be useful when the very last commit does not contain the correct (user name or) user email because  you made a commit with the wrong user name and/or email.
 **This can be changed provided you did not pushed the commit a remote repository**.
 
@@ -106,8 +120,8 @@ Change settings
 ```
 
 
-## Cancel the current commit while editing the commit message in vim
-
+Cancel the current commit while editing the commit message in vim
+-----------------------------------------------------------------
 Say you are in the middle of editing the commit message in vim, and you want to cancel the commit.
 Typing `:q!<CR>` will not prevent the commit from being made.
 You have two options:
@@ -128,14 +142,14 @@ git commit
 
 :cquit!<CR>
 ```
-## How to refer to a commit
-
+How to refer to a commit
+------------------------
 See [girevisions(7)](https://www.kernel.org/pub/software/scm/git/docs/gitrevisions.html) 
 and [Revisions Selection in the Pro-Git book](http://git-scm.com/book/en/Git-Tools-Revision-Selection).
 
 
-## Convert a Ref-name into a SHA1, back and forth
-
+Convert a Ref-name into a SHA1, back and forth
+----------------------------------------------
 To get the SHA1 that corresponds to a ref-name like _master_.
 
 ```Shell
@@ -159,8 +173,8 @@ git describe --all --contains 43dc2f87931f720f348c9a6ab4c67aa825afac18
 master
 ```
 
-## Show the content of a file at a given commit
-
+Show the content of a file at a given commit
+--------------------------------------------
 Say you want to see what the file `foo/bar/joe` looks like at the commit `1234560`.
 ```Shell
 git show 1234560:foo/bar/joe
@@ -175,8 +189,8 @@ git show :foo/bar/joe
 #   git show HEAD:foo/bar/joe
 ```
 
-## Retrieve the content of a file at a given commit
-
+Retrieve the content of a file at a given commit
+------------------------------------------------
 Say you want to get the file `foo/bar/joe` at the commit `1234560`.
 ```Shell
 git checkout 1234560 -- foo/bar/joe
@@ -184,8 +198,8 @@ git checkout 1234560 -- foo/bar/joe
 This will overwrite the working copy of the file `foo/bar/joe` with what it looked like at commit `1234560`.
 
 
-## List all the files available at a given commit
-
+List all the files available at a given commit
+----------------------------------------------
 `git ls-tree --name-only -r  <commit-ish>`
 
 ```
@@ -197,8 +211,8 @@ LICENSE
 In the above example, the commit referenced by HEAD contains 2 files `README.md`and `LICENSE`
 
 
-## List the files modified in a commit
-
+List the files modified in a commit
+-----------------------------------
 `git diff-tree --no-commit-id --name-only -r  <commit-ish>`
 There is at least two ways to get this:
 
@@ -221,8 +235,8 @@ git log --name-only -1 HEAD
 ```
 Here the only file modified in the commit referenced by HEAD is `README.md`.
 
-## Revert to a given commit
-
+Revert to a given commit
+------------------------
 I want to restore the working tree to the state it was in at commit `1234560` because what I have done after this commit is either buggy or does not work.
 I however do not want to rewrite the history by removing commits (`1661fc2` and `59e2e45`) because I already have pushed them upstream.
 `git revert` will undo the modifications up to but not including commit `1234560`.
@@ -248,8 +262,8 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 git commit -m "Revert to 1234560"
 ```
 
-## Search for commit by SHA1 
-
+Search for commit by SHA1 
+-------------------------
 To determine if a Git repository contains a commit with a given SHA1 (say 123456 for instance), use the following:
 ```
 git branch -a --contains 123456   # 123456 is the SHA1 of the commit I'm searching for
@@ -259,8 +273,8 @@ git branch -a --contains 123456   # 123456 is the SHA1 of the commit I'm searchi
 ```
 In this example, the branches `search_query` and `origin/search_query` contains the commit whose SHA1 is `123456`.
 
-## Remove a file from the git history
-
+Remove a file from the git history
+----------------------------------
 Say you comited a big file or a private file (including passwords...) a while ago.
 You now want to remove it from the repository so that it no longer exists.
 
