@@ -1,7 +1,22 @@
+Git Log
+=======
+
+List commits in between a tag and the tip of a branch
+-----------------------------------------------------
+List the commits in between the tag `1.7.0.22` (excluded) and the tip of the `master` branch (included).
+That is the commits that are on `master` but not on `1.7.0.22`.
+```Shell
+git log 1.7.0.22..master
+
+# which is equivalent to 
+#   git log ^1.7.0.22  master
+# or 
+#   git log master --not 1.7.0.22
+```
 
 ## List files in the repository 
 
-###List files in the repository for the current branch
+### List files in the repository for the current branch
 
 ```Shell
 git ls-files  
