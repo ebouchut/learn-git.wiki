@@ -6,13 +6,13 @@ In this section
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
 View the diff of changes while editing the commit message
---------------------------------------------------------
-Using the `-v` option of `git commit` launch the editor with the usual list of modified files plus the difference (`git diff`) below, so that you can take a look at the difference while writing the commit message.
-Do not worry the diff is not part of the commit message when you save the file.
-
+---------------------------------------------------------
 ```Shell
 git commit -v
 ```
+The option `-v` of `git commit` launches the editor with the usual list of modified files plus the difference (`git diff`) below, so that you can take a look at the changes while writing the commit message.
+Do not worry the diff is not part of the commit message when you save the file.
+
 
 Cherry-Pick a commit and replay it on the current branch
 --------------------------------------------------------
