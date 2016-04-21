@@ -10,12 +10,12 @@ Here is a useful alias to display the log. For each commit display the following
 * Commit message
 * Relative date 
 
-![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
-
-You only need to add it once like so.
+You only need to add it once like so:
 ```shell
 git config --global  alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%d%Creset %s %C(yellow)(%cr)%Creset'"
 ```
+And then each time you type `git plog` you get a nicer output for your log.
+> ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
 
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
