@@ -1,6 +1,20 @@
 Git Log
 =======
 
+Pretty Log output
+-----------------
+Here is a useful alias to display the log. For each commit display the following:
+* short SHA1 of the commit
+* Author Name
+* Any tags, branch names... (aka ref-names in git parlance) associated to the commit
+* Commit message
+* Relative date 
+
+You only need to add it once like so.
+``shell
+git config --global alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%d%Creset %s %C(yellow)(%cr)%Creset'"
+```
+
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
 List the commits in between the tag `1.7.0.22` (excluded) and the tip of the `master` branch (included), that is the commits that are on `master` but not on `1.7.0.22`.
