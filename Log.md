@@ -10,7 +10,7 @@ Here is a useful alias to display the log. For each commit display the following
 * Commit message
 * Relative date 
 
-![plog screenshot](/img/plog.png)
+![plog screenshot](https://github.com/ebouchut/learning-git/img/plog.png)
 
 You only need to add it once like so.
 ```shell
