@@ -433,12 +433,12 @@ nothing to commit, working directory clean
 Long story short, use `-u` not to forget to stash untracked files.
 
 
-Merging a branch without having to do git checkout beforehand
--------------------------------------------------------------
-
-* Fast Forward Merge
-
-Assuming you are on a feature branch and you want to merge `origin/master` onto `master`without checking out `master` beforehand.
+Merge a branch without doing a git checkout beforehand
+------------------------------------------------------
+Assuming:
+* you are on a feature branch, *you do not want to checkout any other branch*
+* and you want to merge another branch with its remote counterpart.
+ For instance merge `origin/master` onto `master` but without doing the usual `git checkout master` beforehand.
 
 There are 2 options possible depending on wether merging requires a fast forward merge or not.
 
