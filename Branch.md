@@ -453,6 +453,6 @@ git fetch origin master:master
 # When not on the master branch
 git fetch origin +master:master
 ```
-Note the plus sign (`+`)before the remote branch name
+Note the plus sign (`+`) before the remote branch name
 
 [Source](http://stackoverflow.com/a/17722977/386517)
