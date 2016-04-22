@@ -431,3 +431,28 @@ Your branch is up-to-date with 'origin/master'.
 nothing to commit, working directory clean
 ```
 Long story short, use `-u` not to forget to stash untracked files.
+
+
+Merging a branch without having to do git checkout beforehand
+-------------------------------------------------------------
+
+* Fast Forward Merge
+
+Assuming you are on a feature branch and you want to merge `origin/master` onto `master`without checking out `master` beforehand.
+
+There are 2 options possible depending on wether merging requires a fast forward merge or not.
+
+* Fast Forward Merge
+```shell
+# When not on the master branch
+git fetch origin master:master
+```
+
+* Non Fast Forward Merge
+```shell
+# When not on the master branch
+git fetch origin +master:master
+```
+Note the plus sign (`+`)before the remote branch name
+
+[Source](http://stackoverflow.com/a/17722977/386517)
