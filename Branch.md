@@ -455,3 +455,15 @@ git fetch origin +master:master
 Note the plus sign (`+`) before the remote branch name
 
 [Source](http://stackoverflow.com/a/17722977/386517)
+
+Clean the working tree
+----------------------
+To remove files `-f` and directories `-d` git does not track:
+```shell
+git clean -d -f
+```
+
+You can also use the `-n` to let git make a dry-run where it says what it will remove without doing it.
+```shell
+git clean -d -f -n
+```
