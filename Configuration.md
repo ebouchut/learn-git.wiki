@@ -64,6 +64,23 @@ Remove `--global` if you only want this setting for the current repository.
 
 [[Read More|Ignoring Files and Folders]]
 
+# Pager
+
+TODO: Document
+
+This is a pager configuration I find useful in several ways.
+Especially the **`-X`** option **does not clear the screen** when you quit the pager.
+It also offers an interesting side effect, you **keep the command output (log)** in the screen history.
+Say you run `git log` this opens up the output of the command in the pager.
+Once you quit the pager, the screen is not blanked, and you can scroll back to see the log output.
+
+Without the `-X` option, the log output is not part of the scrollback history.
+It is a matter of personal preference, but I find it useful to be able to scroll back and see the output of previous git log command. This also for whatever git command that generates an output longer than one page.
+
+```Shell
+git config --global core.pager 'less -FRSX'
+```
+
 # Better Coloured Diff Output
 
 When there a section of a line has changed git diff displays both the old line and new line, without any clue about what has changed inside. Using the following git contribution you will now be able to have a visual indication of what has been added / removed.
