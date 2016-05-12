@@ -75,7 +75,7 @@ Say you run `git log` this opens up the output of the command in the pager.
 Once you quit the pager, the screen is not blanked, and you can scroll back to see the log output.
 
 Without the `-X` option, the log output is not part of the scrollback history.
-It is a matter of personal preference, but I find it useful to be able to scroll back and see the output of previous git log command. This also for whatever git command that generates an output longer than one page.
+It is a matter of personal preference, but I find it useful to be able to scroll back and see the output of previous git log command. This also works for whatever git command that generates an output longer than one page.
 
 ```Shell
 git config --global core.pager 'less -FRSX'
