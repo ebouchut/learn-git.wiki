@@ -16,6 +16,15 @@ git tag
   v1.2
 ```
 
+
+Show the tag message
+--------------------
+List the tags along with the associated message (the first 99 lines)
+```shell
+git tag -ln99  
+```
+
+
 Create a tag
 ------------
 Here is how to create a tag named `inception` to make it reference the commit with the SHA1 `1337`.
@@ -108,11 +117,3 @@ Here is how to remove the tag `inception` from the remote ` origin`.
 git push origin :inception
 ```
 This basically says push noting (on the left side of the colon sign `:`) to the remote tag  named `inception` (on the right side of the colon sign (`:` ).
-
-
-Show the tag message
---------------------
-List the tags along with the associated message (the first 99 lines)
-```shell
-git tag -ln99  
-```
