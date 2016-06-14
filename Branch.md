@@ -439,7 +439,7 @@ Assuming:
 * you are on a feature branch, *you do not want to checkout any other branch*
 * and you want to merge `origin/master` onto `master` but without doing the usual `git checkout master` beforehand.
 
-There are 2 options possible depending on wether merging requires a fast forward merge or not.
+There are 2 possible options depending on whether merging requires a fast forward merge or not.
 
 * Fast Forward Merge
 ```shell
