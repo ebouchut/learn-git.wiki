@@ -5,6 +5,14 @@ In this section
 * **`<commit-ish>`** denotes any revision that refers to a commit. 
 To learn more, [read this](http://stackoverflow.com/a/18605496/386517).
 
+How to write a git commit message
+---------------------------------
+
+* http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* https://github.com/torvalds/linux/pull/17#issuecomment-5659933
+* http://chris.beams.io/posts/git-commit/
+
+
 View the diff of changes while editing the commit message
 ---------------------------------------------------------
 ```Shell
