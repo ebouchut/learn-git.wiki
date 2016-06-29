@@ -18,6 +18,13 @@ And then each time you type `git plog` you get a nicer log output.
 > ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
 
 
+List only my commits 
+--------------------
+
+```shell
+git config--global alis.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
+```
+
 List the commits I have been making today
 -------------------
 
@@ -25,9 +32,13 @@ This git alias lists the commits I have been making made today, ie since midnigh
 It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
 
 ```shell
+# One time configuration
 git config --global alias.today `!git plog --since=midnight --author="$(git config user.name) <$(git config user.email)>"'
 ```
-
+You can then use it like so.
+```shell
+git today
+```
 
 List the commits I have made for the last 7 days
 -------------------
@@ -36,7 +47,13 @@ This git alias lists the commits I have made for the last 7 days.
 It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
 
 ```shell
+# One time configuration
 git config --global alias.today `!git plog --since "one week ago" --author="$(git config user.name) <$(git config user.email)>"'
+```
+
+You can then use it like so.
+```shell
+git week
 ```
 
 Even more useful, have a look at the [git-standup](https://github.com/kamranahmedse/git-standup) utility to easily find the commits you (or someone else) have done for the last X days.
