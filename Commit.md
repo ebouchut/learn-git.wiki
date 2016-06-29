@@ -30,7 +30,7 @@ git cherry-pick  1234567
 Add the commit with the SHA1 `1234567` to the tip of the current branch.
 The new commit has the same commit message and modification but a different SHA1, date.
 
-Cherry-Pick multiple commits
+Cherry-Pick multiple consecutive commits
 ----------------------------
 
 Assuming we want to pick the commits `a`, `b`, `c`  (ordered by date) to _rebase_ them on the current branch.
