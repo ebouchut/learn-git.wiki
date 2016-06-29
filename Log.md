@@ -17,6 +17,30 @@ git config --global  alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%
 And then each time you type `git plog` you get a nicer log output.
 > ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
 
+
+List the commits I have been making today
+-------------------
+
+This git alias lists the commits I have been making made today, ie since midnight.
+It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
+
+```shell
+git config --global alias.today `!git plog --since=midnight --author="$(git config user.name) <$(git config user.email)>"'
+```
+
+
+List the commits I have made for the last 7 days
+-------------------
+
+This git alias lists the commits I have made for the last 7 days.
+It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
+
+```shell
+git config --global alias.today `!git plog --since "one week ago" --author="$(git config user.name) <$(git config user.email)>"'
+```
+
+Even more useful, have a look at the [git-standup](https://github.com/kamranahmedse/git-standup) utility to easily find the commits you (or someone else) have done for the last X days.
+
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
 List the commits in between the tag `1.7.0.22` (excluded) and the tip of the `master` branch (included), that is the commits that are on `master` but not on `1.7.0.22`.
