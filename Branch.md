@@ -380,7 +380,7 @@ Rename the branch using its non ambiguous name (the long ref name: `ref/heads/or
 ```shell
 git branch -m ref/heads/origin/my_branch  my_branch
 ```
-## Keeping files aside
+## Keeping files aside (stash)
 
 Say you want to set aside your current work in order to fix a bug, or jump on another branch temporarily then come back to what you were doing later on.
 The stash git subcommand offers you  way to keep aside the files of the working area.
@@ -435,11 +435,13 @@ Long story short, use `-u` not to forget to stash untracked files.
 
 Merge a branch without doing a git checkout beforehand
 ------------------------------------------------------
-Assuming:
-* you are on a feature branch, *you do not want to checkout any other branch*
-* and you want to merge `origin/master` onto `master` but without doing the usual `git checkout master` beforehand.
+This trick allows you to merge a branch you are not on, so that you do not need to jump on the branch you want to merge.
 
-There are 2 possible options depending on whether merging requires a fast forward merge or not.
+Say for instance:
+* you are on a feature branch (`featureX`), *you do not want to checkout any other branch*
+* and you want to merge *another branch*, `origin/master` onto `master` but without doing the usual `git checkout master` beforehand.
+
+There are 2 possible options depending on whether merging `origin/master` onto `master` requires a fast forward merge or not.
 
 * Fast Forward Merge
 ```shell
