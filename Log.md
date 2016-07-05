@@ -40,7 +40,7 @@ You can then use it like so.
 git today
 ```
 
-List the commits I have made for the last 7 days
+List the commits I made since the last 7 days
 -------------------
 
 This git alias lists the commits I made since the last 7 days.
