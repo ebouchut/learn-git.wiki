@@ -25,7 +25,7 @@ List only my commits
 git config--global alis.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
 ```
 
-List the commits I have been making today
+List my today's commits
 -------------------
 
 This git alias lists the commits I have been making made today, ie since midnight.
