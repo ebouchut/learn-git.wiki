@@ -20,7 +20,7 @@ And then each time you type `git plog` you get a nicer log output.
 
 List only my commits 
 --------------------
-
+It is based on the alias `plog` (see "Pretty Log" above), so if you have not already created it please do so beforehand.
 ```shell
 git config--global alis.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
 ```
@@ -29,7 +29,7 @@ List my today's commits
 -------------------
 
 This git alias lists the commits I made today since midnight.
-It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
+It is based on the alias `plog` (see "Pretty Log" above), so if you have not already created it please do so beforehand.
 
 ```shell
 # One time configuration
@@ -44,7 +44,7 @@ List the commits I made since the last 7 days
 -------------------
 
 This git alias lists the commits I made since the last 7 days.
-It is based on the alias `plog` (see  above), so if you have not already created it please do so beforehand.
+It is based on the alias `plog` (see "Pretty Log" above), so if you have not already created it please do so beforehand.
 
 ```shell
 # One time configuration
