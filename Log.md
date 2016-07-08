@@ -22,7 +22,7 @@ List only my commits
 --------------------
 It is based on the alias `plog` (see "Pretty Log" above), so if you have not already created it please do so beforehand.
 ```shell
-git config--global alis.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
+git config--global alias.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
 ```
 
 List my today's commits
