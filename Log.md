@@ -26,15 +26,15 @@ Here is how to configure it once for your system.
 git config--global alias.mine `!git plog --author="$(git config user.name) <$(git config user.email)>"'
 ```
 From now on, you can use it like so.
-``shell
+
+```shell
 git mine  # My commits on the current branch
 git mine --since "one week ago" master # The commits I have made in master since one week ago
 git mine master..develop  # My commits in develop that are not yet in master
 ```
 
 List my today's commits
--------------------
-
+------------------------
 This git alias lists the commits I made today since midnight.
 It is based on the alias `plog` (see "Pretty Log" above), so if you have not already created it please do so beforehand.
 
