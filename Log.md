@@ -96,3 +96,21 @@ git ls-files -r my_branch --name-only
 ```
 
 Source: http://superuser.com/a/429694/67956
+
+
+List file differences between 2 commits
+----------------------------------------
+
+For instance to list the differences between master and develop for the file `path/to/file`.
+
+```Shell
+git diff master..develop -- path/to/file
+```
+
+You can also list the differences on a commit by commit basis.
+
+```Shell
+git log -u master.develop -- path/to/file 
+```
+
+
