@@ -154,7 +154,7 @@ git diff master..develop -- path/to/file
 You can also list the differences on a commit by commit basis.
 
 ```Shell
-git log -u master.develop -- path/to/file 
+git log -u master..develop -- path/to/file 
 ```
 
 
