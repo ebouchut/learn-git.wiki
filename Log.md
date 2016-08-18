@@ -65,6 +65,29 @@ git week
 
 Even more useful, have a look at the [git-standup](https://github.com/kamranahmedse/git-standup) utility to easily find the commits you (or someone else) have done for the last X days.
 
+List commits present on the local branch but not on the remote branch
+-----------------------------------------------------
+For the sake of example let's assume we are on the local branch  `master` and the remote branch is `origin/master`.
+Here is how the local branch (master) evolved compared to its remote counterpart (origin/master).
+
+```Shell
+git checkout master # For the sake of exampple
+
+git log origin/master..master
+
+# equivalent to 
+#   git log --not origin/master master
+# or 
+#   git log @{u}..HEAD
+# or 
+#   git log @{u}..    # HEAD is implied when not mentioned
+```
+
+* *`@{u}`* denotes the remote branch (`origin/master` in this example). 
+However using @{u} is a generic way to denote the remote branch whatever its name!
+* *`HEAD`* denotes the current local branch. 
+Likewise it is a generic way to denote the current branch whatever its name.
+
 List commits present on the remote branch but not on the local branch
 -----------------------------------------------------
 For the sake of example let's assume we are on the local branch  `master` and the remote branch is `origin/master`.
