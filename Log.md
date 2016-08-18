@@ -83,9 +83,9 @@ git log origin/master..master
 #   git log @{u}..    # HEAD is implied when not mentioned
 ```
 
-* *`@{u}`* denotes the remote branch (`origin/master` in this example). 
+* `@{u}` denotes the remote branch (`origin/master` in this example). 
 However using @{u} is a generic way to denote the remote branch whatever its name!
-* *`HEAD`* denotes the current local branch. 
+* `HEAD` denotes the current local branch. 
 Likewise it is a generic way to denote the current branch whatever its name.
 
 List commits present on the remote branch but not on the local branch
