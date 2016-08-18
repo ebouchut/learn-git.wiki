@@ -67,7 +67,7 @@ Even more useful, have a look at the [git-standup](https://github.com/kamranahme
 
 List commits present on the local branch but not on the remote branch
 -----------------------------------------------------
-Here is how the **local branch** (`master`) evolved compared to its remote counterpart (`origin/master).
+Here is how the **local branch** (`master`) evolved compared to its remote counterpart (`origin/master`).
 
 ```Shell
 git checkout master # For the sake of exampple
