@@ -15,8 +15,7 @@ like for instance when you commit.
 Switching to colour mode really pays off when you are staring at the output 
 of git status all day long.
 
-    git config --global color.ui true
-
+    git config --global color.ui auto
 
 ## Merge Tool
 
