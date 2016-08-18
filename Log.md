@@ -90,7 +90,7 @@ Likewise it is a generic way to denote the current branch whatever its name.
 
 List commits present on the remote branch but not on the local branch
 -----------------------------------------------------
-Here is how the **remote branch** (`origin/maste`r) evolved compared to its local counterpart (`master`).
+Here is how the **remote branch** (`origin/master`) evolved compared to its local counterpart (`master`).
 
 ```Shell
 git checkout master
