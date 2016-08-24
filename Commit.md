@@ -56,7 +56,7 @@ Generate a patch for a commit
 * Generate a patch file for a commit (say the commit with the SHA1 `1234567` for instance).
 
 ```Shell
-git format-patch -1  1234567 --output - > file.patch
+git format-patch -1  1234567 --stdout  > file.patch
 ```
 
 * Apply the patch
