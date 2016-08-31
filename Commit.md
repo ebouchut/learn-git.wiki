@@ -287,3 +287,9 @@ Say you comited a big file or a private file (including passwords...) a while ag
 You now want to remove it from the repository so that it no longer exists.
 
 http://stackoverflow.com/a/15729420/386517
+
+Create an empty commit
+----------------------
+```Shell
+git commit --allow-empty -m "Description"
+```
