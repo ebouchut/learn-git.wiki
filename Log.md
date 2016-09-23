@@ -1,22 +1,6 @@
 Git Log
 =======
 
-Pretty Log output
------------------
-Here is a useful alias to display the log. For each commit display the following:
-* short SHA1 of the commit
-* Author Name
-* Any tags, branch names... (aka ref-names in git parlance) associated to the commit
-* Commit message
-* Relative date 
-
-You only need to add it once like so:
-```shell
-git config --global  alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%d%Creset %s %C(yellow)(%cr)%Creset'"
-```
-And then each time you type `git plog` you get a nicer log output.
-> ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
-
 Search for commits whose message matches a regex
 ------------------------------------------------
 Here is how to search in the current branch for commit whose message matches for instance the pattern `flog`.
@@ -52,6 +36,22 @@ Date:   Mon Apr 25 17:26:43 2016 +0200
 
     See: http://ruby.sadi.st/Flog.html
 ```
+
+Pretty Log output
+-----------------
+Here is a useful alias to display the log. For each commit display the following:
+* short SHA1 of the commit
+* Author Name
+* Any tags, branch names... (aka ref-names in git parlance) associated to the commit
+* Commit message
+* Relative date 
+
+You only need to add it once like so:
+```shell
+git config --global  alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%d%Creset %s %C(yellow)(%cr)%Creset'"
+```
+And then each time you type `git plog` you get a nicer log output.
+> ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
 
 List only my commits 
 --------------------
