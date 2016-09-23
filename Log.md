@@ -17,6 +17,41 @@ git config --global  alias.plog "log --graph --format='%Cgreen%h %Cred%aN%Cblue%
 And then each time you type `git plog` you get a nicer log output.
 > ![plog screenshot](https://github.com/ebouchut/learning-git/blob/master/plog.png)
 
+Search for commits whose message matches a regex
+------------------------------------------------
+Here is how to search in the current branch for commit whose message matches for instance the pattern `flog`.
+
+```Shell
+git log --grep=flog
+
+commit 7f499d9a74a6200d885c4028107b9f57912109db
+Author: Eric Bouchut <ebouchut@gmail.com>
+Date:   Mon May 30 14:53:21 2016 +0200
+
+    Vim: Disable plugin vim-flog
+
+    Vim-flog increases singnificantly vim's load time
+
+commit 293a197f4903e432699c7befbcf57ccb9aaa090a
+Author: Eric Bouchut <ebouchut@gmail.com>
+Date:   Tue Apr 26 17:48:52 2016 +0200
+
+    Vim: <Leader>f  toggle flog
+
+    Display/Hide the cyclomatic complexity next to each Ruby method
+
+commit b01b5c97bd78df2b0704014262c26dc96be35925
+Author: Eric Bouchut <ebouchut@gmail.com>
+Date:   Mon Apr 25 17:26:43 2016 +0200
+
+    vim: plugin: Add vim-flog
+
+    Compute the cyclomatic complexity of Ruby methods
+
+    Require: gem install flog
+
+    See: http://ruby.sadi.st/Flog.html
+```
 
 List only my commits 
 --------------------
