@@ -7,7 +7,9 @@ Here is how to search in the current branch for commit whose message matches for
 
 ```Shell
 git log --grep=flog
+```
 
+```Text
 commit 7f499d9a74a6200d885c4028107b9f57912109db
 Author: Eric Bouchut <ebouchut@gmail.com>
 Date:   Mon May 30 14:53:21 2016 +0200
@@ -35,6 +37,38 @@ Date:   Mon Apr 25 17:26:43 2016 +0200
     Require: gem install flog
 
     See: http://ruby.sadi.st/Flog.html
+```
+
+Search and show the most recent commit on a branch whose commit matches a regex
+--------------------------------------------------------------------------------
+To see the changes of the most recent commit on the branch `my_branch` whose commit matches for instance `flog`.
+
+```Shell
+git show my_branch:/flog   # You can omit my_branch if it is the current branch
+```
+
+```Text
+commit 7f499d9a74a6200d885c4028107b9f57912109db
+Author: Eric Bouchut <ebouchut@gmail.com>
+Date:   Mon May 30 14:53:21 2016 +0200
+
+    Vim: Disable plugin vim-flog
+
+    Vim-flog increases singnificantly vim's load time
+
+diff --git a/vimrc b/vimrc
+index 40047f9..85d37b9 100644
+--- a/vimrc
++++ b/vimrc
+@@ -50,7 +50,7 @@ Plug         'xolox/vim-misc'          " required by vim-session
+ Plug         'jistr/vim-nerdtree-tabs' " NERDTree and tabs together in Vim
+ Plug     'powerman/vim-plugin-AnsiEsc' " for colorful charts in taskwiki
+ Plug   'christoomey/vim-quicklink'   " Look up a topic in google and insert the markdwn link
+-Plug 'sentientmonkey/vim-flog' " Compute Ruby cyclomatic complexity with flog
++" Plug 'sentientmonkey/vim-flog' " Compute Ruby cyclomatic complexity with flog
+ Plug        'tpope/vim-repeat'
+ Plug         'tpope/vim-projectionist'
+ Plug       'blindFS/vim-taskwarrior' " interface to task-warrior (required)
 ```
 
 Pretty Log output
