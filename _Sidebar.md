@@ -7,8 +7,5 @@
 * [[Remote]]
 * [[Submodule]]
 * [[Tags]]
-
-
 * [[Podcasts]]
 * [[Videos]]
-
