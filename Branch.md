@@ -29,7 +29,7 @@ git branch -r
 Each remote branch is prefixed with the remote name followed by a slash ('/').
 
 
-## Jumping on a Branch
+## Jump on a Branch
 
 To change the current branch and switch to the branch `my_branch`:
 
@@ -51,7 +51,7 @@ git checkout -
 # You are now on the master branch
 ```
 
-## Removing a Local Branch
+## Remove a Local Branch
 
 To remove a local branch (say my_branch) from my local git repository:
 
@@ -66,7 +66,7 @@ git branch -D my_branch
 ```
 
 
-## Removing a Remote Branch
+## Remove a Remote Branch
 
 To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
 
@@ -151,7 +151,7 @@ git push -u origin new
 ```
 
 
-## Creating a Branch after the fact
+## Create a Branch after the fact
 
 Sometimes you forgot to create a branch, and decide later on to create it after the fact.
 
@@ -168,7 +168,7 @@ git reset --hard a123456
 ```
 
 
-## Rebasing a Branch
+## Rebase a Branch
 
 Say I want to rebase the branch `master` onto `my_branch`.
 
@@ -191,7 +191,7 @@ Sources:
 * [Visual demonstration of what a git rebase does](http://www.wei-wang.com/ExplainGitWithD3/#)  (click git rebase)
 
 
-## Keeping merge commits when doing a git pull --rebase
+## Keep merge commits when doing a git pull --rebase
 
 Say you are on `master` and merge in the feature branch `my_branch`, like so:
 
@@ -224,7 +224,7 @@ As far as I know, there is no shorter way to do this.
 [Source](http://notes.envato.com/developers/rebasing-merge-commits-in-git/)
 
 
-## Tracking a Remote Branch
+## Track a Remote Branch
 
 Here is how to make the existing local branch `my_branch` to track the remote branch `origin/my_branch`,
 depending on the version of git you are using:
@@ -245,7 +245,7 @@ git branch --set-upstream-to=origin/my_branch my_branch
 git branch --set-upstream my_branch origin/my_branch
 ```
 
-## Listing Tracked Branches
+## List Tracked Branches
 
 ```shell
 git branch -lvv    # "lvv" as in  list verbose verbose
@@ -282,7 +282,7 @@ This does *not* delete `my_branch` on the remote `origin`.
 git branch -d -r origin/my_branch
 ```
 
-## Comparing Branches across Repositories
+## Compare Branches across Repositories
 
 When you want to compare branches from different github repositories **none of the repository being a fork of the other**.
 I did not manage to find a way to do this using Github's UI.
@@ -302,7 +302,7 @@ git remote add user2 https://github.com/user2/repo2.git
 # Populate user2 the the local cache of the remote repository user2/repo2
 git fetch user2
 
-# Comparing branches now.
+# Compare branches now.
 
 # Changes in branch2 that are not in branch1
 git log --oneline --decorate --graph origin/branch1..user2/branch2
@@ -380,7 +380,7 @@ Rename the branch using its non ambiguous name (the long ref name: `ref/heads/or
 ```shell
 git branch -m ref/heads/origin/my_branch  my_branch
 ```
-## Keeping files aside (stash)
+## Keep files aside (stash)
 
 Say you want to set aside your current work in order to fix a bug, or jump on another branch temporarily then come back to what you were doing later on.
 The stash git subcommand offers you  way to keep aside the files of the working area.
