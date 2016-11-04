@@ -1,12 +1,12 @@
 * [[Configuration]]
   * [[Ignoring Files and Folders]]
   * [[Encoding]]
+* [[Branch]]
 * [[Commit]]
 * [[Log]]
-* [[Branch]]
 * [[Remote]]
-* [[Tags]]
 * [[Submodule]]
+* [[Tags]]
 
 
 * [[Podcasts]]
