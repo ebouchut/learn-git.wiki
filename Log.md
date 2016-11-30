@@ -6,7 +6,7 @@ Revisions
 
 ### Caret (^) and tilde (~}
 
-A merge commit has 2 parents, the main branch and the branch merged into the main branch.
+A merge commit has (at least) 2 parents, the main branch and the branch(es) merged into the main branch.
 
 Say for instance, you create a feature branch based on master.
 In this example, `master` is the **main branch** (the base branch you created a new branch from), `feature-42` is the feature branch.
