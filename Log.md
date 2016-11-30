@@ -1,6 +1,37 @@
 Git Log
 =======
 
+Revisions
+---------
+
+### Caret (^) and tilde (~}
+
+A merge commit has 2 parents, the main branch and the branch merged into the main branch.
+
+Say for instance, you create a feature branch based on master.
+In this example, `master` is the **main branch** (the base branch you created a new branch from), `feature-42` is the feature branch.
+
+```shell
+git checkout master
+git checkout -b feature-42  # Create the branch feature-42 out of master and jump on it
+
+# Edit some files
+git commit -m "Feature #42: part 1"
+
+# Edit some other files
+git commit -m "Feature #42: part 2"
+
+# Jump back to master, now that we are ready to merge in the feature branch 
+git checkout master
+git merge --no-ff feature-42  # Using --no-ff to require the creation of a merge commit even if fast forward is possible
+
+# At this point, both HEAD and master reference the merge commit
+```
+**Tilde** is always relative to the main branch (`master` in this example).
+**Caret
+
+TODO
+
 Search for commits whose message matches a regex
 ------------------------------------------------
 Here is how to search in the current branch for commit whose message matches for instance the pattern `flog`.
