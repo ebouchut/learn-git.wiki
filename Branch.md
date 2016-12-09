@@ -100,7 +100,7 @@ git checkout -
 
 When a remote branch that you previously pulled off, has been removed from the remote repository (say `origin` in this example), your local remote cache contains a stale reference to a branch that no longer exists on the remote. 
 
-### Listing Stale Branches
+### List the Stale Branches
 
 The branches `patch-2` and `1.1.2` are stale because they no longer exist on the remote `origin`.
 ```shell
@@ -122,7 +122,7 @@ git remote show origin
     master pushes to master (up to date)
 ```
 
-### Removing Stale Branches
+### Remove Stale Branches
 
 To clean things up and remove all (local) stale branches for the remote `origin`, use this:
 ```shell
@@ -134,7 +134,7 @@ You can also kill 2 birds with one stone, asking git to prune stale branches whi
 fetch -p origin
 ```
 
-## Renaming a Local Branch
+## Rename a Local Branch
 
 To rename the local branch `old` to `new`, proceed as follows:
 ```shell
@@ -142,7 +142,7 @@ git branch -m old new
 ```
 
 
-## Renaming both a Local and Remote Branch
+## Rename both a Local and Remote Branch
 
 Say you want to rename the branch `old` to `new`.
 This branch also exists on the remote repository named `origin`.
