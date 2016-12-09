@@ -1,12 +1,54 @@
-## Creating a Local Branch
+## Create a Branch
+
+Here is how to create a branch out from the tip of the current branch (HEAD).
 
 ```shell
 git branch my_branch
 ```
 
+## Create a Branch from an existing commit
+
+Here is how to create the branch named `my_branch`from the commit with the SHA1 `1234567`.
+
+```shell
+git branch my_branch 123467
+```
+Instead of a SHA1, you can use any other commit reference for the starting point.
+You can use for instance another branch name (`origin/master`), or relative reference (`HEAD~1`).
+
+## Remove a Local Branch
+
+To remove a local branch (say my_branch) from my local git repository:
+
+```shell
+git branch -d my_branch
+```
+
+Up until a local branch has been merged in somewhere else git refuses to remove it.
+If you are sure about what you are doing, you can ask git to force its removal using the option capital `D`.
+```shell
+git branch -D my_branch
+```
+
+
+## Remove a Remote Branch
+
+To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
+
+```shell
+git push --delete origin my_branch  # if git version >= 1.7.0
+```
+If you are using git version < 1.7.0, then the previous command should not have worked saying the `--delete` option is not supported, use the following command instead.
+```shell
+git push origin :my_branch  # if git version < 1.7.0
+```
+Please note the colon `:` preceding the name of the branch. 
+The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it to.
+In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
+
+
 
 ## List the Local Branches
-## What is the current Branch?
 
 The below command list the local branches and gives you a hint about the branch you are currently sitting on. 
 ```shell
@@ -15,8 +57,11 @@ git branch
    my_branch
 ```
 There are 2 local branches `master`and `my_branch`.
-The star next to `master` indicates it is the current branch.
+The star (`*`) next to a branch (`master` in this example) indicates the current branch.
 
+## What is the current Branch?
+
+Cf. section _List the Local Branches_.
 
 ## List the Remote Branches
 
@@ -50,37 +95,6 @@ git checkout featureX
 git checkout -
 # You are now on the master branch
 ```
-
-## Remove a Local Branch
-
-To remove a local branch (say my_branch) from my local git repository:
-
-```shell
-git branch -d my_branch
-```
-
-Up until a local branch has been merged in somewhere else git refuses to remove it.
-If you are sure about what you are doing, you can ask git to force its removal using the option capital `D`.
-```shell
-git branch -D my_branch
-```
-
-
-## Remove a Remote Branch
-
-To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
-
-```shell
-git push --delete origin my_branch  # if git version >= 1.7.0
-```
-If you are using git version < 1.7.0, then the previous command should not have worked saying the `--delete` option is not supported, use the following command instead.
-```shell
-git push origin :my_branch  # if git version < 1.7.0
-```
-Please note the colon `:` preceding the name of the branch. 
-The colon acts as a separator in between the name of the local branch to push and the name of the remote branch where to push it to.
-In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
-
 
 ## Stale Branches
 
