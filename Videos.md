@@ -1,1 +1,0 @@
-* [Git and Github Concepts](https://www.youtube.com/watch?v=vR-y_2zWrIE&list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF) by FreeCodeCamp

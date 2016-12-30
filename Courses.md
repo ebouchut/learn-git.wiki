@@ -1,0 +1,5 @@
+* Video Courses
+    * [Git and Github Concepts](https://www.youtube.com/watch?v=vR-y_2zWrIE&list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF) by FreeCodeCamp (Free)
+    * [Mastering Vim (Damian Conway)](https://www.safaribooksonline.com/library/view/mastering-vim/) (Paid) 
+
+> I’m an intermediate vim user and I learned a lot out of this course because the usage/configuration tips are really helpful. It is also packed with great plugins!
