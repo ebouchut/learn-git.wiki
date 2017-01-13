@@ -127,6 +127,8 @@ Directory of the git commands
 
 To know where your git commands are stored use the `--exec-path` option.
 
+Source: https://youtu.be/sxiKRGCruHs?list=WL&t=1486
+
 ```Shell
 git --exec-path
   usr/local/Cellar/git/2.11.0/libexec/git-core
