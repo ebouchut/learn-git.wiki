@@ -52,7 +52,7 @@ git merge --no-ff  my_feature_branch # Merge my_feature_branch into master witho
 
 ## Rebase by default when doing git pull
 
-To prevent unnecessary merge commits when doing a `git pull`, you can either do `git pull --rebase` every time, or configure it once and for all like so.
+To prevent unnecessary merge commits when doing a `git pull`, you can either do `git pull --rebase` every time, or configure it globally once and for all (that is for all your repositories unless overridden in a specific repository), like so.
 
 ```Shell
 git config --global pull.rebase true
@@ -110,8 +110,8 @@ Thank you [Pat for sharing this tip](https://twitter.com/pat_shaughnessy/status/
 TODO: https://notes.pinboard.in/u:ebouchut/3d0f62b1dc6f06f01dea
 
 
-## More
-
+More
+----
 To read more about git's configuration:
 
 * [Pro Git][progit_config]
@@ -121,3 +121,13 @@ To read more about git's configuration:
 
 [progit_config]: http://progit.org/book/ch1-5.html "Pro Git Configuration"
 [gitimmersion_config]: http://gitimmersion.com/lab_01.html "Git immersion Config"
+
+Directory of the git commands
+------------------------------
+
+To know where your git commands are stored use the `--exec-path` option.
+
+```Shell
+git --exec-path
+  usr/local/Cellar/git/2.11.0/libexec/git-core
+```
