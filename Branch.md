@@ -275,7 +275,7 @@ The branch `my_branch` is configured to track `origin/my_branch`.
 
 ## Stop Tracking a Remote Branch
 
-Assuming you want to no longer track the branch `my_branch` from the remote `origin`.
+Assuming you no longer want to track the branch `my_branch` from the remote `origin`.
 Here is how to do this depending on the version of git you are using.
 
 ```shell
@@ -338,7 +338,7 @@ git branch origin/my_branch
 We end up with a local branch named `origin/my_branch`.
 
 From now on each time you interact with the remote (`git push`, `git pull`) you will should this error.
-Git finds a local branch named `origin/my_branch` which is an **ambiguous** name reference because of the remote branch named `origin/my_branch`.
+Git finds a local branch named `origin/my_branch` which is an **ambiguous** name reference because of the remote branch with the same name `origin/my_branch`.
 
 ### What is happening here?
 
