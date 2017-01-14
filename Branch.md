@@ -1,13 +1,13 @@
-## Create a Branch
-
+Create a Branch
+----------------
 Here is how to create a branch out from the tip of the current branch (HEAD).
 
 ```shell
 git branch my_branch
 ```
 
-## Create a Branch from an existing commit
-
+Create a Branch from an existing commit
+----------------------------------------
 Here is how to create the branch named `my_branch`from the commit with the SHA1 `1234567`.
 
 ```shell
@@ -16,7 +16,8 @@ git branch my_branch 123467
 Instead of a SHA1, you can use any other commit reference for the starting point.
 You can use for instance another branch name (`origin/master`), or relative reference (`HEAD~1`).
 
-## Remove a Local Branch
+Remove a Local Branch
+---------------------
 
 To remove a local branch (say my_branch) from my local git repository:
 
@@ -30,8 +31,8 @@ If you are sure about what you are doing, you can ask git to force its removal u
 git branch -D my_branch
 ```
 
-
-## Remove a Remote Branch
+Remove a Remote Branch
+----------------------
 
 To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
 
@@ -47,8 +48,8 @@ The colon acts as a separator in between the name of the local branch to push an
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
 
-
-## List the Local Branches
+List the Local Branches
+-----------------------
 
 The below command list the local branches and gives you a hint about the branch you are currently sitting on. 
 ```shell
@@ -59,11 +60,15 @@ git branch
 There are 2 local branches `master`and `my_branch`.
 The star (`*`) next to a branch (`master` in this example) indicates the current branch.
 
-## What is the current Branch?
+
+What is the current Branch?
+---------------------------
 
 Cf. section _List the Local Branches_.
 
-## List the Remote Branches
+
+List the Remote Branches
+------------------------
 
 ```shell
 git branch -r
@@ -74,7 +79,8 @@ git branch -r
 Each remote branch is prefixed with the remote name followed by a slash ('/').
 
 
-## Jump on a Branch
+Jump on a Branch
+----------------
 
 To change the current branch and switch to the branch `my_branch`:
 
@@ -96,7 +102,8 @@ git checkout -
 # You are now on the master branch
 ```
 
-## Stale Branches
+Stale Branches
+--------------
 
 When a remote branch that you previously pulled off, has been removed from the remote repository (say `origin` in this example), your local remote cache contains a stale reference to a branch that no longer exists on the remote. 
 
@@ -134,7 +141,8 @@ You can also kill 2 birds with one stone, asking git to prune stale branches whi
 fetch -p origin
 ```
 
-## Rename a Local Branch
+Rename a Local Branch
+---------------------
 
 To rename the local branch `old` to `new`, proceed as follows:
 ```shell
@@ -142,7 +150,8 @@ git branch -m old new
 ```
 
 
-## Rename both a Local and Remote Branch
+Rename both a Local and Remote Branch
+-------------------------------------
 
 Say you want to rename the branch `old` to `new`.
 This branch also exists on the remote repository named `origin`.
@@ -165,7 +174,8 @@ git push -u origin new
 ```
 
 
-## Create a Branch after the fact
+Create a Branch after the fact
+------------------------------
 
 Sometimes you forgot to create a branch, and decide later on to create it after the fact.
 
@@ -182,7 +192,8 @@ git reset --hard a123456
 ```
 
 
-## Rebase a Branch
+Rebase a Branch
+---------------
 
 Say I want to rebase the branch `master` onto `my_branch`.
 
@@ -205,7 +216,8 @@ Sources:
 * [Visual demonstration of what a git rebase does](http://www.wei-wang.com/ExplainGitWithD3/#)  (click git rebase)
 
 
-## Keep merge commits when doing a git pull --rebase
+Keep merge commits when doing a git pull --rebase
+--------------------------------------------------
 
 Say you are on `master` and merge in the feature branch `my_branch`, like so:
 
@@ -238,7 +250,8 @@ As far as I know, there is no shorter way to do this.
 [Source](http://notes.envato.com/developers/rebasing-merge-commits-in-git/)
 
 
-## Track a Remote Branch
+Track a Remote Branch
+---------------------
 
 Here is how to make the existing local branch `my_branch` to track the remote branch `origin/my_branch`,
 depending on the version of git you are using:
@@ -259,7 +272,8 @@ git branch --set-upstream-to=origin/my_branch my_branch
 git branch --set-upstream my_branch origin/my_branch
 ```
 
-## List Tracked Branches
+List Tracked Branches
+---------------------
 
 ```shell
 git branch -lvv    # "lvv" as in  list verbose verbose
@@ -273,7 +287,8 @@ The branch `my_branch` is configured to track `origin/my_branch`.
 [Source](http://serverfault.com/questions/175052/how-to-tell-which-local-branch-is-tracking-which-remote-branch-in-git)
 
 
-## Stop Tracking a Remote Branch
+Stop Tracking a Remote Branch
+-----------------------------
 
 Assuming you no longer want to track the branch `my_branch` from the remote `origin`.
 Here is how to do this depending on the version of git you are using.
@@ -296,7 +311,8 @@ This does *not* delete `my_branch` on the remote `origin`.
 git branch -d -r origin/my_branch
 ```
 
-## Compare Branches across Repositories
+Compare Branches across Repositories
+-------------------------------------
 
 When you want to compare branches from different github repositories **none of the repository being a fork of the other**.
 I did not manage to find a way to do this using Github's UI.
@@ -325,7 +341,8 @@ git log --oneline --decorate --graph origin/branch1..user2/branch2
 git log --oneline --decorate --graph origin/branch2..user2/branch1
 ```
 
-## FAQ Error: "refname origin/XXX is ambiguous"
+FAQ Error: "refname origin/XXX is ambiguous"
+---------------------------------------------
 
 You may end up with this error after attempting to create a local from a remote branch.
 However if you use the wrong syntax, `git branch  origin/my_branch` instead of `git branch my_branch origin/my_branch`. 
@@ -384,7 +401,8 @@ I see two options:
 * You do not have modifications on this local branch, remove it and recreate it this time using the correct syntax, like so:
 
 ```shell
-git branch -d origin/my_branch
+git checkout master  # or whatever *other* branch or else git branch -d won't work
+git branch -D origin/my_branch
 git branch my_branch origin/my_branch
 ```
 
@@ -394,7 +412,9 @@ Rename the branch using its non ambiguous name (the long ref name: `ref/heads/or
 ```shell
 git branch -m ref/heads/origin/my_branch  my_branch
 ```
-## Keep files aside (stash)
+
+Keep files aside (stash)
+-------------------------
 
 Say you want to set aside your current work in order to fix a bug, or jump on another branch temporarily then come back to what you were doing later on.
 The stash git subcommand offers you  way to keep aside the files of the working area.
@@ -449,6 +469,7 @@ Long story short, use `-u` not to forget to stash untracked files.
 
 Merge a branch without doing a git checkout beforehand
 ------------------------------------------------------
+
 This trick allows you to merge a branch you are not on, so that you do not need to jump on the branch you want to merge.
 
 Say for instance:
@@ -472,8 +493,10 @@ Note the plus sign (`+`) before the remote branch name
 
 [Source](http://stackoverflow.com/a/17722977/386517)
 
+
 Clean the working tree
 ----------------------
+
 To remove files `-f` and directories `-d` git does not track:
 ```shell
 git clean -d -f
