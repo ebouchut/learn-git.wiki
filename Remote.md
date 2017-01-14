@@ -4,7 +4,8 @@ I recently cloned one of my github repository with hub using the wrong URL.
 ```shell
 hub clone ebouchut/pygments-css # <=> git clone git://github.com/ebouchut/pygments-css.git
 ``` 
-I forgot to use hub's `-p` option to make a private (ie. read-write) copy.
+I forgot to use hub's private option `-p` to get a remote where I can both read and **write**.
+Here is what I should have done instead.
 ```shell
 hub clone -p ebouchut/pygments-css # <=> git clone git@github.com:ebouchut/pygments-css.git
 ``` 
