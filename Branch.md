@@ -64,8 +64,11 @@ The star (`*`) next to a branch (`master` in this example) indicates the current
 What is the current Branch?
 ---------------------------
 
-Cf. section _List the Local Branches_.
-
+`git branch` Cf. section _List the Local Branches_.
+or 
+```Shell
+git rev-parse --abbrev-ref HEAD
+```
 
 List the Remote Branches
 ------------------------
