@@ -132,7 +132,7 @@ This creates a local branch named `my_branch` out of the remote one `origin/my_b
 
 *NOTE* you have to use `my_branch`, not `origin/my_branch` as git guesses the remote containing the branch `my_branch`.
 However, this option **does not work if** you have **multiple remotes with a branch named `my_branch`**.
-In this case git cannot guess which one to use and you need to use the previous option to be explicit and disambiguate which remote you want to use `git checkout -b my_branch --track origin/my_branch`.
+In this case git cannot guess which one to use and you need to explicitly mention the remote like so `git checkout -b my_branch --track origin/my_branch`.
 
 Stale Branches
 --------------
