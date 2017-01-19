@@ -128,7 +128,8 @@ Branch my_branch set up to track remote branch my_branch from origin.
 Switched to a new branch 'my_branch'
 ```
 
-This creates a local branch named `my_branch` out of the remote one `origin/my_branch` and configures it to **track the remote**.
+This creates a local branch named `my_branch` out of the remote one `origin/my_branch`  configured to **track the remote**.
+It then jumps on `my_branch`.
 
 *NOTE* you have to use `my_branch`, not `origin/my_branch` as git guesses the remote containing the branch `my_branch`.
 However, this option **does not work if** you have **multiple remotes with a branch named `my_branch`**.
