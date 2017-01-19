@@ -85,7 +85,7 @@ Each remote branch is prefixed with the remote name followed by a slash ('/').
 Jump on a Branch
 ----------------
 
-To change the current branch and switch to the branch `my_branch`:
+To change the current branch and switch to the local and existing branch `my_branch`:
 
 ```shell
 git checkout my_branch
@@ -104,6 +104,33 @@ git checkout featureX
 git checkout -
 # You are now on the master branch
 ```
+
+Checkout a remote branch
+------------------------
+
+Here is how to **retrieve** and **track** a remote branch named `origin/my_branch` and name the local branch `my_branch`.
+This differs depending on the version of git you are using.
+
+* When using git *version < `1.6.6`*
+
+```Shell
+git fetch
+git checkout -b my_branch --track origin/my_branch
+```
+
+* When using git *version >= `1.6.6`*
+
+```Shell
+git fetch
+git checkout my_branch
+
+Branch my_branch set up to track remote branch my_branch from origin.
+Switched to a new branch 'my_branch'
+```
+
+This creates a local branch named `my_branch` out of the remote one `origin/my_branch` and configures it to **track the remote**.
+*NOTE* you have to use `my_branch`, not `origin/my_branch` as git guesses the remote containing the branch `my_branch`.
+However, this option does not work if you not multiple remotes with a branch named `my_branch` or else you have to use the previous option `git checkout -b my_branch origin/my_branch`.
 
 Stale Branches
 --------------
