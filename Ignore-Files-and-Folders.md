@@ -1,5 +1,5 @@
-Ignoring Files and Folders
-==========================
+Ignore Files and Folders
+========================
 
 Edit the file:
 
@@ -13,7 +13,7 @@ Edit the file:
   Once commited and pushed to the repository, file exclusion configured in `.gitignore` applies to whoever uses the repository.
 
 
-You can also define a global gitignore that will apply to whatever repository.
+You can also define a global `gitignore` that will apply to whatever repository.
 ```Shell
 git config --global core.excludesfile ~/gitignore.global
 ```
