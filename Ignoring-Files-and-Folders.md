@@ -1,4 +1,5 @@
-# Ignoring Files and Folders
+Ignoring Files and Folders
+==========================
 
 Edit the file:
 
@@ -19,3 +20,26 @@ git config --global core.excludesfile ~/gitignore.global
 
 Github contains a list of per language gitignore file templates: https://github.com/github/gitignore/tree/master/Global
 Use it as an inspiration as to what to put in `~/gitignore_global`.
+
+
+List ignored files
+------------------
+
+```Shell
+git status --ignored
+
+ .agignore
+ .bundle/
+ .idea/
+ public/docs/.DS_Store
+ tags
+```
+
+If you have trouble remembering the above command, you use create this handy alias:
+
+``Shell
+git config --global  alias.ignored  "status --ignored"
+
+# From now on you can use the following instead
+git ignored
+```
