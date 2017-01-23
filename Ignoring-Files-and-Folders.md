@@ -37,7 +37,7 @@ git status --ignored
 
 If you have trouble remembering the above command, you use create this handy alias:
 
-``Shell
+```Shell
 git config --global  alias.ignored  "status --ignored"
 
 # From now on you can use the following instead
