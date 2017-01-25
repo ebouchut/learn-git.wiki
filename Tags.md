@@ -17,6 +17,14 @@ git tag
 ```
 
 
+What is the most recent tag?
+----------------------------
+
+```Shell
+git describe --tags --abbrev=0
+```
+
+
 Show the tag message
 --------------------
 List the tags along with the associated message (the first 99 lines)
