@@ -253,6 +253,17 @@ For instance here is how to search for the most recent commit whose message star
 git show :/^Vim -- 
 ```
 
+Search for commits where a string has been added/removed
+--------------------------------------------------------
+
+`git log -Sstring`
+
+Log commits where the string (`factories` in the below example) has been added or removed from a file.
+
+```Shell
+git log -Sfactories
+```
+
 Revert to a given commit
 ------------------------
 I want to restore the working tree to the state it was in at commit `1234560` because what I have done after this commit is either buggy or does not work.
