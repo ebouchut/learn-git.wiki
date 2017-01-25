@@ -24,7 +24,7 @@ What is the most recent tag?
 git describe --tags --abbrev=0
 ```
 
-If you do this quite frequently, you may benefit from adding the alias `lasttag` for this purpose.
+If you do this quite frequently, you may benefit from creating the alias `lasttag` to have a name easier to remember.
 
 ```Shell
 git config --global alias.lasttag "describe --tags --abbrev=0"
