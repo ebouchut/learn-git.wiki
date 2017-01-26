@@ -6,6 +6,7 @@
 * [[Log]]
 * [[Remote]]
 * [[Submodule]]
+* [[Subrepo]]
 * [[Tags]]
 * [[Podcasts]]
 * [[Videos]]
