@@ -31,7 +31,7 @@ If you do this quite frequently, you may benefit from creating the alias `lastta
 git config --global alias.lasttag "describe --tags --abbrev=0"
 ```
 From now on, you can use  `git lasttag` to get the same result.
-If you want to list the most recent tag reachable from a branch that is not the current one, simply append the name of the branch to the command, like so:
+To get the name of the most recent tag reachable from a branch that is not the current one, simply append the name of the branch to the `lasttag` sub command, like so:
 ```Shell
 # Assuming we are not on the branch master
 git lasttag master
