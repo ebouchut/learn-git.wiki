@@ -23,7 +23,7 @@ What is the most recent tag?
 ```Shell
 git describe --tags --abbrev=0
 ```
-⚠  **Only** displays the most recent tag **accessible through** HEAD (tip of the current branch).
+⚠  **Only** displays the most recent tag **accessible through** HEAD (the tip of the current branch).
 
 If you do this quite frequently, you may benefit from creating the alias `lasttag` to have a name easier to remember.
 
@@ -31,7 +31,11 @@ If you do this quite frequently, you may benefit from creating the alias `lastta
 git config --global alias.lasttag "describe --tags --abbrev=0"
 ```
 From now on, you can use  `git lasttag` to get the same result.
-
+If you want to list the most recent tag reachable from a branch that is not the current one, simply append the name of the branch to the command, like so:
+```Shell
+# Assuming we are not on the branch master
+git lasttag master
+```
 
 Show the tag message
 --------------------
