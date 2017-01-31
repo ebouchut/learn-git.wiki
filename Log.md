@@ -32,6 +32,17 @@ git merge --no-ff feature-42  # Using --no-ff to require the creation of a merge
 
 TODO
 
+Search for commits where a string has been added/removed
+--------------------------------------------------------
+
+`git log -Sstring`
+
+Log commits where the string (`factories` in the below example) has been added or removed from a file.
+
+```Shell
+git log -Sfactories
+```
+
 Search for commits whose message matches a regex
 ------------------------------------------------
 Here is how to search in the current branch for commit whose message matches for instance the pattern `flog`.
