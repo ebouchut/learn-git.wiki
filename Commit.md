@@ -291,16 +291,17 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 git commit -m "Revert to 1234560"
 ```
 
-Search for commit by SHA-1 
--------------------------
-To determine if a Git repository contains a commit with a given SHA-1 (say 123456 for instance), use the following:
+List the branches containing a commit
+-------------------------------------
+The below command search for the commit with SHA-1 `123456` in all the branches and list their names:
 ```
-git branch -a --contains 123456   # 123456 is the SHA-1 of the commit I'm searching for
+git branch --all --contains 123456
  
 * search_query
   remotes/origin/search_query
 ```
-This lists the branches `search_query` and `origin/search_query` that contain the commit whose SHA-1 is `123456`.
+The branches `search_query` and `origin/search_query` contain the commit with the SHA-1 `123456`.
+
 
 Remove a file from the git history
 ----------------------------------
