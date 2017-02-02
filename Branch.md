@@ -82,6 +82,14 @@ git branch -r
 Each remote branch is prefixed with the remote name followed by a slash ('/').
 
 
+List the branches containing a commit
+-------------------------------------
+
+Here is how to list the name of the branches containing the commit whose SHA-1 is `123456`.
+```Shell
+git branch --all --contains 123456
+```
+
 Jump on a Branch
 ----------------
 
