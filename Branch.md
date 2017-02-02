@@ -8,12 +8,12 @@ git branch my_branch
 
 Create a Branch from an existing commit
 ----------------------------------------
-Here is how to create the branch named `my_branch`from the commit with the SHA1 `1234567`.
+Here is how to create the branch named `my_branch`from the commit with the SHA-1 `1234567`.
 
 ```shell
 git branch my_branch 123467
 ```
-Instead of a SHA1, you can use any other commit reference for the starting point.
+Instead of a SHA-1, you can use any other commit reference for the starting point.
 You can use for instance another branch name (`origin/master`), or relative reference (`HEAD~1`).
 
 Remove a Local Branch
@@ -217,7 +217,7 @@ Create a Branch after the fact
 
 Sometimes you forgot to create a branch, and decide later on to create it after the fact.
 
-* First thing is to spot the commit you want to create the branch from and use its SHA1 (say `a123456` for the sake of example) in the command below.
+* First thing is to spot the commit you want to create the branch from and use its SHA-1 (say `a123456` for the sake of example) in the command below.
 
 * Then create the branch 
 ```shell
@@ -403,7 +403,7 @@ I found 2 ways to find to spot the problem:
 * git for-each-ref
 
 ```shell
-git branch -lvv  # Output: branch_name SHA1 [tracked_remote_branch] latest_commit_message 
+git branch -lvv  # Output: branch_name SHA-1 [tracked_remote_branch] latest_commit_message 
 
 * master           bf3d207 [origin/master] Add postgres support
   origin/my_branch abc1234                 Fix Bug #12345
@@ -412,7 +412,7 @@ You can see the misnamed local branch `origin/my_branch` does **not** track a re
 
 
 ```shell
-git for-each-ref  # Ouput: SHA1 type ref_name
+git for-each-ref  # Ouput: SHA-1 type ref_name
 
 bf3d20793885415d89d70dcad55e561ccd0df417 commit	refs/heads/master
 abc123493885415d89d70dcad55e561ccd0df417 commit	refs/heads/origin/my_branch
