@@ -17,12 +17,25 @@ git tag
 ```
 
 
-List the tags containing a commit
----------------------------------
-The below command searches for the tags that contain the commit with SHA-1 `123456` and list their names:
+List all the tags containing a commit
+--------------------------------------
+The below command searches for and list the name of the tags containing the commit with SHA-1 `123456`:
 ```Shell
 git tag --contains 123456
 ```
+List the tags on this commit (if any) and all its descendants. The list can be quite long for a repository with a big history.
+
+
+List the tag nearest to a commit
+--------------------------------
+
+List the name of the tag either associated with the commit with the SHA-1 `123456` or any of its descendants (more recent commits).
+```Shell
+git describe --tags --contains 123456
+    my_tag~1
+```
+The tag `v1.0` is on the child commit of `123456`. 
+This what the `~1` after the tag stands for.
 
 
 What is the most recent tag?
