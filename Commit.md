@@ -27,8 +27,8 @@ Cherry-Pick a commit and replay it on the current branch
 ```Shell
 git cherry-pick  1234567
 ```
-Add the commit with the SHA1 `1234567` to the tip of the current branch.
-The new commit has the same commit message and modification but a different SHA1, date.
+Add the commit with the SHA-1 `1234567` to the tip of the current branch.
+The new commit has the same commit message and modification but a different SHA-1, date.
 
 Cherry-Pick multiple consecutive commits
 ----------------------------
@@ -44,7 +44,7 @@ Here is how to do this.
 ```Shell
 git cherry-pick  a^..c
 ```
-Add the commits from SHA1 `a` up to and including `c` to the tip of the current branch.
+Add the commits from SHA-1 `a` up to and including `c` to the tip of the current branch.
 Commit `a` must be older than `c`.
 
 FYI, `a..c` denotes the commits `b` and `c`, that is from `a` (not included) up to and including  `c`.
@@ -53,7 +53,7 @@ This is why I append a caret after `a` to make sure it is included in the range.
 Generate a patch for a commit
 -----------------------------
 
-* Generate a patch file for a commit (say the commit with the SHA1 `1234567` for instance).
+* Generate a patch file for a commit (say the commit with the SHA-1 `1234567` for instance).
 
 ```Shell
 git format-patch -1  1234567 --stdout  > file.patch
@@ -156,22 +156,22 @@ See [girevisions(7)](https://www.kernel.org/pub/software/scm/git/docs/gitrevisio
 and [Revisions Selection in the Pro-Git book](http://git-scm.com/book/en/Git-Tools-Revision-Selection).
 
 
-Convert a Ref-name into a SHA1, back and forth
+Convert a Ref-name into a SHA-1, back and forth
 ----------------------------------------------
-To get the SHA1 that corresponds to a ref-name like _master_.
+To get the SHA-1 that corresponds to a ref-name like _master_.
 
 ```Shell
-# Convert ref-name ==> SHA1
+# Convert ref-name ==> SHA-1
 # master ==> ?
 
 git rev-parse master
 43dc2f87931f720f348c9a6ab4c67aa825afac18
 ```
-You can also use this to get the SHA1 of a tag.
+You can also use this to get the SHA-1 of a tag.
 
-To get the list of ref-names that correspond to a SHA1:
+To get the list of ref-names that correspond to a SHA-1:
 ```Shell
-# Convert SHA1 ==> ref-name(s)
+# Convert SHA-1 ==> ref-name(s)
 # 43dc2f87931f720f348c9a6ab4c67aa825afac18 ==> ?
 
 git name-rev --name-only 43dc2f87931f720f348c9a6ab4c67aa825afac18
@@ -187,7 +187,7 @@ Say you want to see what the file `foo/bar/joe` looks like at the commit `123456
 ```Shell
 git show 1234560:foo/bar/joe
 ```
-If you omit the SHA1 commit, `HEAD` is used instead.
+If you omit the SHA-1 commit, `HEAD` is used instead.
 _HEAD_ denotes the tip of the current branch, say `master` if you are on that branch.
 
 ```Shell
@@ -291,16 +291,16 @@ The `-n` flag asks `git revert` not to commit the changes which gives us the opp
 git commit -m "Revert to 1234560"
 ```
 
-Search for commit by SHA1 
+Search for commit by SHA-1 
 -------------------------
-To determine if a Git repository contains a commit with a given SHA1 (say 123456 for instance), use the following:
+To determine if a Git repository contains a commit with a given SHA-1 (say 123456 for instance), use the following:
 ```
-git branch -a --contains 123456   # 123456 is the SHA1 of the commit I'm searching for
+git branch -a --contains 123456   # 123456 is the SHA-1 of the commit I'm searching for
  
 * search_query
   remotes/origin/search_query
 ```
-In this example, the branches `search_query` and `origin/search_query` contains the commit whose SHA1 is `123456`.
+This lists the branches `search_query` and `origin/search_query` that contain the commit whose SHA-1 is `123456`.
 
 Remove a file from the git history
 ----------------------------------
