@@ -17,6 +17,14 @@ git tag
 ```
 
 
+List the tags containing a commit
+---------------------------------
+The below command searches for the tags that contain the commit with SHA-1 `123456` and list their names:
+```Shell
+git tag --contains 123456
+```
+
+
 What is the most recent tag?
 ----------------------------
 
