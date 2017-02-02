@@ -116,7 +116,7 @@ index 40047f9..85d37b9 100644
 Pretty Log output
 -----------------
 Here is a useful alias to display the log. For each commit display the following:
-* short SHA1 of the commit
+* short SHA-1 of the commit
 * Author Name
 * Any tags, branch names... (aka ref-names in git parlance) associated to the commit
 * Commit message
