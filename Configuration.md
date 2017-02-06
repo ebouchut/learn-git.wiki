@@ -10,9 +10,9 @@ like for instance when you commit.
     git config --global user.email marty@bttf.com
 
 
-## Colour
+## Color
 
-Switching to colour mode really pays off when you are staring at the output 
+Switching to color mode really pays off when you are staring at the output 
 of git status all day long.
 
     git config --global color.ui auto
@@ -33,7 +33,7 @@ git mergetool
 
 ## Disable fast-forward during merges
 
-You should do this once in your repository to preserve the entire commit history and properly track file changes when you merge.
+You should do this once in your repository to preserve the entire commit history and properly track file changes when you merge. This creates a merge commit.
 
 ```Shell
 git config --add merge.ff false
@@ -81,7 +81,7 @@ It is a matter of personal preference, but I find it useful to be able to scroll
 
 
 
-# Better Coloured Diff Output
+# Better Colored Diff Output
 
 When there a section of a line has changed git diff displays both the old line and new line, without any clue about what has changed inside. Using the following git contribution you will now be able to have a visual indication of what has been added / removed.
 
@@ -133,3 +133,12 @@ git --exec-path
 ```
 
 Source: [Openwest 2015 - Ingy döt Net - "2 New Powerful Git Commands](https://youtu.be/sxiKRGCruHs?list=WL&t=1486)
+
+Project Root Directory
+-----------------------
+
+```Shell
+git rev-parse --show-toplevel
+
+  /Users/ebouchut/dev/my_project
+```
