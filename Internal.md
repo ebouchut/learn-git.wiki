@@ -1,4 +1,4 @@
-* Git Object Datastore
-  * Objects
-  * Refs
+* [ ] Git Object Datastore
+  * [ ] Objects
+  * [ ] Refs
 * [ ] Show the untracked files of a stash
