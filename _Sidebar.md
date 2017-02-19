@@ -3,6 +3,7 @@
   * [[Encoding]]
 * [[Branch]]
 * [[Commit]]
+* [[Internal]]
 * [[Log]]
 * [[Remote]]
 * [[Submodule]]
