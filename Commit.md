@@ -181,6 +181,45 @@ git describe --all --contains 43dc2f87931f720f348c9a6ab4c67aa825afac18
 master
 ```
 
+Show the raw content of a commit
+--------------------------------
+
+For the raw commit information associated with the git revision (SHA1, ref, branch name) passed as argument:
+
+* SHA1 of the commit 
+* SHA1 of the tree
+* SHA1 of each parent
+* author
+* commiter
+* commit 
+* TODO
+
+```Shell
+git show --pretty=raw stash@{0}
+
+commit 39ca8025e1a51e5145de72170c3ab5f040c8619b
+tree e69c191ee087c7107619bd567ffbcad42f8944a1
+parent 32ae91471e434b0fecf1b37a97469064f8234f02
+parent 462cdc7970ee99f21cf44c1c14ccefa7a527cc02
+parent 609e724185b0cfbb3f242eaeaf17aa3e4e42e3c4
+author Eric Bouchut <ebouchut@gmail.com> 1487941579 +0100
+committer Eric Bouchut <ebouchut@gmail.com> 1487941579 +0100
+
+    WIP on master: 32ae914 Rcm: Add minimal rcrc
+
+diff --cc rcrc
+index 5aa774c,5aa774c,0000000..bf5eb93
+mode 100644,100644,000000..100644
+--- a/rcrc
++++ b/rcrc
+@@@@ -1,3 -1,3 -1,0 +1,3 @@@@
+  +EXCLUDES="README.md LICENSE"
+  +DOTFILES_DIRS="$HOME/dev/dotfiles"
+--
++++EXCLUDES=""
+
+```
+
 Show the content of a file at a given commit
 --------------------------------------------
 Say you want to see what the file `foo/bar/joe` looks like at the commit `1234560`.
