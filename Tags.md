@@ -97,6 +97,8 @@ TODO
 Delete a local tag
 -------------------
 Here is how to remove the local tag `inception`.
+Make sure you also remove the local tag with the same name.
+
 ```shell
 git tag -d inception
 ```
