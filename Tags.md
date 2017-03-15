@@ -115,6 +115,20 @@ git tag -d inception
 get fetch origin  tag inception
 ``` 
 
+
+Delete a remote tag
+-------------------
+Here is how to remove the tag `inception` from the remote ` origin`.
+```shell
+git push -delete origin inception
+```
+If the above does not work because the version of git does not support it, use instead:
+```shell
+git push origin :inception
+```
+This basically says push noting (on the left side of the colon sign `:`) to the remote tag  named `inception` (on the right side of the colon sign (`:` ), in other words remove it.
+
+
 Push a single tag to a remote
 -----------------------------
 Here is how to push the local tag named `inception` to the remote ` origin`.
@@ -150,15 +164,3 @@ git config --global push.followTags true
 ```
 
 Source: http://stackoverflow.com/a/26438076/386517
-
-Delete a remote tag
--------------------
-Here is how to remove the tag `inception` from the remote ` origin`.
-```shell
-git push -delete origin inception
-```
-If the above does not work because the version of git does not support it, use instead:
-```shell
-git push origin :inception
-```
-This basically says push noting (on the left side of the colon sign `:`) to the remote tag  named `inception` (on the right side of the colon sign (`:` ), in other words remove it.
