@@ -105,13 +105,14 @@ Source:
 
 Thank you [Pat for sharing this tip](https://twitter.com/pat_shaughnessy/status/710067447257305088/photo/1).
 
-## push.default
+push.default
+============
 
 TODO: https://notes.pinboard.in/u:ebouchut/3d0f62b1dc6f06f01dea
 
 
 More
-----
+====
 To read more about git's configuration:
 
 * [Pro Git][progit_config]
@@ -122,8 +123,8 @@ To read more about git's configuration:
 [progit_config]: http://progit.org/book/ch1-5.html "Pro Git Configuration"
 [gitimmersion_config]: http://gitimmersion.com/lab_01.html "Git immersion Config"
 
-Directory of the git commands
-------------------------------
+Git Commands Directory
+======================
 
 To know where your git commands are stored use the `--exec-path` option.
 
@@ -135,7 +136,7 @@ git --exec-path
 Source: [Openwest 2015 - Ingy döt Net - "2 New Powerful Git Commands](https://youtu.be/sxiKRGCruHs?list=WL&t=1486)
 
 Project Root Directory
------------------------
+======================
 
 ```Shell
 git rev-parse --show-toplevel
