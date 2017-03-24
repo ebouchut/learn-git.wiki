@@ -5,6 +5,10 @@
 
 > I’m an intermediate vim user and I learned a lot out of this course because the usage/configuration tips are really helpful. It is also packed with great plugins!
 
+Video Courses
+-------------
+* [Udacity - How to Use Git and Github](https://www.class-central.com/mooc/2661/udacity-how-to-use-git-and-github) (Free)
+
 Git Internals
 -------------
 
