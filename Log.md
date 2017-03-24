@@ -196,7 +196,13 @@ git log origin/master..master
 * `@{u}` denotes the remote branch (`origin/master` in this example). 
 However using @{u} is a generic way to denote the remote branch whatever its name!
 * `HEAD` denotes the current local branch. 
-Likewise it is a generic way to denote the current branch whatever its name.
+Likewise it is a generic way to denote the tip of the current branch whatever its name.
+
+Here is a handy git alias that does exactly this.
+```Shell
+git config --global alias.incoming '!git remote update && git plog ..@{u}'
+```
+It lists the outgoing commits that would be pushed to the remote branch with  `git push origin master`.
 
 
 List commits present on the remote branch but not on the local branch
@@ -219,6 +225,10 @@ git log master..origin/master
 * `@{u}` denotes the remote branch (`origin/master` in this example)
 * `HEAD` denotes the current local branch
 
+Here is a handy git alias that does exactly this, it lists the incoming commits that you would retrieve from the remote branch with `git pull`.
+```Shell
+git config --global alias.incoming '!git remote update && git plog ..@{u}'
+```
 
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
