@@ -198,7 +198,7 @@ However using @{u} is a generic way to denote the remote branch whatever its nam
 * `HEAD` denotes the current local branch. 
 Likewise it is a generic way to denote the tip of the current branch whatever its name.
 
-Here is a handy git alias that does exactly this.
+Here is a handy git alias that does exactly that.
 ```Shell
 git config --global alias.outgoing '!git remote update && git plog @{u}..'
 ```
@@ -225,7 +225,7 @@ git log master..origin/master
 * `@{u}` denotes the remote branch (`origin/master` in this example)
 * `HEAD` denotes the current local branch
 
-Here is a handy git alias that does exactly this, it lists the incoming commits that you would retrieve from the remote branch with `git pull`.
+Here is a handy git alias that does exactly that, it lists the incoming commits that you would retrieve from the remote branch with `git pull`.
 ```Shell
 git config --global alias.incoming '!git remote update && git plog ..@{u}'
 ```
