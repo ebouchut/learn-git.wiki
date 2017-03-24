@@ -200,7 +200,7 @@ Likewise it is a generic way to denote the tip of the current branch whatever it
 
 Here is a handy git alias that does exactly this.
 ```Shell
-git config --global alias.incoming '!git remote update && git plog ..@{u}'
+git config --global alias.outgoing '!git remote update && git plog @{u}..'
 ```
 It lists the outgoing commits that would be pushed to the remote branch with  `git push origin master`.
 
