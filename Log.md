@@ -202,7 +202,7 @@ Here is a handy git alias that does exactly that.
 ```Shell
 git config --global alias.outgoing '!git remote update && git plog @{u}..'
 ```
-It lists the outgoing commits that would be pushed to the remote branch with  `git push origin master`.
+From now on, `git outgoing` lists the outgoing commits that would be pushed to the remote branch with  `git push origin master`.
 [This stackoverflow post](http://stackoverflow.com/a/24186641/386517) explains this visually. 
 
 List commits present on the remote branch but not on the local branch
@@ -225,7 +225,7 @@ git log master..origin/master
 * `@{u}` denotes the remote branch (`origin/master` in this example)
 * `HEAD` denotes the current local branch
 
-Here is a handy git alias that does exactly that, it lists the incoming commits that you would retrieve from the remote branch with `git pull`.
+Here is a handy git alias that does exactly that, `git incoming` lists the incoming commits that you would retrieve from the remote branch with `git pull`. Here is how to create it.
 ```Shell
 git config --global alias.incoming '!git remote update && git plog ..@{u}'
 ```
