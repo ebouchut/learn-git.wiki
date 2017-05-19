@@ -229,7 +229,7 @@ Here is a handy git alias that does exactly that, `git incoming` lists the incom
 ```Shell
 git config --global alias.incoming '!git remote update && git plog ..@{u}'
 ```
-[This stackoverflow post](http://stackoverflow.com/a/24186641/386517) gives a visual clue about what `...`  does. 
+[This stackoverflow post](http://stackoverflow.com/a/24186641/386517) gives a visual clue about what the triple dots (`...`)  does. 
 
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
