@@ -302,6 +302,8 @@ git branch -u origin/my_branch my_branch
 
 # or the longer and more verbose form (which does the same thing)
 git branch --set-upstream-to=origin/my_branch my_branch
+
+git branch -u origin/my_branch my_branch
 ```
 
 * git version >= 1.7.0 
