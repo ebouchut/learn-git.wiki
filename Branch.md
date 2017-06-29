@@ -291,7 +291,7 @@ As far as I know, there is no shorter way to do this.
 Track a Remote Branch
 ---------------------
 
-Here is how to make the existing local branch `my_branch` to track the remote branch `origin/my_branch`,
+Here is how to make the **existing** local branch `my_branch` to track the remote branch `origin/my_branch`,
 depending on the version of git you are using:
 
 * git version >= 1.8
