@@ -122,7 +122,7 @@ Delete a remote tag
 -------------------
 Here is how to remove the tag `inception` from the remote ` origin`.
 ```shell
-git push -delete origin inception
+git push --delete origin inception
 ```
 If the above does not work because the version of git does not support it, use instead:
 ```shell
