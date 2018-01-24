@@ -1,6 +1,16 @@
 Git Log
 =======
 
+
+List commits where a file has been modified
+-------------------------------------------
+
+```shell
+git log --source -- file
+```
+This only logs the commits/refs where `file` has been modified .
+
+
 Revisions
 ---------
 
