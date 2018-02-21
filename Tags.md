@@ -166,3 +166,18 @@ git config --global push.followTags true
 ```
 
 Source: http://stackoverflow.com/a/26438076/386517
+
+Show the Content of a File on a Tag
+-----------------------------------
+
+To view the content of the file `CHANGELOG.md` present in the tag named `1.0`:
+
+```shell
+git show 1.0:CHANGELOG.md
+```
+
+Please note:
+
+- the presence of a colon (`:`) in between the tag name and the file path
+- the **file path** is **relative** to this project's root directory, that is to view the file `src/main/resources/config.properties` do not use a full path but a path relative to this project's directory.
+
