@@ -572,4 +572,5 @@ Please do note:
 - there is a **colon** (`:`) in between the branch name and the file path
 - the **file path** must be **relative** to the project's root directory 
 
-For instance `git show origin/feature/XYZ:src/main/resources/config.properties` 
+For instance to view the content of the file `config.properties` on the `develop` branch:
+`git show develop:src/main/resources/config.properties` 
