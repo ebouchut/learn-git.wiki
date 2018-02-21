@@ -570,4 +570,5 @@ git show origin/master:CHANGELOG.md
 Please do note:
 
 - there is a **colon** (`:`) in between the branch name and the file path
-- the **file path** must be **relative** to the project's root directory `git show origin/feature/XYZ:src/main/resources/config.properties` 
+- the **file path** must be **relative** to the project's root directory 
+  For instance `git show origin/feature/XYZ:src/main/resources/config.properties` 
