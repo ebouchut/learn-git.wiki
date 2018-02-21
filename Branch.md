@@ -558,3 +558,16 @@ This will first off clear the working directory and the cache/index then move th
 # Assuming you are on the branch my_branch
 git reset --hard  origin/my_branch
 ```
+
+Show the Content of a File on a given Branch
+--------------------------------------------
+Here is how to show the content of the file `CHANGELOG.md`  on the branch `origin/master`.
+
+```shell
+git show origin/master:CHANGELOG.md
+````
+
+Please do note:
+
+- there is a **colon** (`:`) in between the branch name and the file path
+- the **file path** must be **relative** to the project's root directory `git show origin/feature/XYZ:src/main/resources/config.properties` 
