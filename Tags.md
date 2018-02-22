@@ -8,14 +8,36 @@ List existing tags
 ------------------
 
 ```shell
-git tag
+git tag -l
 
-  v0.9
-  v1.0
-  v1.1
-  v1.2
+1.8.2.1
+1.8.2.10
+1.8.2.11
+1.8.2.12
+1.8.2.2
 ```
 
+List tags ordered by name
+--------------------------
+
+List existing tags sorted by name but this time  takes into account version numbers for the sort.
+For instance `1.8.2.2` is before `1.8.2.10`.
+
+```shell
+git tag -l | sort -V
+
+1.8.2.1
+1.8.2.2
+1.8.2.10
+1.8.2.11
+1.8.2.12
+```
+
+This is so useful that I created the handy git alias `git tags` for this:
+
+```
+git config --global alias.tags '!git tag -l | sort -V'
+```
 
 List all the tags containing a commit
 --------------------------------------
