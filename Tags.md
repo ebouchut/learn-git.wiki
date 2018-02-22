@@ -17,8 +17,8 @@ git tag -l
 1.8.2.2
 ```
 
-List tags ordered by name
---------------------------
+List tags ordered by name (and version number)
+----------------------------------------------
 
 List existing tags sorted by name but this time  takes into account version numbers for the sort.
 For instance `1.8.2.2` is before `1.8.2.10`.
