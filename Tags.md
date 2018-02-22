@@ -4,8 +4,10 @@ Tags
 A git tag is kind of a _bookmark_ that references a specific commit.
 A good rule of thumb is not to use the same name for a tag and a branch.
 
-List existing tags
-------------------
+List tags
+---------
+
+This list existing tags.
 
 ```shell
 git tag -l
