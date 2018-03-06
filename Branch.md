@@ -351,6 +351,32 @@ This does *not* delete `my_branch` on the remote `origin`.
 git branch -d -r origin/my_branch
 ```
 
+List Branches merged into origin/master
+----------------------------------------
+
+List the **local** branches that have been **merged** into `origin/master`.
+```shell
+git branch --merged origin/master
+```
+
+List the **remote** branches that have been **merged** into `origin/master`.
+```shell
+git branch -r --merged origin/master
+```
+
+List Branches not merged into origin/master
+-------------------------------------------
+
+List the **local** branches that have **not** been **merged** into `origin/master`.
+```shell
+git branch --no-merged origin/master
+```
+
+List the **remote** branches that have **not** been **merged** into `origin/master`.
+```shell
+git branch -r --no-merged origin/master
+```
+
 Compare Branches across Repositories
 -------------------------------------
 
