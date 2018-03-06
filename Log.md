@@ -290,4 +290,13 @@ You can also list the differences on a commit by commit basis.
 git log -u master..develop -- path/to/file 
 ```
 
+Where is the Working Directory
+------------------------------
+
+```shell
+git rev-parse --show-toplevel
+
+/Users/eric/dev/project
+```
+
 
