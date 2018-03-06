@@ -2,6 +2,51 @@ Git Log
 =======
 
 
+Compare (a File in) a Branch against the Working Directory
+-------------------------------------------------------
+
+Here is how to compare the branch `master` against the current working directory.
+
+```shell
+git diff master .
+```
+
+Below I compare the file `CHANGELOG.md` on the tip of branch `master` against the one in the working directory.
+
+```shell
+git diff master -- CHANGELOG.md
+```
+
+Compare (a File in) a Branch against the Staging Area
+-----------------------------------------------------
+
+Here is how to compare the branch `master` against the content of the staging area.
+
+```shell
+git diff --staged master 
+```
+
+Below I compare the file `CHANGELOG.md` on the tip of branch `master` against the one in the staging area.
+
+```shell
+git diff --staged master -- CHANGELOG.md
+```
+
+Compare (a File in) 2 Branches
+------------------------------
+
+Here is how to compare the branches `master` and `develop`.
+
+```shell
+git diff master develop
+```
+
+Below I compare the file `CHANGELOG.md` on the tip of branch `master` with the one on `develop`.
+
+```shell
+git diff master develop -- CHANGELOG.md
+```
+
 List commits where a file has been modified
 -------------------------------------------
 
