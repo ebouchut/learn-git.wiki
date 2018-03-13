@@ -454,10 +454,10 @@ My understanding is that the ref_name of a:
 * *local*  branch starts with `refs/heads/`
 * *remote* branch (from the remote `origin`) starts with `refs/remotes/origin`
 
-Most of the time we do not use the full ref name of a branch `ref/heads/master` but its shorter form `master`.
+Most of the time we do not use the full ref name of a branch `refs/heads/master` but its shorter form `master`.
 This works as long as there is no ambiguity!
 
-The shortcut `origin/my_branch` is ambiguous here because it may refer to both full ref names `ref/heads/origin/my_branch` and `ref/remotes/origin/my_branch`.
+The shortcut `origin/my_branch` is ambiguous here because it may refer to both full ref names `refs/heads/origin/my_branch` and `refs/remotes/origin/my_branch`.
 
 
 ### Fix the problem
@@ -474,9 +474,9 @@ git branch my_branch origin/my_branch
 
 * You have made modifications on this branch
 
-Rename the branch using its non ambiguous name (the long ref name: `ref/heads/origin/my_branch`)
+Rename the branch using its non ambiguous name (the long ref name: `refs/heads/origin/my_branch`)
 ```shell
-git branch -m ref/heads/origin/my_branch  my_branch
+git branch -m refs/heads/origin/my_branch  my_branch
 ```
 
 Keep files aside (stash)
