@@ -420,7 +420,7 @@ git branch origin/my_branch
 ```
 We end up with a local branch named `origin/my_branch`.
 
-From now on each time you interact with the remote (`git push`, `git pull`) you will should this error.
+From now on each time you interact with the remote (`git push`, `git pull`) you will see this error.
 Git finds a local branch named `origin/my_branch` which is an **ambiguous** name reference because of the remote branch with the same name `origin/my_branch`.
 
 ### What is happening here?
