@@ -1,12 +1,12 @@
-Convert CR/LF into LF
----------------------
+fatal: CRLF would be replaced by LF in file
+--------------------------------------------
 
 When trying to add a file that contains `CR+LF`to the index (staging area), git refuses to do it and displays this fatal error 
 `fatal: CRLF would be replaced by LF in file_with_crlf.txt`
 
 ```Shell
 git add file_with_crlf.txt
-fatal: CRLF would be replaced by LF in file_with_crlf.txt
+Error: fatal: CRLF would be replaced by LF in file_with_crlf.txt
 ```
 
 FYI, I'm running git on MacOS and configured git like so `git config --global core.crlf input`,
@@ -14,7 +14,7 @@ which means that when I commit text files to the repository git converts `CR+LF`
 
 However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
 
-### To fix this issue
+### Convert CR+LF into LF
 
 Convert `CR/LF` into `LF` in the file `file_with_crlf.txt` before adding it to the index.
 
@@ -25,6 +25,12 @@ git add file_with_crlf.txt       # No fatal error this time
 ```
 
 where `-k` asks _dos2unix_ to keep the file dates unchanged
+
+core.autocrlf
+--------------
+
+- On *Windows*: `git config --global core.autocrlf true`.
+- On *Linux*: `git config core.autocrlf input`.
 
 What the character set encoding of a file?
 ------------------------------------------
