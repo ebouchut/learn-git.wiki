@@ -14,18 +14,17 @@ which means that when I commit text files to the repository git converts `CR+LF`
 
 However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
 
-To fix this issue
+### To fix this issue
 
 Convert `CR/LF` into `LF` in the file `file_with_crlf.txt` before adding it to the index.
 
 ```Shell
 dos2unix -k file_with_crlf.txt
 
-git add file_with_crlf.txt
-# No fatal error this time
+git add file_with_crlf.txt       # No fatal error this time
 ```
 
-where `-k` asks __does2unix_ to keep the file dates unchanged
+where `-k` asks _dos2unix_ to keep the file dates unchanged
 
 What the character set encoding of a file?
 ------------------------------------------
