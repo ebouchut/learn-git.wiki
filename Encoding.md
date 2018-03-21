@@ -1,10 +1,30 @@
 ## Convert CR/LF into LF
 
-Convert CR/LF in the input file `input_file_with_crlf.txt` and writes the result into the file `output_file_with_lf.txt`.
+When trying to add a file that contains `CR+LF`to the index (staging area), git refuses to do it and displays this fatal error 
+`fatal: CRLF would be replaced by LF in file_with_crlf.txt`
 
 ```Shell
-dos2unix -k -n input_file_with_crlf.txt  output_file_with_lf.txt
+git add file_with_crlf.txt
+fatal: CRLF would be replaced by LF in file_with_crlf.txt
 ```
+
+FYI, I'm running git on MacOS and configured git like so `git config --global core.crlf = input`,
+which means that when I commit files to the repository git converts `CR+LF` into `LF`.
+
+However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
+
+To fix this issue
+
+Convert `CR/LF` into `LF` in the file `file_with_crlf.txt` before adding it to the index.
+
+```Shell
+dos2unix -k file_with_crlf.txt
+
+git add file_with_crlf.txt
+# No fatal error this time
+```
+
+where `-k` asks __does2unix_ to keep the file dates unchanged
 
 ## What the character set encoding of a file?
 
