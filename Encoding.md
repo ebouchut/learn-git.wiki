@@ -8,7 +8,7 @@ git add file_with_crlf.txt
 fatal: CRLF would be replaced by LF in file_with_crlf.txt
 ```
 
-FYI, I'm running git on MacOS and configured git like so `git config --global core.crlf = input`,
+FYI, I'm running git on MacOS and configured git like so `git config --global core.crlf input`,
 which means that when I commit files to the repository git converts `CR+LF` into `LF`.
 
 However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
