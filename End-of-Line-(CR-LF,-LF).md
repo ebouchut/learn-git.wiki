@@ -35,15 +35,15 @@ where `-k` asks _dos2unix_ to keep the file dates unchanged
 core.autocrlf
 --------------
 
-- On *Windows*: `git config --global core.autocrlf true`
-- On *Linux*: `git config core.autocrlf input`
+- On *Windows*: **`git config --global core.autocrlf true`**
+
+  When committing a text file to the repository git replaces `CR+LF` with `LF`.
+  When checking out a text file from the repository git replaces `LF` with `CR+LF`.
+ 
+- On *Linux*: **`git config core.autocrlf input`**
+
+  When committing a text file to the repository git replaces `CR+LF` with `LF`.
+  When checking out a text file from the repository git does not do any replacement.
 
 [Why?](https://stackoverflow.com/q/3206843/386517)
-
-What the character set encoding of a file?
-------------------------------------------
-
-```Shell
-file -i  my_file
-```
 
