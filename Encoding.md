@@ -29,8 +29,8 @@ where `-k` asks _dos2unix_ to keep the file dates unchanged
 core.autocrlf
 --------------
 
-- On *Windows*: `git config --global core.autocrlf true`.
-- On *Linux*: `git config core.autocrlf input`.
+- On *Windows*: `git config --global core.autocrlf true`
+- On *Linux*: `git config core.autocrlf input`
 
 [Why?](https://stackoverflow.com/q/3206843/386517)
 
