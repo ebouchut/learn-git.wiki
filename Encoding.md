@@ -11,6 +11,7 @@ Error: fatal: CRLF would be replaced by LF in file_with_crlf.txt
 
 FYI, I'm running git on MacOS and configured git like so `git config --global core.crlf input`,
 which means that when I commit text files to the repository git converts `CR+LF` into `LF`.
+It however does not do this conversion the other way around (ie. when I check out files from the repository).
 
 However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
 
