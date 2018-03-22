@@ -1,4 +1,4 @@
-Welcome to the learning-git wiki!
+Welcome to the learn-git wiki!
 
 
 
