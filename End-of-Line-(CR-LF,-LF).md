@@ -23,7 +23,7 @@ The solution is to convert `CR+LF` to `LF` before adding this file to the index.
 Convert CR+LF into LF
 ---------------------
 
-Here is how to convert `CR/LF` into `LF` in a text file `file_with_crlf.txt` (before adding it to the index).
+Here is how to convert `CR+LF` into `LF` in a text file `file_with_crlf.txt` (before adding it to the index).
 
 ```Shell
 dos2unix -k file_with_crlf.txt
