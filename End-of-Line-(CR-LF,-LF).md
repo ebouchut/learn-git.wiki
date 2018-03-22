@@ -45,6 +45,8 @@ When checking out a text file from the repository git replaces `LF` with `CR+LF`
 When committing a text file to the repository git replaces `CR+LF` with `LF`. 
 When checking out a text file from the repository git does not do any replacement.
 
-Sources:
+Sources
+-------
+
 - https://stackoverflow.com/q/3206843/386517
 - http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/
