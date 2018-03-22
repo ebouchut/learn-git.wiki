@@ -1,8 +1,9 @@
 fatal: CRLF would be replaced by LF in file
 --------------------------------------------
 
-When trying to add a file that contains `CR+LF`to the index (staging area), git refuses to do it and displays this fatal error 
-`fatal: CRLF would be replaced by LF in file_with_crlf.txt`
+When trying to add a file that contains `CR+LF` to the index (staging area), 
+git refuses to do it and displays this fatal error 
+    `fatal: CRLF would be replaced by LF in file_with_crlf.txt`
 
 ```Shell
 git add file_with_crlf.txt
@@ -13,7 +14,11 @@ FYI, I'm running git on MacOS and configured git like so `git config --global co
 which means that when I commit text files to the repository git converts `CR+LF` into `LF`.
 It however does not do this conversion the other way around (ie. when I check out files from the repository).
 
-However in this case I try to stage (ie. add to the index) a file with `CR+LF` that comes from Windows.
+I add to the index a file with `CR+LF` (that comes from Windows) but git refuses to do so because this operation cannot be reversed. Why?  When git stores this text file to the repository it replaces the `CR+LF` with `LF`, and this is perfectly fine. However when copying this file from the repository to the working directory (checking it out) it leaves `LF` unchanged and won't perform the opposite operation.
+Why this error?
+Git uses this fatal error message to inform us the file may be inconsistent once checked out from the repository, because it won't contain the `CR+LF` it had initially but `LF` instead.
+
+The solution is to convert `CR+LF` to `LF` before adding this file to the index.
 
 ### Convert CR+LF into LF
 
