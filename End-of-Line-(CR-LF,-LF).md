@@ -20,7 +20,8 @@ Git uses this fatal error message to inform us the file may be inconsistent once
 
 The solution is to convert `CR+LF` to `LF` before adding this file to the index.
 
-### Convert CR+LF into LF
+Convert CR+LF into LF
+---------------------
 
 Convert `CR/LF` into `LF` in the file `file_with_crlf.txt` before adding it to the index.
 
