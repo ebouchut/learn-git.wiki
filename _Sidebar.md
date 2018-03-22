@@ -1,6 +1,6 @@
 * [[Configuration]]
   * [[Ignore Files and Folders]]
-  * [[Encoding]]
+  * [[End of Line (CR+LF, LF)]]
 * [[Branch]]
 * [[Commit]]
 * [[Internal]]
