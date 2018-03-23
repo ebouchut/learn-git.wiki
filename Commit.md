@@ -193,7 +193,7 @@ For the raw commit information associated with the git revision (SHA1, ref, bran
 * Author Date
 * Committer
 * Committer Date
-* commit 
+* Commit Message
 
 
 ```Shell
@@ -224,6 +224,7 @@ mode 100644,100644,000000..100644
 
 Show the content of a file at a given commit
 --------------------------------------------
+
 Say you want to see what the file `foo/bar/joe` looks like at the commit `1234560`.
 ```Shell
 git show 1234560:foo/bar/joe
@@ -238,8 +239,19 @@ git show :foo/bar/joe
 #   git show HEAD:foo/bar/joe
 ```
 
+Show the content of the file `README.md` as present in the tag `v1.9.3`.
+```
+git show v1.9.3:CHANGELOG.md
+```
+
+Show the content of the file `README.md` as present in the branch `origin/release/1.9.4`.
+```
+git show origin/release/1.9.4:README.md
+```
+
 Retrieve the content of a file at a given commit
 ------------------------------------------------
+
 Say you want to get the file `foo/bar/joe` at the commit `1234560`.
 ```Shell
 git checkout 1234560 -- foo/bar/joe
