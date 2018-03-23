@@ -9,6 +9,4 @@
 * [[Submodule]]
 * [[Subrepo]]
 * [[Tags]]
-* [[Links]]
-* [[Podcasts]]
-* [[Videos]]
+* [[Resources]]
