@@ -189,10 +189,12 @@ For the raw commit information associated with the git revision (SHA1, ref, bran
 * SHA1 of the commit 
 * SHA1 of the tree
 * SHA1 of each parent
-* author
-* commiter
+* Author
+* Author Date
+* Committer
+* Committer Date
 * commit 
-* TODO
+
 
 ```Shell
 git show --pretty=raw stash@{0}
