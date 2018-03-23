@@ -423,7 +423,7 @@ We end up with a local branch named `origin/my_branch`.
 From now on each time you interact with the remote (`git push`, `git pull`) you will see this error.
 Git finds a local branch named `origin/my_branch` which is an **ambiguous** name reference because of the remote branch with the same name `origin/my_branch`.
 
-### What is happening here?
+### What is the Problem?
 
 I found 2 ways to find to spot the problem:
 
@@ -436,8 +436,9 @@ git branch -lvv  # Output: branch_name SHA-1 [tracked_remote_branch] latest_comm
 * master           bf3d207 [origin/master] Add postgres support
   origin/my_branch abc1234                 Fix Bug #12345
 ```
-You can see the misnamed local branch `origin/my_branch` does **not** track a remote branch.
+You can see the misnamed local branch `origin/my_branch` does **not** track a remote branch (because there is no remote branch name in between square brackets).
 
+You can also list all the references that contains `origin/my_branch`.
 
 ```shell
 git show-ref  origin/my_branch
@@ -446,7 +447,7 @@ abc123493885415d89d70dcad55e561ccd0df417 commit	refs/heads/origin/my_branch
 aab15e599727918323b7fd7604df536cae316b2c commit	refs/remotes/origin/my_branch
 ```
 
-My understanding is that the ref_name of a:
+References of a:
 
 * *local*  branch starts with `refs/heads/`
 * *remote* branch (from the remote `origin`) starts with `refs/remotes/origin`
