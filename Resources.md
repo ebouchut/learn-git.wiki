@@ -3,7 +3,7 @@ Git Resources
 
 Links
 -----
-
+* [Git Flight Rules](https://github.com/k88hudson/git-flight-rules)
 * Git for **Visual** Learners
     * [Git Resources for Visual Learners](https://changelog.com/posts/git-resources-for-visual-learners)
     * [ExplainGitWithD3](https://web.archive.org/web/20170620102259/www.wei-wang.com/ExplainGitWithD3/)
