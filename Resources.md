@@ -6,7 +6,7 @@ Links
 
 * Git for **Visual** Learners
     * https://changelog.com/posts/git-resources-for-visual-learners
-    * http://www.wei-wang.com/ExplainGitWithD3/
+    * [ExplainGitWithD3](https://web.archive.org/web/20170620102259/www.wei-wang.com/ExplainGitWithD3/)
     * https://marklodato.github.io/visual-git-guide/index-en.html
     * http://pcottle.github.io/learnGitBranching/
 * **Commit Message**
