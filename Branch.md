@@ -440,12 +440,9 @@ You can see the misnamed local branch `origin/my_branch` does **not** track a re
 
 
 ```shell
-git for-each-ref  # Ouput: SHA-1 type ref_name
+git show-ref  origin/my_branch
 
-bf3d20793885415d89d70dcad55e561ccd0df417 commit	refs/heads/master
 abc123493885415d89d70dcad55e561ccd0df417 commit	refs/heads/origin/my_branch
-5ffc7c6c294baece6741eb3035e110d506c60397 commit	refs/remotes/origin/HEAD
-5ffc7c6c294baece6741eb3035e110d506c60397 commit	refs/remotes/origin/master
 aab15e599727918323b7fd7604df536cae316b2c commit	refs/remotes/origin/my_branch
 ```
 
@@ -457,24 +454,30 @@ My understanding is that the ref_name of a:
 Most of the time we do not use the full ref name of a branch `refs/heads/master` but its shorter form `master`.
 This works as long as there is no ambiguity!
 
-The shortcut `origin/my_branch` is ambiguous here because it may refer to both full ref names `refs/heads/origin/my_branch` and `refs/remotes/origin/my_branch`.
+The shortcut `origin/my_branch` is ambiguous here because it can refer to 2 full ref names:
+- `refs/heads/origin/my_branch` 
+- `refs/remotes/origin/my_branch`.
 
 
 ### Fix the problem
 
+Using the full ref name of the branch like `refs/remotes/origin/my_branch` is possible to remove ambiguity but is not a long term solution.
 I see two options:
 
-* You do not have modifications on this local branch, remove it and recreate it this time using the correct syntax, like so:
+* You do not have modifications on this local branch:
+
+In this case, *remove it and recreate the branch* this time using the correct syntax, like so:
 
 ```shell
-git checkout master  # or whatever *other* branch or else git branch -d won't work
+git checkout master
+
 git branch -D origin/my_branch
 git branch my_branch origin/my_branch
 ```
 
-* You have made modifications on this branch
+* You have commits on the branch that are not yet pushed to `origin`
 
-Rename the branch using its non ambiguous name (the long ref name: `refs/heads/origin/my_branch`)
+In this cse, *rename the branch using its non ambiguous full name (the long ref name: `refs/heads/origin/my_branch`)
 ```shell
 git branch -m refs/heads/origin/my_branch  my_branch
 ```
