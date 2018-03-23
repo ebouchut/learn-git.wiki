@@ -2,30 +2,23 @@ Git Resources
 =============
 
 Links
-=====
+-----
 
-For the Visual Learners
------------------------
-
-* https://changelog.com/posts/git-resources-for-visual-learners
-* http://www.wei-wang.com/ExplainGitWithD3/
-* https://marklodato.github.io/visual-git-guide/index-en.html
-* http://pcottle.github.io/learnGitBranching/
-
-Commit Message
---------------
-
-* https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
-* https://chris.beams.io/posts/git-commit/
-* http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-
-FAQ
----
-
-* http://ohshitgit.com/ (Thanks Vincent)
+* Git for Visual Learners
+    * https://changelog.com/posts/git-resources-for-visual-learners
+    * http://www.wei-wang.com/ExplainGitWithD3/
+    * https://marklodato.github.io/visual-git-guide/index-en.html
+    * http://pcottle.github.io/learnGitBranching/
+* Commit Message
+    * https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
+    * https://chris.beams.io/posts/git-commit/
+    * http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* FAQ
+    * http://ohshitgit.com/ (Thanks Vincent)
 
 Podcasts
-==========
+--------
 
+* [All Things Git](https://www.allthingsgit.com/)
 * [Git Minutes](http://www.gitminutes.com/)
 * [Git Tips with Chris Hunt](https://www.briefs.fm/git-tips)
