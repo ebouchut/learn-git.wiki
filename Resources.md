@@ -1,8 +1,8 @@
 Git Resources
 =============
 
-Interesting Links about Git
-============================
+Links
+=====
 
 For the Visual Learners
 -----------------------
@@ -24,4 +24,8 @@ FAQ
 
 * http://ohshitgit.com/ (Thanks Vincent)
 
+Podcasts
+==========
 
+* [Git Minutes](http://www.gitminutes.com/)
+* [Git Tips with Chris Hunt](https://www.briefs.fm/git-tips)
