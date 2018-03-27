@@ -4,10 +4,10 @@ Tags
 A git tag is kind of a _bookmark_ that references a specific commit.
 A good rule of thumb is not to use the same name for a tag and a branch.
 
-List tags
----------
+List Local Tags
+----------------
 
-This list existing tags.
+This list the tags available locally.
 
 ```shell
 git tag -l
@@ -40,6 +40,23 @@ This is so useful that I created the handy git alias `git tags` for this:
 ```
 git config --global alias.tags '!git tag -l | sort -V'
 ```
+
+List Remote Tags
+----------------
+
+Here is how to list the tags available on the remote `origin`.
+
+```shell
+git ls-remote --tags origin
+
+04ca0b7cb8681dddd7948e12c93cad29e171e4c1        refs/tags/1.2.0
+f8f8719f39db720b40b2274c393306e4027d6c1f        refs/tags/1.2.0^{}
+743511e577466368fafe874f2375b8e4c4aab087        refs/tags/1.2.1
+b3ea6f6bee3c530479a67e04b62859d866263a71        refs/tags/1.2.1^{}
+6d47c806039ca54c9a37c324e4a6b826e241153d        refs/tags/1.3.0
+00432c2fa059b24fdbf30b59fd4304a161ffb4d5        refs/tags/1.3.0^{}
+```
+
 
 List all the tags containing a commit
 --------------------------------------
