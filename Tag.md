@@ -1,4 +1,4 @@
-Tags
+Tag
 =====
 
 A git tag is kind of a _bookmark_ that references a specific commit.
