@@ -15,7 +15,7 @@ Links
     * https://chris.beams.io/posts/git-commit/
     * http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 * **FAQ**
-    * [Code Q&A](https://code.i-harness.com/en/tagged/git)
+    * [Code Q&A](https://code.i-harness.com/en/tagged/git) ⭐️ 
     * http://ohshitgit.com/ (Thanks Vincent)
 
 Podcasts
