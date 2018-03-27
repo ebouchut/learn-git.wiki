@@ -3,7 +3,6 @@
   * [[End of Line (CR+LF, LF)]]
 * [[Branch]]
 * [[Commit]]
-* [[Internal]]
 * [[Log]]
 * [[Remote]]
 * [[Submodule]]
