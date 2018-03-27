@@ -7,5 +7,5 @@
 * [[Remote]]
 * [[Submodule]]
 * [[Subrepo]]
-* [[Tags]]
+* [[Tag]]
 * [[Resources]]
