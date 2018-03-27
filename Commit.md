@@ -197,29 +197,48 @@ For the raw commit information associated with the git revision (SHA1, ref, bran
 
 
 ```Shell
-git show --pretty=raw stash@{0}
+ git show --pretty=raw HEAD                                                                                                            
 
-commit 39ca8025e1a51e5145de72170c3ab5f040c8619b
-tree e69c191ee087c7107619bd567ffbcad42f8944a1
-parent 32ae91471e434b0fecf1b37a97469064f8234f02
-parent 462cdc7970ee99f21cf44c1c14ccefa7a527cc02
-parent 609e724185b0cfbb3f242eaeaf17aa3e4e42e3c4
-author Eric Bouchut <ebouchut@gmail.com> 1487941579 +0100
-committer Eric Bouchut <ebouchut@gmail.com> 1487941579 +0100
+commit 7d35dc219fcbb98a293c3c7881e1dd80ab9151e1
+tree 30695b87cce4814dcb04c61ecc502b3c2eb5feb8
+parent caa1546c5266fba6deb9ce86b563623badefafcd
+author Eric Bouchut <ebouchut@gmail.com> 1522153547 +0200
+committer Eric Bouchut <ebouchut@gmail.com> 1522153551 +0200
 
-    WIP on master: 32ae914 Rcm: Add minimal rcrc
+    Git: Add git alias "untrack"
 
-diff --cc rcrc
-index 5aa774c,5aa774c,0000000..bf5eb93
-mode 100644,100644,000000..100644
---- a/rcrc
-+++ b/rcrc
-@@@@ -1,3 -1,3 -1,0 +1,3 @@@@
-  +EXCLUDES="README.md LICENSE"
-  +DOTFILES_DIRS="$HOME/dev/dotfiles"
---
-+++EXCLUDES=""
+    This removes a file from the git index.
+    The side effect is that the file will be removed from the repository
+    on the next commit
 
+diff --git a/tag-git/gitconfig b/tag-git/gitconfig
+index d521135..9b4f290 100644
+--- a/tag-git/gitconfig
++++ b/tag-git/gitconfig
+@@ -33,6 +33,7 @@
+        tags = !git tag -l | sort -V
+        stashpp = ![[ -z $(git status --porcelain -uno) ]] && git pull || git stash && git pull && git stash pop
+        aliases = !git config --get-regexp 'alias.*' | colrm 1 6 | sed 's/[ ]/ = /'
++       untrack = rm --cache --
+ [apply]
+        whitespace = nowarn
+ [core]
+```
+Another option using the plumbing command `cat-file`.
+
+```Shell
+ git cat-file -p HEAD                                                                                                                 
+
+tree 30695b87cce4814dcb04c61ecc502b3c2eb5feb8
+parent caa1546c5266fba6deb9ce86b563623badefafcd
+author Eric Bouchut <ebouchut@gmail.com> 1522153547 +0200
+committer Eric Bouchut <ebouchut@gmail.com> 1522153551 +0200
+
+Git: Add git alias "untrack"
+
+This removes a file from the git index.
+The side effect is that the file will be removed from the repository
+on the next commit
 ```
 
 Show the content of a file at a given commit
