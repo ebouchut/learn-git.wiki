@@ -48,8 +48,8 @@ The colon acts as a separator in between the name of the local branch to push an
 In the example above pushing nothing (no local branch) to the remote branch `my_branch` has the effect of removing the remote branch `my_branch`.
 
 
-List the Local Branches
------------------------
+List Local Branches
+-------------------
 
 The below command list the local branches and gives you a hint about the branch you are currently sitting on. 
 ```shell
@@ -70,8 +70,8 @@ or
 git rev-parse --abbrev-ref HEAD
 ```
 
-List the Remote Branches
-------------------------
+List Remote Branches
+--------------------
 
 ```shell
 git branch -r
@@ -82,12 +82,16 @@ git branch -r
 Each remote branch is prefixed with the remote name followed by a slash ('/').
 
 
-List the branches containing a commit
--------------------------------------
+List Local and Remote Branches
+------------------------------
 
-Here is how to list the name of the branches containing the commit whose SHA-1 is `123456`.
 ```Shell
-git branch --all --contains 123456
+git branch -a
+ * master
+   my_branch
+   origin/batch-to-cassandra
+   origin/json-serialization-tests
+   origin/master
 ```
 
 Jump on a Branch
