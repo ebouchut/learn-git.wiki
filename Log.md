@@ -335,7 +335,8 @@ You can also list the differences on a commit by commit basis.
 git log -u master..develop -- path/to/file 
 ```
 
-Where is the Working Directory
+
+Where is the Working Directory?
 ------------------------------
 
 ```shell
@@ -345,3 +346,28 @@ git rev-parse --show-toplevel
 ```
 
 
+List the commits of a deleted file
+----------------------------------
+
+```Shell
+git plog --full-history -- path/to/deleted_file
+```
+
+
+List the deleted files 
+-----------------------------
+
+Each line contains (among other things) the path of a removed file and the SHA1 of commit that removed it.
+
+
+```Shell
+log --diff-filter=D --summary | sed -n -e '/^commit/h' -e '\:/:{' -e G -e 's/\ncommit \(.*\)/ \1/gp' -e '}'
+```
+
+
+Restore a deleted file
+----------------------
+
+```Shell
+git checkout $SHA1_OF_COMMIT_THAT_REMOVED_FILE~1 -- path/to/removed_file
+```
