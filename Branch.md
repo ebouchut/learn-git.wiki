@@ -132,6 +132,7 @@ git checkout -b my_branch --track origin/my_branch
 
 * When using git **version >= `1.6.6`** (Option 2)
 
+If there is single remote with a branch named `my_branch` 
 ```Shell
 git fetch
 git checkout my_branch
@@ -139,10 +140,11 @@ git checkout my_branch
 Branch my_branch set up to track remote branch my_branch from origin.
 Switched to a new branch 'my_branch'
 ```
+If **multiple remotes** have a branch named `my_branch`**, use this instead to indicate the one you want:
 
-*NOTE* you have to use `my_branch`, not `origin/my_branch` as git guesses the remote containing the branch `my_branch`.
-However, this option **does not work if** you have **multiple remotes with a branch named `my_branch`**.
-In this case git cannot guess which one to use and you need to explicitly mention the remote like so `git checkout -b my_branch --track origin/my_branch`.
+```Shell
+git checkout -b my_branch --track origin/my_branch
+```
 
 Stale Branches
 --------------
