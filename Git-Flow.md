@@ -19,12 +19,14 @@ Feature
 -------
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
+
 [TODO]
 
 Release
 --------
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#release)
+
 [TODO]
 
 Hotfix
