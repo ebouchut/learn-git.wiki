@@ -104,9 +104,8 @@ git flow hotfix publish A.B.C
 ```
 
 If your git flow implementation does not provide the *publish* sub-command, then use instead 
-```
-git push origin hotfix/A.B.C
-```
+>
+> git push origin hotfix/A.B.C
 
 
 ### Finish a Hotfix
