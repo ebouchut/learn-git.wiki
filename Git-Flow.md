@@ -29,7 +29,11 @@ Hotfix
 ------
 
 https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes
-git hotfix start A.B.C.D  # https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac#create-a-hotfix-branch
+
+```Shell
+git hotfix start A.B.C.D
+```
+[Here are the commands git flow runs under the hood to start a hotfix](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac#create-a-hotfix-branch)
 
 
 ### Publish a hotfix branch
