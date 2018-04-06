@@ -2,7 +2,7 @@
 Installation
 ------------
 
-# Windows and Linux
+### Windows and Linux
 
 https://danielkummer.github.io/git-flow-cheatsheet/#setup
 
