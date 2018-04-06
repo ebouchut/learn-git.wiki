@@ -8,4 +8,5 @@
 * [[Submodule]]
 * [[Subrepo]]
 * [[Tag]]
+* [[Git Flow]]
 * [[Resources]]
