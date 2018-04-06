@@ -30,8 +30,11 @@ Hotfix
 
 https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes
 
+### Start a Hotfix
+
 ```Shell
 git hotfix start A.B.C.D
+# You are now on the branch hotfix/A.B.C.D  ready to commit fixes
 ```
 
 A hotfix branch starts off  `master`. 
