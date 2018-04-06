@@ -13,7 +13,7 @@ What is git flow?
 -----------------
 
 It is superset of git sub-commands starting with `git flow` that automates the [above recurrent and error prone tasks](#workflows).
-You type less boilerplate git commands and then have more time to focus more on what you really need/love to do.
+It helps you type less boilerplate git commands and then have more time to focus more on what you really need/love to do.
 
 
 Setup
