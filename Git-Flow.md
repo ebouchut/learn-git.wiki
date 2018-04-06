@@ -2,11 +2,19 @@
 Installation
 ------------
 
+# Windows and Linux
+
 https://danielkummer.github.io/git-flow-cheatsheet/#setup
 
+### MacOS
+
+```
+brew install git-flow-avh
+```
 
 Configuration
 -------------
+
 https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
 ```
