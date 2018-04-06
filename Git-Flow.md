@@ -42,10 +42,10 @@ FYI, this adds at least the following to the git config file (`.git/config`).
 Workflows
 ----------
 
-*Git flow* provides 3 workflows to:
+*Git flow* provides 3 workflows to update the code base:
 
-- [Add a **new feature** to the code base or **fix a non urgent bug**](#feature)
-- [**Release a new version** of the code base](#release)
+- [Add a **new feature** or **fix a non urgent bug**](#feature)
+- [**Release a new version**](#release)
 - [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
 Feature
