@@ -39,15 +39,16 @@ git hotfix start A.B.C.D
 
 A hotfix branch starts off  `master`. 
 Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
-```
-git checkout -b hotfix/A.B.C.D master
-```
+> `git checkout -b hotfix/A.B.C.D master`
 
 
 ### Publish a hotfix branch
 
 The command is `git flow hotfix publish A.B.C.D`  but your mileage may vary, because maybe it is not considered a common use case to push a hotfix branch to the remote repository.
-If it does not exist, this is the case on MacOS for instance, then use instead `git push origin hotfix/A.B.C.D`
+If it does not exist, this is the case on MacOS for instance, then use instead 
+```
+git push origin hotfix/A.B.C.D
+```
 
 
 ### Finish a Hotfix
@@ -56,7 +57,16 @@ If it does not exist, this is the case on MacOS for instance, then use instead `
 git hotfix finish A.B.C.D
 ```
 
-[Here are the commands git flow is running under the hood to finish the hotfix](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac#finalize-a-hotfix-branch)
+Here are the commands git flow is running under the hood to finish the hotfix:
+> git checkout master
+> git merge --no-ff hotfix/A.B.C.D
+>
+> git tag -a A.B.C.D
+>
+> git checkout develop
+> git merge --no-ff hotfix/A.B.C.D
+>
+> git branch -d hotfix/A.B.C.D
 
 
 Hotfix and Release Tag
