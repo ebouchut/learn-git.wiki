@@ -42,6 +42,9 @@ FYI, this adds at least the following to the git config file (`.git/config`).
 Feature
 -------
 
+This is how we add a new feature or fix a bug (that is not an emergency) to the code base.
+For urgent bug fix cf. [Hotfix](#hotfix).
+
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
 
 [TODO]
@@ -55,6 +58,8 @@ Release
 
 Hotfix
 ------
+
+We use this process when something goes wrong in production and needs to be fixed quickly.
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes)
 
