@@ -8,8 +8,13 @@ Workflows
 - [**Release a new version**](#release)
 - [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
+
+What is git flow?
+-----------------
+
 It is superset of git sub-commands starting with `git flow` that automates the above recurrent and error prone tasks.
 You type less boilerplate git commands and then have more time to focus more on what you really need/love to do.
+
 
 Setup
 ------
