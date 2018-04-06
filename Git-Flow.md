@@ -2,11 +2,13 @@
 Workflows
 ----------
 
-*Git flow* provides 3 workflows to update the code base:
+*Git flow* provides 3 workflows to update the code base in a git repository:
 
 - [Add a **new feature** or **fix a non urgent bug**](#feature)
 - [**Release a new version**](#release)
 - [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
+
+It is superset of git sub-commands starting with `git flow` that automates the above recurrent and error prone tasks.
 
 Setup
 ------
