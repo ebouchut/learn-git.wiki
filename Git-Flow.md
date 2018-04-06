@@ -36,6 +36,8 @@ brew install git-flow-avh
 https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
 ```
+git checkout develop
+git checkout master
 git flow init
 ```
 Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have an existing project with a naming convention for branch(es) that does not match the default git flow convention.
