@@ -28,7 +28,7 @@ https://danielkummer.github.io/git-flow-cheatsheet/#release
 Hotfix
 ------
 
-https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes
+[Here is a visual representation of a hotfix](https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes)
 
 ### Start a Hotfix
 
