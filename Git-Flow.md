@@ -77,8 +77,14 @@ Here is the command _git flow_ runs under the hood to start the hotfix, so you d
 
 ### Publish a hotfix branch
 
-The command is `git flow hotfix publish A.B.C`  but your mileage may vary, because maybe it is not considered a common use case to push a hotfix branch to the remote repository.  
-If the sub-command `publish` does not exist (as on MacOS for instance), then use instead 
+Your mileage may vary here, because this command does not exist in all `git flow` implementations, maybe because pushing a hotfix branch to the remote is not considered a use-case common enough.
+It however may prove to be useful when a hotfix requires several developper to commit code to a hotfix branch.
+
+```
+git flow hotfix publish A.B.C
+```
+
+If your git flow implementation does not provide the *publish* sub-command, then use instead 
 ```
 git push origin hotfix/A.B.C
 ```
