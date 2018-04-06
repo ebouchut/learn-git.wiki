@@ -66,41 +66,41 @@ We use this process when something goes wrong in production and needs to be fixe
 ### Start a Hotfix
 
 ```Shell
-git hotfix start A.B.C.D
-# You are now on the branch hotfix/A.B.C.D  ready to commit fixes
+git hotfix start A.B.C
+# You are now on the branch hotfix/A.B.C  ready to commit fixes
 ```
 
 A hotfix branch starts off  `master`. 
 Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
-> `git checkout -b hotfix/A.B.C.D master`
+> `git checkout -b hotfix/A.B.C master`
 
 
 ### Publish a hotfix branch
 
-The command is `git flow hotfix publish A.B.C.D`  but your mileage may vary, because maybe it is not considered a common use case to push a hotfix branch to the remote repository.  
+The command is `git flow hotfix publish A.B.C`  but your mileage may vary, because maybe it is not considered a common use case to push a hotfix branch to the remote repository.  
 If the sub-command `publish` does not exist (as on MacOS for instance), then use instead 
 ```
-git push origin hotfix/A.B.C.D
+git push origin hotfix/A.B.C
 ```
 
 
 ### Finish a Hotfix
 
 ```
-git hotfix finish A.B.C.D
+git hotfix finish A.B.C
 ```
 
 Here are the commands git flow runs under the hood to finish the hotfix:
 
 > git checkout master  
-> git merge --no-ff hotfix/A.B.C.D  
+> git merge --no-ff hotfix/A.B.C 
 >  
 > git tag -a A.B.C.D  
 >  
 > git checkout develop  
-> git merge --no-ff hotfix/A.B.C.D  
+> git merge --no-ff hotfix/A.B.C  
 >  
-> git branch -d hotfix/A.B.C.D 
+> git branch -d hotfix/A.B.C 
 
 
 Hotfix and Release Tag
