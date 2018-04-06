@@ -1,19 +1,29 @@
 
-Installation
-------------
+Workflows
+----------
 
-### Windows and Linux
+*Git flow* provides 3 workflows to update the code base:
+
+- [Add a **new feature** or **fix a non urgent bug**](#feature)
+- [**Release a new version**](#release)
+- [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
+
+Setup
+------
+
+### Install
+
+#### Windows and Linux
 
 https://danielkummer.github.io/git-flow-cheatsheet/#setup
 
-### MacOS
+#### MacOS
 
 ```
 brew install git-flow-avh
 ```
 
-Configuration
--------------
+### Configure
 
 https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
@@ -39,14 +49,6 @@ FYI, this adds at least the following to the git config file (`.git/config`).
         versiontag =
 ```
 
-Workflows
-----------
-
-*Git flow* provides 3 workflows to update the code base:
-
-- [Add a **new feature** or **fix a non urgent bug**](#feature)
-- [**Release a new version**](#release)
-- [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
 Feature
 -------
