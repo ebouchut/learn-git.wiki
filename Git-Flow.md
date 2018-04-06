@@ -57,16 +57,17 @@ git push origin hotfix/A.B.C.D
 git hotfix finish A.B.C.D
 ```
 
-Here are the commands git flow is running under the hood to finish the hotfix:
-> git checkout master
-> git merge --no-ff hotfix/A.B.C.D
->
-> git tag -a A.B.C.D
->
-> git checkout develop
-> git merge --no-ff hotfix/A.B.C.D
->
-> git branch -d hotfix/A.B.C.D
+Here are the commands git flow runs under the hood to finish the hotfix:
+
+> git checkout master  
+> git merge --no-ff hotfix/A.B.C.D  
+>  
+> git tag -a A.B.C.D  
+>  
+> git checkout develop  
+> git merge --no-ff hotfix/A.B.C.D  
+>  
+> git branch -d hotfix/A.B.C.D 
 
 
 Hotfix and Release Tag
