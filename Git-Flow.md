@@ -21,7 +21,23 @@ https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 git flow init
 ```
 Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have existing branch(es) that you have to stick with.
+
 [[https://github.com/ebouchut/learning-git/blob/master/img/git_flow_init.png]]
+
+FYI, this adds at least the following to the git config file (`.git/config`).
+
+```
+[gitflow "branch"]
+        master = master
+        develop = develop
+[gitflow "prefix"]
+        feature = feature/
+        bugfix = bugfix/
+        release = release/
+        hotfix = hotfix/
+        support = support/
+        versiontag =
+```
 
 Feature
 -------
