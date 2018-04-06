@@ -12,7 +12,7 @@ https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 ```
 git flow init
 ```
-Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you having existing branch that you have to stick with.
+Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have existing branch(es) that you have to stick with.
 [[https://github.com/ebouchut/learning-git/blob/master/img/git_flow_init.png]]
 
 Feature
