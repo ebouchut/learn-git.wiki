@@ -34,7 +34,8 @@ https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes
 git hotfix start A.B.C.D
 ```
 
-A hotfix branch starts off `master. Here are the commands _git flow_ runs under the hood to start the hotfix, so you don't have to:
+A hotfix branch starts off  `master`. 
+Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
 ```
 git checkout -b hotfix/A.B.C.D master
 ```
