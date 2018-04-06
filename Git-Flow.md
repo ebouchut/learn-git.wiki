@@ -18,17 +18,17 @@ Using the **default values** (in between square brackets in the screenshot below
 Feature
 -------
 
- https://danielkummer.github.io/git-flow-cheatsheet/#features
+[Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
 
 Release
 --------
 
-https://danielkummer.github.io/git-flow-cheatsheet/#release
+[Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#release)
 
 Hotfix
 ------
 
-[Here is a visual representation of a hotfix](https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes)
+[Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#hotfixes)
 
 ### Start a Hotfix
 
