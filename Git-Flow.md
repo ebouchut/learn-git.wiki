@@ -41,7 +41,7 @@ What is git flow?
 It is superset of git sub-commands starting with `git flow` that help automate the [above recurrent workflows](#workflows).
 With *git flow*, you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
 
-The workflow are based on a set of branches:
+Git flow workflows are based on a set of branches:
 - **`master`**: 
 The **production** ready branch is **`master`**.  
 This long lived branch is only updated when either or a new release or an urgent bug fix is made available.  
@@ -50,22 +50,22 @@ This is not where developers commit code for a new feature nor a bug fix!
 It contains the code under **development** but not production ready yet.  
 This is not where developers commit code for a new feature nor a bug fix!
 This long lived branch is where branches for feature/release starts off.
-- **Feature Branch**  
+- **Feature Branch**: `feature/XXX`  
 A short lived feature branch (`feature/XXX`) is forked-off `develop` each time you start working on a new feature where `XXX` can be the name of a ticket (`twitter-123`), or even better the name of the ticket followed by a super short description of what the feature is about (`twitter-123_add_timeline`).  
 It is intended to contain only the code for this specific feature.  
 Once the feature is complete, it is merged into `develop` to make it available in our shared code base and ready to be released when we decide to do so.  
 This feature branch then reaches the end of its life and can be removed locally and on the remote.  
 No more code must be committed to a feature branch that has been merged or else it will be lost forever.
-- **Release Branch**
+- **Release Branch**:  `release/A.B.C`  
 A branch forked-off `develop` to to release the code available in `develop` at that time.
 **Bugs found when testing the release** are **fixed on the release branch**.
 When the release is considered complete, it is merged into `master` and `develop`.
 A release tag is added on `master`.  
 The release branch can then be removed because it has reached its end of life.  
 Here again, no more code must be committed to a release branch that has been merged or else it will be lost forever.
-- **Hotfix Branch**
+- **Hotfix Branch**: `hotfix/A.B.C-n`  
 TODO
-- **Support Branch**
+- **Support Branch**  
 TODO
 
 Setup
