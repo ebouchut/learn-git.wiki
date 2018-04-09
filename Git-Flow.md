@@ -2,7 +2,7 @@
 Workflows
 ----------
 
-*Git flow* provides 3 workflows to make updating the code base in a git repository easier and smoother:
+*Git flow* provides 3 workflows to make the following operations easier and smoother:
 
 - **Feature**: [Add a **new feature** or **fix a non urgent bug**](#feature)
 - **Release**: [**Release a new version**](#release)
