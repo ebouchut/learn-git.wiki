@@ -105,8 +105,12 @@ git flow hotfix start 1.9.4-1
 # You are now on the branch hotfix/1.9.4-1  ready to commit fixes
 ```
 
+#### Equivalent Git Commands
+
 Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
-> `git checkout -b hotfix/1.9.4-1 master`
+```
+git checkout -b hotfix/1.9.4-1 master
+```
 
 ### Publish a hotfix branch
 
