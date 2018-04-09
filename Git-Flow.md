@@ -92,7 +92,9 @@ I prefer installing and using `git-flow-avh` instead of `git-flow` because it of
 
 ### Configure
 
-https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
+*Git flow* needs to be configured locally per git repository. The configuration settings are stored in your local git config file (``.git/config`).
+
+ https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
 ```
 # First off, make sure you have both the develop and master branches available locally
