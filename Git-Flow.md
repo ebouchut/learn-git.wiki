@@ -133,11 +133,12 @@ Here are the commands git flow runs under the hood to finish the hotfix:
 Tags
 ----
 
+- **Release candidate tags** `A.B.C-RCn` are added on the **release branch**.  
+  For instance the RC tag `1.9.4-RC1` is added on the release branch `release/1.9.4`.
 - **Hotfix and Release tags** are **added** exclusively on the **`master`** branch.  
   eg. 1.9.4-1 (First hotfix for release v1.9.4)  
   eg. 1.9.4 (release v1.9.4)  
  *Git flow* add the tag for you when you finish a hotfix/feature branch, so you don't have to do it manually!
-- **Release candidate tags** `A.B.C-RCn`  (1.9.4-RC1) are added on the **release branch**.
 
 
 
