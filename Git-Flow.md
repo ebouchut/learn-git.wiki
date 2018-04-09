@@ -140,8 +140,8 @@ git push origin hotfix/1.9.4-1
 
 ### Finish a Hotfix
 
-You have just finished fixing this bug.
-Here is how to make it available
+You have just finished fixing this bug and are now ready to make it available in the branches `master` and `develop`.  
+Let's do it.
 
 ```
 git hotfix finish A.B.C-n
