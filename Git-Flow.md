@@ -89,15 +89,22 @@ We use this process when **something went wrong in production and needs to be fi
 
 ### Start a Hotfix
 
+A hotfix branch starts off  `master` and ends up being merged into master when you finish it.
+You don't have to checkout `master` beforehand because *git flow* does this for you (see below).
+
 ```Shell
-git hotfix start A.B.C
-# You are now on the branch hotfix/A.B.C  ready to commit fixes
+git hotfix start A.B.C-n
+# You are now on the branch hotfix/A.B.C-n  ready to commit fixes
 ```
 
-A hotfix branch starts off  `master`. 
-Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
-> `git checkout -b hotfix/A.B.C master`
+For instance, here is how to start the first hotfix for the release `1.9.4`:
+```
+git flow hotfix start 1.9.4-1
+# You are now on the branch hotfix/1.9.4-1  ready to commit fixes
+```
 
+Here is the command _git flow_ runs under the hood to start the hotfix, so you don't have to:
+> `git checkout -b hotfix/1.9.4-1 master`
 
 ### Publish a hotfix branch
 
