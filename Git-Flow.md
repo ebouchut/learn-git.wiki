@@ -124,7 +124,7 @@ Here is how to push this hotfix branch to the remote `origin`.
 ```
 git push origin hotfix/1.9.4-1
 ```
-If your git flow implementation does not provide the *publish* sub-command, then use this git command as a workaround. 
+If your git flow implementation does not provide the *publish* sub-command, then use the above git command as a workaround. 
 
 
 ### Finish a Hotfix
