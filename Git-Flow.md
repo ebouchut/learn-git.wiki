@@ -43,7 +43,7 @@ git checkout master
 
 git flow init
 ```
-Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have an existing project with a naming convention for branch(es) that does not match the default git flow convention.
+Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have an existing project with a naming convention for branch(es) that is differs from default git flow convention.
 
 [[https://github.com/ebouchut/learning-git/blob/master/img/git_flow_init.png]]
 
