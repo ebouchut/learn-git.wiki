@@ -2,7 +2,7 @@
 Workflows
 ----------
 
-*Git flow* provides 3 workflows to make it easier and smooth updating the code base in a git repository:
+*Git flow* provides 3 workflows to make updating the code base in a git repository easier and smoother:
 
 - **Feature**: [Add a **new feature** or **fix a non urgent bug**](#feature)
 - **Release**: [**Release a new version**](#release)
@@ -13,7 +13,7 @@ What is git flow?
 -----------------
 
 It is superset of git sub-commands starting with `git flow` that help automate the [above recurrent workflows](#workflows).
-It helps you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
+With *git flow*, you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
 
 
 Setup
