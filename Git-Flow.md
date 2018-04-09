@@ -92,8 +92,9 @@ I prefer installing and using `git-flow-avh` instead of `git-flow` because it of
 
 ### Configure
 
-*Git flow* needs to be configured locally per git repository. There is no global configuration which means you need to do the following **locally** for each git repository** where you want to use *git flow*.  
-The configuration settings are stored in your local git config file (``.git/config`).
+*Git flow* needs to be configured locally per git repository.  
+There is no global configuration which means you need to do the following **locally for each git repository** where you want to use *git flow*.  
+The configuration settings are stored in your local git config file (`.git/config`).
 
  https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
