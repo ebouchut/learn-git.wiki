@@ -156,6 +156,19 @@ You don't have to checkout `master` beforehand because *git flow* does this for 
 git hotfix start A.B.C-n
 # You are now on the branch hotfix/A.B.C-n  ready to commit fixes
 ```
+If the above fails telling you that another hotfix already exists, because you cannot work on 2 hotfixes at the same time. 
+You probably have one old local lingering hotfix branch. 
+You can find out which one with `git branch | grep '^hotfix/'`.
+Make sure it has been finished (ie. merged into master and develop) and if so remove it.
+```
+git fetch
+git branch -r --contains hotfix/A.B.C-n
+
+# If you see `origin/master` and `origin/develop`,
+# then you can remove it like so
+git branch -d hotfix/A.B.C-n
+```
+If the hotfix has not been merged, tell your other self to finish it first or else take the other pill (the blue one) and everything will be fine.
 
 #### Example
 
