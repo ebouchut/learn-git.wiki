@@ -25,6 +25,13 @@
 
 <!-- vim-markdown-toc -->
 
+
+What is git flow?
+-----------------
+
+It is superset of git sub-commands starting with `git flow` that help automate the [above recurrent workflows](#workflows).
+With *git flow*, you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
+
 Workflows
 ----------
 
@@ -34,12 +41,8 @@ Workflows
 - **Release**: [**Release a new version**](#release)
 - **Hotfix**: [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
-
-What is git flow?
------------------
-
-It is superset of git sub-commands starting with `git flow` that help automate the [above recurrent workflows](#workflows).
-With *git flow*, you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
+Branches
+--------
 
 Git flow workflows are based on a set of branches:
 - **`master`**   
@@ -68,8 +71,8 @@ TODO
 - **Support Branch**  
 TODO
 
-Git Flow does not enforce a naming convention for tags, release and hotfix branches.  
-The names I gave above are only for example purposes.
+Git Flow does not enforce a naming convention for tags, release and hotfix branches. The names I gave above are only for example purposes. It is up to you to use the one that floats your boat. However *git flow* can be configured to fit your needs. [More about this here](#configure).   
+
 
 Setup
 ------
