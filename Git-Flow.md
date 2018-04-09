@@ -97,7 +97,9 @@ git hotfix start A.B.C-n
 # You are now on the branch hotfix/A.B.C-n  ready to commit fixes
 ```
 
-For instance, here is how to start the first hotfix for the release `1.9.4`:
+### Example
+
+Here is how to start the first hotfix for the release `1.9.4`:
 ```
 git flow hotfix start 1.9.4-1
 # You are now on the branch hotfix/1.9.4-1  ready to commit fixes
@@ -115,28 +117,44 @@ It however may prove to be useful when a hotfix requires several developper to c
 git flow hotfix publish A.B.C
 ```
 
-If your git flow implementation does not provide the *publish* sub-command, then use instead 
->
-> git push origin hotfix/A.B.C
+### Example
+
+The first hotfix for the release `1.9.4` is named `1.9.4-1` and the corresponding git branch is `hotfix/1.9.4-1`.
+Here is how to push this hotfix branch to the remote `origin`.
+```
+git push origin hotfix/1.9.4-1
+```
+If your git flow implementation does not provide the *publish* sub-command, then use this git command as a workaround. 
 
 
 ### Finish a Hotfix
 
+Here are the git command that git flow runs when asked to finish a hotfix:
+
+- Merge the hotfix branch `hotfix/A.B.C-n` into `master`
+- Then, add the tag `A.B.C-n` on `master` with the annotation `vA.B.C-n`
+- Merge the hotfix branch into `develop`
+- Remove the hotfix branch locally
+
+
 ```
-git hotfix finish A.B.C
+git hotfix finish A.B.C-n
 ```
 
+#### Example
+
+Here is how to finish the hotfix branch `hotfix/1.9.4-1`
 Here are the commands git flow runs under the hood to finish the hotfix:
 
 > git checkout master  
-> git merge --no-ff hotfix/A.B.C 
+> git merge --no-ff hotfix/1.9.4-1
 >  
-> git tag -a A.B.C  
+> git tag -a 1.9.4-1 -m "v1.9.4-1"
 >  
 > git checkout develop  
-> git merge --no-ff hotfix/A.B.C  
+> git merge --no-ff hotfix/1.9.4-1
 >  
-> git branch -d hotfix/A.B.C 
+> git branch -d hotfix/1.9.4-1
 
 
 Tags
