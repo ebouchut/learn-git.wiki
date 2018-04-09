@@ -178,14 +178,6 @@ git branch -d hotfix/1.9.4-1
 Tags
 ----
 
-
-| Type of Tag       | Added on branch                  | Naming Convention | Name Example |
-| ---               | ---                              | ---               | ---          |
-| Release Candidate | Release Branch (`release/1.9.4`) | `A.B.C-RCn`       | `1.9.4-RC1`  |
-| Release           | `master`                         | `A.B.C`           | `1.9.4`      |
-| Hotfix            | `master`                         | `A.B.C-n`         | `1.9.4-1`    |
-
-
 **Release candidate tags** `A.B.C-RCn` are added on the **release branch**.  
 For instance the RC tag `1.9.4-RC1` is added on the release branch `release/1.9.4`.
 
@@ -196,6 +188,14 @@ eg. `1.9.4-1` (First hotfix for release v1.9.4)
 **Release tags** are added on the **`master`** branch  
 eg. `1.9.4` (release v1.9.4)  
 *Git flow* adds the tag for you when you finish a release, so you don't have to!
+
+The table below summarises this.
+
+| Type of Tag       | Added on branch                  | Naming Convention | Name Example |
+| ---               | ---                              | ---               | ---          |
+| Release Candidate | Release Branch (`release/1.9.4`) | `A.B.C-RCn`       | `1.9.4-RC1`  |
+| Release           | `master`                         | `A.B.C`           | `1.9.4`      |
+| Hotfix            | `master`                         | `A.B.C-n`         | `1.9.4-1`    |
 
 
 
