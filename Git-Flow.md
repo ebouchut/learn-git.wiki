@@ -32,8 +32,7 @@ What is git flow?
 It is superset of git sub-commands starting with `git flow` that help automate the [above recurrent workflows](#workflows).
 With *git flow*, you type less recurring and error prone boilerplate git commands in order to focus more on what you really need/love to do.
 
-Workflows
-----------
+### Workflows
 
 *Git flow* provides 3 git workflows to make the following operations easier and smoother:
 
@@ -41,8 +40,7 @@ Workflows
 - **Release**: [**Release a new version**](#release)
 - **Hotfix**: [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
-Branches
---------
+### Branches
 
 Git flow workflows are based on a set of branches:
 - **`master`**   
