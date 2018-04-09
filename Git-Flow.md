@@ -4,9 +4,9 @@ Workflows
 
 *Git flow* provides 3 workflows to update the code base in a git repository:
 
-- [Add a **new feature** or **fix a non urgent bug**](#feature)
-- [**Release a new version**](#release)
-- [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
+- Feature: [Add a **new feature** or **fix a non urgent bug**](#feature)
+- Realse: [**Release a new version**](#release)
+- Hotfix: [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
 
 What is git flow?
