@@ -140,17 +140,19 @@ git push origin hotfix/1.9.4-1
 
 ### Finish a Hotfix
 
-Here are the git command that git flow runs when asked to finish a hotfix:
+You have just finished fixing this bug.
+Here is how to make it available
+
+```
+git hotfix finish A.B.C-n
+```
+
+Git flow runs the following git command under the hood when asked to finish a hotfix:
 
 - **Merge** the hotfix branch `hotfix/A.B.C-n` **into `master`**
 - Then, add the **tag** `A.B.C-n` on **`master`** with the annotation `vA.B.C-n`
 - **Merge** the hotfix branch **into `develop`**
 - Remove the hotfix branch locally
-
-
-```
-git hotfix finish A.B.C-n
-```
 
 #### Example
 
