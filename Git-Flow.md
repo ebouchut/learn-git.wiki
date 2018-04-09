@@ -4,7 +4,7 @@ Workflows
 
 *Git flow* provides 3 workflows to make the following operations easier and smoother:
 
-- **Feature**: [Add a **new feature** or **fix a non urgent bug**](#feature)
+- **Feature**: [Add a **new feature** or **fix** a **non urgent bug**](#feature)
 - **Release**: [**Release a new version**](#release)
 - **Hotfix**: [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
