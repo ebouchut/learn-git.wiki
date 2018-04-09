@@ -2,8 +2,9 @@
  
 <!-- vim-markdown-toc GFM -->
 
-* [Workflows](#workflows)
 * [What is git flow?](#what-is-git-flow)
+  * [Workflows](#workflows)
+  * [Branches](#branches)
 * [Setup](#setup)
   * [Install](#install)
     * [Windows and Linux](#windows-and-linux)
@@ -15,13 +16,16 @@
   * [Start a Hotfix](#start-a-hotfix)
     * [Example](#example)
     * [Equivalent Git Commands](#equivalent-git-commands)
-  * [Publish a hotfix branch](#publish-a-hotfix-branch)
+  * [Publish a hotfix](#publish-a-hotfix)
     * [Example](#example-1)
     * [Equivalent Git Commands](#equivalent-git-commands-1)
-  * [Finish a Hotfix](#finish-a-hotfix)
+  * [Get a Published hotfix](#get-a-published-hotfix)
     * [Example](#example-2)
+  * [Finish a Hotfix](#finish-a-hotfix)
+    * [Example](#example-3)
     * [Equivalent Git Commands](#equivalent-git-commands-2)
 * [Tags](#tags)
+* [Sources](#sources)
 
 <!-- vim-markdown-toc -->
 
