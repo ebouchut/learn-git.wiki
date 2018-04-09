@@ -66,8 +66,8 @@ FYI, this adds at least the following to the git config file (`.git/config`).
 Feature
 -------
 
-This is how we **add a new feature or fix a non urgent bug** (not an emergency) to the code base.
-For urgent bug fix cf. [Hotfix](#hotfix).
+This is how we **add a new feature or fix a non urgent bug** to the code base.
+For an urgent bug fix, the one  that requires an immediate intervention in production, cf. [Hotfix](#hotfix).
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
 
