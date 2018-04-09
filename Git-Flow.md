@@ -54,7 +54,7 @@ This long lived branch is where branches for feature/release starts off.
 A short lived feature branch (`feature/XXX`) is forked-off `develop` each time you start working on a new feature where `XXX` can be the name of a ticket (`twitter-123`), or even better the name of the ticket followed by a super short description of what the feature is about (`twitter-123_add_timeline`).  
 It is intended to contain only the code for this specific feature.  
 Once the feature is complete, it is merged into `develop` to make it available in our shared code base and ready to be released when we decide to do so.  
-This feature branch then reaches the end of its life and can be removed locally and on the remote.  
+This feature branch then reaches the end of its life and should be removed locally and on the remote.  
 No more code must be committed to a feature branch that has been merged or else it will be lost forever.
 - [**Release Branch**:  `release/A.B.C`](#release)  
 A branch forked-off `develop` to to release the code available in `develop` at that time.
