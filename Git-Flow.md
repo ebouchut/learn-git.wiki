@@ -97,7 +97,7 @@ git hotfix start A.B.C-n
 # You are now on the branch hotfix/A.B.C-n  ready to commit fixes
 ```
 
-### Example
+#### Example
 
 Here is how to start the first hotfix for the release `1.9.4`:
 ```
@@ -117,7 +117,7 @@ It however may prove to be useful when a hotfix requires several developper to c
 git flow hotfix publish A.B.C
 ```
 
-### Example
+#### Example
 
 The first hotfix for the release `1.9.4` is named `1.9.4-1` and the corresponding git branch is `hotfix/1.9.4-1`.
 Here is how to push this hotfix branch to the remote `origin`.
