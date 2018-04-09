@@ -68,6 +68,9 @@ TODO
 - **Support Branch**  
 TODO
 
+Git Flow does not enforce a naming convention for tags, release and hotfix branches.  
+The names I gave above are only for example purposes.
+
 Setup
 ------
 
