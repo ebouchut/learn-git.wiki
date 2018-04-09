@@ -133,5 +133,9 @@ Here are the commands git flow runs under the hood to finish the hotfix:
 Hotfix and Release Tag
 ----------------------
 
-**Release and hotfix tags** are **added** exclusively on the **`master`** branch.  
-Git flow does this for you when finishing a hotfix/feature branch, so you don't have to!
+- **Release and hotfix tags** are **added** exclusively on the **`master`** branch.
+  Git flow does this for you when finishing a hotfix/feature branch, so you don't have to!
+- **Release candidate tags** `A.B.C-RCn`  (1.9.4-RC1) are added on the **release branch**.
+
+
+
