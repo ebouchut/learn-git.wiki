@@ -292,6 +292,9 @@ The table below summarises this.
 Sources
 -------
 
+Below the sources I used to learn git flow
+
 - [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [Git Cheat-Sheet](https://danielkummer.github.io/git-flow-cheatsheet/)   great visual representation of the branching workflows ⭐️
 
+Thanks to Mika and Mhedi to instill the git flow goodness at LD/S4M.
