@@ -30,7 +30,7 @@ https://danielkummer.github.io/git-flow-cheatsheet/#setup
 ```
 brew install git-flow-avh
 ```
-I prefer installing and using `git-flow-avh` instead of `git-flow`because it offers more features, like for instance the `--showcommands` option with which you can see the underlying git commands `git-flow` is using.
+I prefer installing and using `git-flow-avh` instead of `git-flow` because it offers more features, like for instance the `--showcommands` option useful to see the underlying git commands `git-flow` is running.
 
 ### Configure
 
