@@ -179,8 +179,8 @@ Tags
 ----
 
 
-| Type of Tag       | Added on branch                 | Naming Convention | Name Example |
-| --- | --- | --- | --- |
+| Type of Tag       | Added on branch                  | Naming Convention | Name Example |
+| ---               | ---                              | ---               | ---          |
 | Release Candidate | Release Branch (`release/1.9.4`) | `A.B.C-RCn`       | `1.9.4-RC1`  |
 | Release           | `master`                         | `A.B.C`           | `1.9.4`      |
 | Hotfix            | `master`                         | `A.B.C-n`         | `1.9.4-1`    |
