@@ -114,7 +114,7 @@ git checkout -b hotfix/1.9.4-1 master
 
 ### Publish a hotfix branch
 
-When a fixing an urgent bug requires several developper to commit code, you need to publish the hotfix branch.  
+When a fixing an urgent bug requires several developper to commit code, you need to publish the hotfix branch (ie. push it to the remote repository).  
 Your mileage may vary here, because this command does not exist in all `git flow` implementations, maybe because pushing a hotfix branch to the remote is not considered a use-case common enough.
 
 ```
