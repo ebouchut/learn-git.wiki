@@ -89,7 +89,7 @@ We use this process when **something went wrong in production and needs to be fi
 
 ### Start a Hotfix
 
-A hotfix branch starts off  `master` and ends up being merged into master when you finish it.
+A hotfix branch starts off  `master`.  
 You don't have to checkout `master` beforehand because *git flow* does this for you (see below).
 
 ```Shell
@@ -142,9 +142,9 @@ git push origin hotfix/1.9.4-1
 
 Here are the git command that git flow runs when asked to finish a hotfix:
 
-- Merge the hotfix branch `hotfix/A.B.C-n` into `master`
-- Then, add the tag `A.B.C-n` on `master` with the annotation `vA.B.C-n`
-- Merge the hotfix branch into `develop`
+- **Merge** the hotfix branch `hotfix/A.B.C-n` **into `master`**
+- Then, add the **tag** `A.B.C-n` on **`master`** with the annotation `vA.B.C-n`
+- **Merge** the hotfix branch **into `develop`**
 - Remove the hotfix branch locally
 
 
@@ -154,7 +154,7 @@ git hotfix finish A.B.C-n
 
 #### Example
 
-Here is how to finish the hotfix branch `hotfix/1.9.4-1`
+Here is how to finish the hotfix branch `hotfix/1.9.4-1`:
 ```
 git hotfix finish A.B.C-n
 ```
