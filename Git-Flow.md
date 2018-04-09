@@ -126,9 +126,16 @@ git flow hotfix publish A.B.C
 The first hotfix for the release `1.9.4` is named `1.9.4-1` and the corresponding git branch is `hotfix/1.9.4-1`.
 Here is how to push this hotfix branch to the remote `origin`.
 ```
+git flow hotfix publish 1.9.4-1
+```
+If your git flow implementation does not provide the *publish* sub-command, then use the below git command as a workaround. 
+
+#### Equivalent Git Commands
+
+Here are the git commands _git flow_ runs under the hood to publish the hotfix, so you don't have to:
+```
 git push origin hotfix/1.9.4-1
 ```
-If your git flow implementation does not provide the *publish* sub-command, then use the above git command as a workaround. 
 
 
 ### Finish a Hotfix
@@ -148,17 +155,24 @@ git hotfix finish A.B.C-n
 #### Example
 
 Here is how to finish the hotfix branch `hotfix/1.9.4-1`
-Here are the commands git flow runs under the hood to finish the hotfix:
+```
+git hotfix finish A.B.C-n
+```
 
-> git checkout master  
-> git merge --no-ff hotfix/1.9.4-1
->  
-> git tag -a 1.9.4-1 -m "v1.9.4-1"
->  
-> git checkout develop  
-> git merge --no-ff hotfix/1.9.4-1
->  
-> git branch -d hotfix/1.9.4-1
+#### Equivalent Git Commands
+
+Here are the git commands, _git flow_ runs under the hood to finish the hotfix, so you don't have to:
+```
+git checkout master  
+git merge --no-ff hotfix/1.9.4-1
+  
+git tag -a 1.9.4-1 -m "v1.9.4-1"
+  
+git checkout develop  
+git merge --no-ff hotfix/1.9.4-1
+ 
+git branch -d hotfix/1.9.4-1
+```
 
 
 Tags
