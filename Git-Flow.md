@@ -172,7 +172,7 @@ Here is the command _git flow_ runs under the hood to start the hotfix, so you d
 git checkout -b hotfix/1.9.4-1 master
 ```
 
-### Publish a hotfix branch
+### Publish a hotfix
 
 When a fixing an urgent bug requires several developper to commit code, you need to **push the hotfix branch to the remote repository**).  
 Your mileage may vary here, because this command does not exist in all `git flow` implementations, maybe because pushing a hotfix branch to the remote is not considered a use-case common enough.
@@ -195,6 +195,20 @@ If your git flow implementation does not provide the `publish` sub-command, then
 Here are the git commands _git flow_ runs under the hood to publish the hotfix, so you don't have to:
 ```
 git push origin hotfix/1.9.4-1
+```
+
+
+### Get a Published hotfix
+
+There is no dedicated *git flow* command to retrieve a  previously published hotfix branch.
+The workaround is to fall-back to using regular git commands:
+```
+git checkout hotfix/A.B.C-n
+```
+
+#### Example
+```
+git checkout hotfix/1.9.4-1
 ```
 
 
