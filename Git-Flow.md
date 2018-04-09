@@ -120,7 +120,7 @@ Your mileage may vary here, because this command does not exist in all `git flow
 ```
 git flow hotfix publish A.B.C
 ```
-If your git flow implementation does not provide the *publish* sub-command, then use the below corresponding git command as a workaround. 
+If your git flow implementation does not provide the *publish* sub-command, then use the below corresponding git command as a workaround.
 
 #### Example
 
