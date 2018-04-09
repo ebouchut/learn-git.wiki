@@ -180,7 +180,7 @@ When a fixing an urgent bug requires several developper to commit code, you need
 Your mileage may vary here, because this command does not exist in all `git flow` implementations, maybe because pushing a hotfix branch to the remote is not considered a use-case common enough.
 
 ```
-git flow hotfix publish A.B.C
+git flow hotfix publish A.B.C-n
 ```
 
 #### Example
@@ -202,8 +202,8 @@ git push origin hotfix/1.9.4-1
 
 ### Finish a Hotfix
 
-You have just finished squashing this bug and are now ready to make the fix available in the branches `master` and `develop`.  
-Ok, let's do it.
+You have just finished squashing this bug, which is great.
+Now let's make the fix available in both  `master` and `develop` branches.  
 
 ```
 git hotfix finish A.B.C-n
