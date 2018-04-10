@@ -58,7 +58,12 @@ With *git flow*, you type less recurring and error prone boilerplate git command
 
 ### Branches
 
-Git flow workflows are based on a set of branches:
+Git flow workflows are based on a set of branches.
+Two of them, the main branches `develop` and `master` will live as long the project itself.
+The others are called supporting branches. 
+They are short lived branches used to create a **feature**, **release** code and provide a **hotfix** for a bug found in the production code.  
+Now, let's take a look at them in more detail.
+
 - **`master`**   
 The **production** ready branch is **`master`**.  
 This long lived branch is only updated when either or a new release or an urgent bug fix is made available.  
