@@ -71,8 +71,8 @@ Here again, no more code must be committed to a release branch that has been mer
 - [**Hotfix Branch**: `hotfix/A.B.C-n`](#hotfix)  
 A branch forked-off `master` to fix an urgent bug in production.  
 Commits made on the hotfix branch are only intended to fix this bug.  
-Once the fix is ready, the branch is merged into `master` and a hotfix tag is also added on `master`.
-Then the hotfix branch can be removed locally and from the remote repository.
+Once the fix is ready, the branch is merged into `master` and `develop. A hotfix tag is also added on `master`.
+Then the hotfix branch should be removed locally and from the remote repository.
 
 
 Git Flow does not enforce a naming convention for tags, release and hotfix branches. The names I gave above are only for example purposes. It is up to you to use the one that floats your boat. However *git flow* can be configured to fit your needs. [More about this here](#configure).   
