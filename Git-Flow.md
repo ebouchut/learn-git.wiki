@@ -449,6 +449,7 @@ Tags
 
 **Release candidate tags** `A.B.C-RCn` are added on the **release branch**.  
 For instance the RC tag `1.9.4-RC1` is added on the release branch `release/1.9.4`.
+RC tags are not part of *git flow*.
 
 **Hotfix tags** are **added** on the **`master`** branch  
 eg. `1.9.4-1` (First hotfix for release v1.9.4)  
