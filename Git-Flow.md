@@ -141,7 +141,6 @@ This is how we **add a new feature or fix a non urgent bug** to the code base.
 
 For an urgent bug in production that requires an immediate fix, use instead the [Hotfix workflow](#hotfix).
 
-
 ### Start a Feature
 
 A feature branch starts off  `develop` and once finished ends up being merged back into `develop`.  
@@ -187,10 +186,51 @@ There are 2 **use cases** where you need to publish a feature (ie. push the feat
 - **multiple developers** need to work on this feature 
 - you are the **only developer** committing code on this feature branch, but
     - **someone else need to review it** before it can be finished
-    - you feel more confident having a **remote *backup* of the feature branch** on the remote repository
+    - you feel more confident having kind of a **remote "*backup*" of the feature branch** on the remote repository
 
+Publishing a feature branch consists in pushing it to the remote `origin` so that the code can be shared with others working on or using this feature.  
+Once pushed, if it does not exist yet on the remote, the local feature branch is also configured to track its remote counterpart.
+
+
+```
+git flow feature publish TICKET_short_description
+```
+
+#### Example
+
+```
+git flow feature publish twitter-123_add_timeline
+
+* [new branch]      feature/twitter-123_add_timeline -> feature/twitter-123_add_timeline
+Branch 'feature/twitter-123_add_timeline' set up to track remote branch 'feature/twitter-123_add_timeline' from 'origin'.
+Already on 'feature/twitter-123_add_timeline'
+Your branch is up to date with 'origin/feature/twitter-123_add_timeline'.
+
+Summary of actions:
+- The remote branch 'feature/twitter-123_add_timeline' was created or updated
+- The local branch 'feature/twitter-123_add_timeline' was configured to track the remote branch
+- You are now on branch 'feature/twitter-123_add_timeline'
+```
+
+#### Equivalent Git Commands
+
+```
+# Quietly fetch the remote repository origin
+git fetch -q origin
+
+# Push the feature branch to origin and track it
+git push -u origin feature/twitter-123_add_timeline:feature/twitter-123_add_timeline
+# git push -u origin feature/twitter-123_add_timeline
+```
 
 ### Get a Published Feature
+
+In order to work on a feature branch someone else has previously created, you need to run this command once.
+
+#### Example
+[TODO]
+
+#### Equivalent Git Commands
 [TODO]
 
 
