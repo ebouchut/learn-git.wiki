@@ -104,10 +104,12 @@ The configuration settings are stored in your local git config file (`.git/confi
  https://danielkummer.github.io/git-flow-cheatsheet/#getting_started
 
 ```
-# First off, make sure you have both the develop and master branches available locally
+# 1) First off, make sure you have both the develop and master branches available locally.
+#    If not then run this
 git checkout develop
 git checkout master
 
+# 2) Configure git flow
 git flow init
 ```
 Using the **default values** (in between square brackets in the screenshot below) is the recommended way to go except you if you have an existing project with a naming convention for branch(es) that differs from default git flow convention.
