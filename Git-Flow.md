@@ -200,7 +200,8 @@ git flow feature publish TICKET_short_description
 
 ```
 git flow feature publish twitter-123_add_timeline
-
+```
+```
 * [new branch]      feature/twitter-123_add_timeline -> feature/twitter-123_add_timeline
 Branch 'feature/twitter-123_add_timeline' set up to track remote branch 'feature/twitter-123_add_timeline' from 'origin'.
 Already on 'feature/twitter-123_add_timeline'
