@@ -158,7 +158,9 @@ A usual naming convention is to use either the ticket of your issue tracker (JIR
 
 ```
   git flow feature start twitter-123_add_timeline
+```
 
+```
 Switched to a new branch 'feature/twitter-123_add_timeline'
 
 Summary of actions:
@@ -166,8 +168,7 @@ Summary of actions:
 - You are now on branch 'feature/twitter-123_add_timeline'
 
 Now, start committing on your feature. When done, use:
-
-git flow feature finish twitter-123_add_timeline
+  git flow feature finish twitter-123_add_timeline
 ```
 
 
@@ -183,7 +184,7 @@ git checkout -b feature/twitter-123_add_timeline develop
 
 There are 2 **use cases** where you need to publish a feature (ie. push the feature branch to the remote repository):
 
-- *multiple developers* need to work on this feature 
+- **multiple developers** need to work on this feature 
 - you are the **only developer** committing code on this feature branch, but
     - **someone else need to review it** before it can be finished
     - you feel more confident having a **remote *backup* of the feature branch** on the remote repository
