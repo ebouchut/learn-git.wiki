@@ -147,9 +147,8 @@ A feature branch starts off  `develop` and once finished ends up being merged ba
 You don't have to checkout `develop` beforehand because *git flow* does this for you (see below).
 
 ```
-git flow feature start TICKET_short_description
+git flow feature start FEATURE_NAME
 ```
-where `TICKET_short_description`  denotes the name of the feature. 
 
 *Git flow* does not have a specific requirement for the name of a feature.
 A usual naming convention is to use either the ticket of your issue tracker (JIRA, Redmine...) or the ticket followed by a short description of what the feature is about.
@@ -159,7 +158,6 @@ A usual naming convention is to use either the ticket of your issue tracker (JIR
 ```
   git flow feature start twitter-123_add_timeline
 ```
-
 ```
 Switched to a new branch 'feature/twitter-123_add_timeline'
 
@@ -170,6 +168,8 @@ Summary of actions:
 Now, start committing on your feature. When done, use:
   git flow feature finish twitter-123_add_timeline
 ```
+where `twitter-123` is the issue/ticket number and `add_timeline` is the short description.
+My personal naming convention is to use underscore in between words in the description and in between TICKET and description.
 
 
 #### Equivalent Git Commands
@@ -194,7 +194,7 @@ Once pushed, if it does not exist yet on the remote, the local feature branch is
 
 
 ```
-git flow feature publish TICKET_short_description
+git flow feature publish FEATURE_NAME
 ```
 
 #### Example
@@ -231,9 +231,8 @@ In order to retrieve locally a feature branch someone else previously started an
 To do so, run the below command **once**.
 
 ```
-git flow feature track TICKET_short_description
+git flow feature track FEATURE_NAME
 ```
-where `TICKET_short_description` is the name of the feature.
 
 #### Example
 ```
