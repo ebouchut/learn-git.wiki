@@ -5,6 +5,7 @@
 * [What is git flow?](#what-is-git-flow)
   * [Workflows](#workflows)
   * [Branches](#branches)
+  * [Naming Convention](#naming-convention)
 * [Setup](#setup)
   * [Install](#install)
     * [Windows and Linux](#windows-and-linux)
