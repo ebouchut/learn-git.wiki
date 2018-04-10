@@ -147,8 +147,6 @@ For an urgent bug in production that requires an immediate fix, use instead the 
 A feature branch starts off  `develop` and once finished ends up being merged back into `develop`.  
 You don't have to checkout `develop` beforehand because *git flow* does this for you (see below).
 
-#### Example
-
 ```
 git flow feature start TICKET_short_description
 ```
@@ -156,11 +154,39 @@ where `TICKET_short_description`  denotes the name of the feature.
 *Git flow* does not have a specific requirement for the name of a feature.
 A usual naming convention is to use either the ticket of your issue tracker (JIRA, Redmine...) or the ticket followed by a short description of what the feature is about.
 
+#### Example
+
+```
+  git flow feature start twitter-123_add_timeline
+
+Switched to a new branch 'feature/twitter-123_add_timeline'
+
+Summary of actions:
+- A new branch 'feature/twitter-123_add_timeline' was created, based on 'develop'
+- You are now on branch 'feature/twitter-123_add_timeline'
+
+Now, start committing on your feature. When done, use:
+
+git flow feature finish twitter-123_add_timeline
+```
+
+
 #### Equivalent Git Commands
-[TODO]
+
+```
+git config --local gitflow.branch.feature/twitter-123_add_timeline.base develop
+git checkout -b feature/twitter-123_add_timeline develop
+```
+
 
 ### Publish a Feature
-[TODO]
+
+There are 2 **use cases** where you need to publish a feature (ie. push the feature branch to the remote repository):
+
+- *multiple developers* need to work on this feature 
+- you are the **only developer** committing code on this feature branch, but
+    - **someone else need to review it** before it can be finished
+    - you feel more confident having a **remote *backup* of the feature branch** on the remote repository
 
 
 ### Get a Published Feature
