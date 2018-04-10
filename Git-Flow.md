@@ -155,7 +155,7 @@ FYI, this adds at least the following to the git config file (`.git/config`).
 Feature
 -------
 
-This is how we **add a new feature or fix a non urgent bug** to the code base.  
+This is how we **add a new feature to or fix a non urgent bug** in the code base.  
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
 
 For an urgent bug in production that requires an immediate fix, use instead the [Hotfix workflow](#hotfix).
