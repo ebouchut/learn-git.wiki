@@ -71,7 +71,7 @@ Here again, no more code must be committed to a release branch that has been mer
 - [**Hotfix Branch**: `hotfix/A.B.C-n`](#hotfix)  
 A branch forked-off `master` to fix an urgent bug in production.  
 Commits made on the hotfix branch are only intended to fix this bug.  
-Once the fix is ready, the branch is merged into `master` and `develop. A hotfix tag is also added on `master`.
+Once the fix is ready, the branch is merged into `master` and `develop`. A hotfix tag is also added on `master`.
 Then the hotfix branch should be removed locally and from the remote repository.
 
 
