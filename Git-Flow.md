@@ -149,7 +149,8 @@ You don't have to checkout `develop` beforehand because *git flow* does this for
 ```
 git flow feature start TICKET_short_description
 ```
-where `TICKET_short_description`  denotes the name of the feature.
+where `TICKET_short_description`  denotes the name of the feature. 
+
 *Git flow* does not have a specific requirement for the name of a feature.
 A usual naming convention is to use either the ticket of your issue tracker (JIRA, Redmine...) or the ticket followed by a short description of what the feature is about.
 
@@ -226,20 +227,80 @@ git push -u origin feature/twitter-123_add_timeline:feature/twitter-123_add_time
 
 ### Get a Published Feature
 
-In order to work on a feature branch someone else has previously created, you need to run this command once.
+In order to retrieve locally a feature branch someone else previously started and published, you need to get it locally.
+To do so, run the below command **once**.
+
+```
+git flow feature track TICKET_short_description
+```
+where `TICKET_short_description` is the name of the feature.
 
 #### Example
-[TODO]
+```
+git flow feature track twitter-123_add_timeline
+
+Branch 'feature/twitter-123_add_timeline' set up to track remote branch 'feature/twitter-123_add_timeline' from 'origin'.
+Switched to a new branch 'feature/twitter-123_add_timeline'
+
+Summary of actions:
+- A new remote tracking branch 'feature/twitter-123_add_timeline' was created
+- You are now on branch 'feature/twitter-123_add_timeline'
+```
 
 #### Equivalent Git Commands
-[TODO]
-
+```
+git fetch -q origin
+git checkout -b feature/twitter-123_add_timeline  origin/feature/twitter-123_add_timeline
+```
 
 ### Finish a Feature
-[TODO]
+
+Once the development of the feature is complete *(committed and unit tested)*, ask *git flow* to finish it. 
+It will then, on your behalf, **merge** back **the feature branch into `develop`** to make it available both for other developers to use and the next release to embed.
 
 
-[TODO]
+```
+git flow feature finish FEATURE_NAME
+```
+where `FEATURE_NAME` denotes the name of the feature to finish.
+
+#### Example
+```
+git flow feature finish twitter-123_add_timeline
+```
+```
+Switched to branch 'develop'
+Updating 3a1991b..cef3e34
+Fast-forward
+...
+To github.com:ebouchut/twitter.git
+ - [deleted]         feature/twitter-123_add_timeline
+Deleted branch feature/twitter-123_add_timeline (was 30da3c8).
+
+Summary of actions:
+- The feature branch 'feature/twitter-123_add_timeline' was merged into 'develop'
+- Feature branch 'feature/twitter-123_add_timeline' has been locally deleted; it has been remotely deleted from 'origin'
+- You are now on branch 'develop'
+```
+
+⚠️ Keep in mind that **`feature finish` does not push `develop` to the remote repository `origin`**.  
+**You must push `develop` to origin by yourself** after a `git flow feature finish`.
+
+```
+git push origin develop
+```
+
+#### Equivalent Git Commands
+
+```
+git fetch -q origin feature/twitter-123_add_timeline
+git checkout develop
+git merge --ff feature/twitter-123_add_timeline
+
+# Delete remote and local feature branches (some git-flow implementations do not remove the remote feature branch)
+git push origin :feature/twitter-123_add_timeline
+git branch -d feature/twitter-123_add_timeline
+```
 
 Release
 --------
