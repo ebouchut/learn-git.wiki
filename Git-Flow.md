@@ -145,7 +145,7 @@ FYI, this adds at least the following to the git config file (`.git/config`).
         versiontag =
 ```
 
-*Git flow* requires a specific prefix for feature, release and hotfix branches in order to prevent a feature and a release branch with the same name (suffix) from stepping on each other toes. For instance you can have `feature/XXX` and `release/XXX` without any worries.
+*Git flow* requires a specific prefix for feature, release and hotfix branches in order to prevent a feature, a release and even a hotfix branch with the same name (suffix) from stepping on each other toes. For instance you can have `feature/XXX` and `release/XXX` without any worries because the prefix removes the ambiguity.
 
 Feature
 -------
