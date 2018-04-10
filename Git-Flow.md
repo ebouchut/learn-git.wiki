@@ -139,6 +139,36 @@ For an urgent bug, like a bug in production that requires an immediate fix, use 
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
 
+
+### Start a Feature
+
+A feature branch starts off  `develop` and once finished ends up being merged back into `develop`.  
+You don't have to checkout `develop` beforehand because *git flow* does this for you (see below).
+
+#### Example
+
+```
+git flow feature start TICKET_short_description
+```
+where `TICKET_short_description`  denotes the name of the feature.
+*Git flow* does not have a specific requirement for the name of a feature.
+A usual naming convention is to use either the ticket of your issue tracker (JIRA, Redmine...) or the ticket followed by a short description of what the feature is about.
+
+#### Equivalent Git Commands
+[TODO]
+
+### Publish a Feature
+[TODO]
+
+
+### Get a Published Feature
+[TODO]
+
+
+### Finish a Feature
+[TODO]
+
+
 [TODO]
 
 Release
