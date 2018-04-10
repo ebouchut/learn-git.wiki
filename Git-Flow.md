@@ -89,7 +89,7 @@ Then the hotfix branch should be removed locally and from the remote repository.
 ### Naming Convention
 
 Git Flow does not enforce a naming convention for feature, release and hotfix branches, nor even tags.  
-The names I gave above are only for example purposes. It is up to you to choose the one that floats your boat.  
+The names and conventions I use here are only for example purposes. It is up to you to choose the one that floats your boat.  
 However *git flow*  can be configured to fit your needs. [More about this here](#configure).
 
 
