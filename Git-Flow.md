@@ -375,7 +375,7 @@ git checkout -b hotfix/1.9.4-1 master
 
 ### Publish a hotfix
 
-When a fixing an urgent bug requires several developper to commit code, you need to **push the hotfix branch to the remote repository**).  
+When a fixing an urgent bug in production requires several developers to commit code, you need to **push the hotfix branch to the remote repository** so that others can get it.  
 Your mileage may vary here, because this command does not exist in all `git flow` implementations, maybe because pushing a hotfix branch to the remote is not considered a use-case common enough.
 
 ```
@@ -393,7 +393,7 @@ If your git flow implementation does not provide the `publish` sub-command, then
 
 #### Equivalent Git Commands
 
-Here are the git commands _git flow_ runs under the hood to publish the hotfix, so you don't have to:
+Here are the git command _git flow_ runs under the hood to publish the hotfix, so you don't have to:
 ```
 git push origin hotfix/1.9.4-1
 ```
