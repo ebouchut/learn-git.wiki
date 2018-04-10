@@ -137,9 +137,10 @@ Feature
 -------
 
 This is how we **add a new feature or fix a non urgent bug** to the code base.  
-For an urgent bug, like a bug in production that requires an immediate fix, use the [Hotfix workflow](#hotfix) instead.
 
 [Here is a diagram that gives a visual representation of the flow](https://danielkummer.github.io/git-flow-cheatsheet/#features)
+
+For an urgent bug in production that requires an immediate fix, use instead the [Hotfix workflow](#hotfix).
 
 
 ### Start a Feature
