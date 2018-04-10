@@ -53,7 +53,7 @@ With *git flow*, you type less recurring and error prone boilerplate git command
 *Git flow* provides 3 git workflows to make the following operations easier and smoother:
 
 - **Feature**: [Add a **new feature** or **fix** a **non urgent bug**](#feature)
-- **Release**: [**Release a new version**](#release)
+- **Release**: [**Release a new version of the code base**](#release)
 - **Hotfix**: [**Fix** an **urgent bug** because something went wrong in production](#hotfix)
 
 ### Branches
@@ -86,8 +86,10 @@ Commits made on the hotfix branch are only intended to fix this bug.
 Once the fix is ready, the branch gets merged back into `master` and `develop`. A hotfix tag is also added on `master`.
 Then the hotfix branch should be removed locally and from the remote repository.
 
+### Naming Convention
 
-Git Flow does not enforce a naming convention for feature, release and hotfix branches, nor even tags. The names I gave above are only for example purposes. It is up to you to choose the one that floats your boat.  
+Git Flow does not enforce a naming convention for feature, release and hotfix branches, nor even tags.  
+The names I gave above are only for example purposes. It is up to you to choose the one that floats your boat.  
 However *git flow*  can be configured to fit your needs. [More about this here](#configure).
 
 
