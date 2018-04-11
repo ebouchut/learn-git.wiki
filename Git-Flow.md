@@ -247,8 +247,7 @@ git push -u origin feature/twitter-123_add_timeline:feature/twitter-123_add_time
 
 ### Get a Published Feature
 
-In order to retrieve locally a feature branch someone else previously started and published, you need to get it locally.
-To do so, run the below command **once**.
+In order to retrieve locally a feature branch someone else previously started and published, run the below command **once**.
 
 ```
 git flow feature track FEATURE_NAME
