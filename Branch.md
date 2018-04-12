@@ -8,7 +8,7 @@ git branch my_branch
 
 Create a Branch from an existing commit
 ----------------------------------------
-Here is how to create the branch named `my_branch`from the commit with the SHA-1 `1234567`.
+Here is how to create the branch named `my_branch` that starts from the commit with the SHA-1 `1234567`.
 
 ```shell
 git branch my_branch 123467
