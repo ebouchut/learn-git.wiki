@@ -37,4 +37,4 @@ Videos
     * [Udacity - How to Use Git and Github](https://www.class-central.com/mooc/2661/udacity-how-to-use-git-and-github) (Free)
 * Git Internals
     * [Introduction to Git - talk by Scott Chacon](https://www.youtube.com/watch?v=xbLVvrb2-fY)
-    * [Dissecting Git Guts - Melissa Xie](https://www.youtube.com/watch?v=Y2Msq90ZknI) 
+    * [Dissecting Git Guts - Melissa Xie](https://www.youtube.com/watch?v=Y2Msq90ZknI) ⭐️
