@@ -6,8 +6,8 @@ Links
 * How
 * [Git Flight Rules](https://github.com/k88hudson/git-flight-rules) Solutions to common problems with git.
 * Git for **Visual** Learners
-    * [Git Resources for Visual Learners](https://changelog.com/posts/git-resources-for-visual-learners)
-    * [ExplainGitWithD3](https://web.archive.org/web/20170620102259/www.wei-wang.com/ExplainGitWithD3/)
+    * [Git Resources for Visual Learners](https://changelog.com/posts/git-resources-for-visual-learners)  ⭐️
+    * [ExplainGitWithD3](https://web.archive.org/web/20170620102259/www.wei-wang.com/ExplainGitWithD3/)  ⭐️
     * [Visual Git Guide](https://marklodato.github.io/visual-git-guide/index-en.html)
     * [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
 * **Commit Message**
