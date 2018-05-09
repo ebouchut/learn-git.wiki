@@ -387,3 +387,11 @@ Create an empty commit
 ```Shell
 git commit --allow-empty -m "Description"
 ```
+
+Find the SHA1 of the Tree of a Commit
+-------------------------------------
+
+Replace `HEAD` with the SHA1 of a commit for which you want to know the SHA1 of the tree.
+```Shell
+git rev-parse HEAD^{tree}
+```
