@@ -8,12 +8,14 @@ Edit the file:
 `.git/info/exclude` is not under version control. Use it to **ignore files specific to your local configuration**.
 
 * `.gitignore`  to ignore files in your local repository **and** in any clone of your repository.
-  (This file contains files ignored by default for anyone cloning (or pulling from) this repository)
+  (This file contains files (and folders) ignored by default for anyone cloning (or pulling from) this repository)
   `.gitignore` is under version control and shared by anyone using the repository.
   Once commited and pushed to the repository, file exclusion configured in `.gitignore` applies to whoever uses the repository.
 
+The exclusion rule for a file/folder must be added in either of these files, **before** git begins tracking it.
+If you need to ignore a file after git started tracking it, see `git update-index --assume-unchanged` below.
 
-You can also define a global `gitignore` that will apply to whatever repository.
+You can also define a global `gitignore` file that will apply to whatever repository.
 ```Shell
 git config --global core.excludesfile ~/gitignore.global
 ```
@@ -24,6 +26,8 @@ Use it as an inspiration as to what to put in `~/gitignore_global`.
 
 List ignored files
 ------------------
+
+List the ignore/exclusion rules as defined in `.gitignore` and `.git/info/exclude`.
 
 ```Shell
 git status --ignored
