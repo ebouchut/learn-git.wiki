@@ -304,9 +304,9 @@ git log 1.7.0.22..master
 ### List files in the repository for the current branch
 
 ```Shell
-git ls-files  
+git ls-tree  
 
-#  git ls-files -r HEAD --name-only   # a more verbose alternative
+#  git ls-tree -r HEAD --name-only   # a more verbose alternative
 ```
 
 ### List files in the repository for a given branch
@@ -314,7 +314,7 @@ git ls-files
 List the files in the repository for the branch `my_branch`.
 
 ```Shell
-git ls-files -r my_branch --name-only 
+git ls-tree -r my_branch --name-only 
 ```
 
 Source: http://superuser.com/a/429694/67956
