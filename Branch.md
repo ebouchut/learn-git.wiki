@@ -25,8 +25,8 @@ To remove a local branch (say my_branch) from my local git repository:
 git branch -d my_branch
 ```
 
-Git refuses to delete a local `branch` if it has not been merged into another branch.  
-To remove a branch which has NOT been merged use the `-D` option.
+Git refuses to delete a local `branch` which has not been merged into another branch.  
+To remove such a branch use the `-D` option to bypass this safeguard.
 ```shell
 git branch -D my_branch
 ```
