@@ -25,8 +25,8 @@ To remove a local branch (say my_branch) from my local git repository:
 git branch -d my_branch
 ```
 
-Up until a local branch has been merged in somewhere else git refuses to remove it.
-If you are sure about what you are doing, you can ask git to force its removal using the option capital `D`.
+Git refuses to delete a local `branch` if it has not been merged into another branch.
+To remove a branch which has NOT been merged ask git to force its removal with the `-D` option.
 ```shell
 git branch -D my_branch
 ```
@@ -34,7 +34,7 @@ git branch -D my_branch
 Remove a Remote Branch
 ----------------------
 
-To remove a branch from the remote repository. Say for instance, I want to remove `my_branch` from the remote repository named `origin`:
+To remove a branch from the remote repository. Say, for instance, I want to remove `my_branch` from the remote repository named `origin`:
 
 ```shell
 git push --delete origin my_branch  # if git version >= 1.7.0
