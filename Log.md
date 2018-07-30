@@ -281,11 +281,11 @@ git log master..origin/master
 * `@{u}` denotes the remote branch (`origin/master` in this example)
 * `HEAD` denotes the current local branch
 
-Here is a handy git alias that does exactly that, `git incoming` lists the incoming commits that you would retrieve from the remote branch with `git pull`. Here is how to create it.
+Here is a handy git alias that does exactly that, `git incoming` lists the incoming commits that you would retrieve from the remote branch with `git pull`. 
 ```Shell
 git config --global alias.incoming '!git remote update && git plog ..@{u}'
 ```
-[This stackoverflow post](http://stackoverflow.com/a/24186641/386517) gives a visual clue about what the triple dots (`...`)  does. 
+[This stackoverflow post](http://stackoverflow.com/a/24186641/386517) gives a visual clue about what the double dots (`..`)  does. 
 
 List commits in between a tag and the tip of a branch
 -----------------------------------------------------
