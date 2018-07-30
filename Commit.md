@@ -13,6 +13,23 @@ How to write a git commit message
 * http://chris.beams.io/posts/git-commit/
 
 
+Retrieve the short version of SHA1
+----------------------------------
+
+The short version of a SHA1 is composed of its first 7 characters.
+
+```Shell
+# Long SHA1
+git rev-parse master
+  242d362cf1b5ccce4be5e23e10f1fa3474cdf828
+
+# Short SHA1
+git rev-parse master | cut -c 1-7
+  242d362
+```
+This example displays the long and short version of the SHA1 of the local `master`branch.
+
+
 View the diff of changes while editing the commit message
 ---------------------------------------------------------
 ```Shell
