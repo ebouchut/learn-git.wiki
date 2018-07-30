@@ -17,6 +17,7 @@ Retrieve the short version of SHA1
 ----------------------------------
 
 The short version of a SHA1 is composed of its first 7 characters.
+In order to transform a long SHA1 into a short one, we can use cut like so:
 
 ```Shell
 # Long SHA1
