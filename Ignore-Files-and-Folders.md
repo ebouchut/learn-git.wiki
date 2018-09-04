@@ -84,7 +84,7 @@ List Hidden Files
 
 To **list** the **files hidden** from git, use this:
 ```
-git ls-tree -v | grep '^[a-z] | cut -c3-
+git ls-tree -v | grep '^[a-z]' | cut -c3-
 ```
 
 Aliases
