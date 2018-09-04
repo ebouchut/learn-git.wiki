@@ -10,6 +10,9 @@ git ls-files HEAD -- README.md
   100644 3bf618a1066a1dd68affd16dc9a67e0dc8bc6b81 0       README.md
 ```
 
+The first number contains the file mode (type + permissions...).
+It is a regular file (`1`) with the following permissions `rw-r--r--` (`644`).
+
 Compare (a File in) a Branch against the Working Directory
 -------------------------------------------------------
 
