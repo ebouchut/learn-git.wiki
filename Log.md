@@ -2,7 +2,7 @@ Git Log
 =======
 
 
-List the permission of a file
+List the permissions of a file
 -----------------------------
 
 ```shell
