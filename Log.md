@@ -2,6 +2,14 @@ Git Log
 =======
 
 
+List the permission of a file
+-----------------------------
+
+```shell
+git ls-files HEAD -- README.md
+  100644 3bf618a1066a1dd68affd16dc9a67e0dc8bc6b81 0       README.md
+```
+
 Compare (a File in) a Branch against the Working Directory
 -------------------------------------------------------
 
