@@ -179,6 +179,19 @@ index 40047f9..85d37b9 100644
  Plug       'blindFS/vim-taskwarrior' " interface to task-warrior (required)
 ```
 
+RealTime Log
+---------------
+
+Here is a trick I use often in an iTerm pane to see the evolution of the commits graph of a repository in "real-time".
+Its basically is an endless loop, that every 3 seconds, clears the screen, then displays the result of the git command to list the graph of the commits and tags on all branches.
+
+```Shell
+watch -n3 --color   git log --oneline --decorate --graph  --color --all
+```
+
+Once `watch` is running you can jump in another pane, use git commands and see how the impact on the repository graph.
+
+
 Pretty Log output
 -----------------
 Here is a useful alias to display the log. For each commit display the following:
