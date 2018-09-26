@@ -169,17 +169,22 @@ If the above does not work because the version of git does not support it, use i
 ```shell
 git push origin :inception
 ```
-This basically says push noting (on the left side of the colon sign `:`) to the remote tag  named `inception` (on the right side of the colon sign (`:` ), in other words remove it.
+This basically says push noting (on the left side of the colon sign `:`) to the remote tag named `inception` (on the right side of the colon sign (`:` ), in other words, remove it.
 
+If there is a branch with the same name as a tag, this command will fail. 
+Then we need to tell git to remove the tag not the branch like so:
+```shell
+git push origin --delete tags/inception
+```
 
-Push a single tag to a remote
+Push a tag to a remote
 -----------------------------
 Here is how to push the local tag named `inception` to the remote ` origin`.
 ```shell
 git push origin inception
 ```
 If the tag and a branch have the same name the command will fail with this error `git push fails with error: src refspec inception matches more than one.`.
-In this case you need to be explicit and tell git that you want to push the tag:
+In this case, you need to be explicit and tell git that you want to push the tag:
 ```Shell
 git push origin  tag  inception
 ```
