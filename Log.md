@@ -191,6 +191,16 @@ watch -n3 --color   git log --oneline --decorate --graph  --color --all
 
 Once `watch` is running you can jump in another pane, use git commands and see how the impact on the repository graph.
 
+If you use this command often, a git alias comes in handy. Here is how to create one named `plog-watch`.
+
+```shell
+git config --global alias.plog-watch '!watch -n3 --color   git log --oneline --decorate --graph  --color --all'
+```
+
+Once created, you can use it like so.
+```
+git plog-watch
+```
 
 Pretty Log output
 -----------------
