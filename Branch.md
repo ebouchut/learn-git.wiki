@@ -630,12 +630,14 @@ Test if a branch is up to date with origin
 
 Here is how to test if a branch is up to date with its remote counterpart in a shell script.
 Here we use `bash` to test f `develop` is up to date with `origin/develop`.
+The trick is to retrieve and compare the SHA1 of the tip of both the local and remote `develop` branches.
 
 ```shell
 if [ $(git rev-parse develop) != $(git rev-parse develop@{u}) ]; then
   # Branch develop is not up to date with origin.
 fi
 
+```
+
 The shorthand reference `develop@{u}`denotes the `develop` branch on the upstream repository. 
 If `develop` has been checked out from `origin`, then this is equivalent to `origin/develop`.
-```
