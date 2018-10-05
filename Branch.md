@@ -86,7 +86,6 @@ This is useful to test if local branch is present like so:
 git branch --format='%(refname:short)' | grep '^rainbow'
 ```
 
-
 List Remote Branches
 --------------------
 
@@ -624,3 +623,19 @@ Please do note:
 
 For instance to view the content of the file `src/main/resources/config.properties` on the `develop` branch:
 `git show develop:src/main/resources/config.properties` 
+
+
+Test if a branch is up to date with origin
+------------------------------------------
+
+Here is how to test if a branch is up to date with its remote counterpart in a shell script.
+Here we use `bash` to test f `develop` is up to date with `origin/develop`.
+
+```shell
+if [ $(git rev-parse develop) != $(git rev-parse develop@{u}) ]; then
+  # Branch develop is not up to date with origin.
+fi
+
+The shorthand reference `develop@{u}`denotes the `develop` branch on the upstream repository. 
+If `develop` has been checked out from `origin`, then this is equivalent to `origin/develop`.
+```
