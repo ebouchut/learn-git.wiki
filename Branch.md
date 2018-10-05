@@ -625,7 +625,7 @@ For instance to view the content of the file `src/main/resources/config.properti
 `git show develop:src/main/resources/config.properties` 
 
 
-Test if a branch is up to date with origin
+Is a branch is up to date with origin
 ------------------------------------------
 
 Here is how to test if a branch is up to date with its remote counterpart in a shell script.
