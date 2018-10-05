@@ -74,12 +74,17 @@ List Local Branches without the star prefix
 -------------------
 
 The below command list the local branches **without** the star (`*`) in front of the default branch.
+
 ```shell
 git branch --format'%(refname:short)'
 master
 my_branch
 ```
-This is useful to test if local branch is present like so:  `git branch --format='%(refname:short)' | grep '^rainbow'`.
+This is useful to test if local branch is present like so:  
+
+```shell
+git branch --format='%(refname:short)' | grep '^rainbow'
+```
 
 
 List Remote Branches
