@@ -183,13 +183,13 @@ RealTime Log
 ---------------
 
 Here is a trick I use often in an iTerm pane to see the evolution of the commits graph of a repository in "real-time".
-Its basically is an endless loop, that every 3 seconds, clears the screen, then displays the result of the git command to list the graph of the commits and tags on all branches.
+It basically is an endless loop, that every 3 seconds, clears the screen, then displays the commits graph of all branches.
 
 ```Shell
 watch -n3 --color   git log --oneline --decorate --graph  --color --all
 ```
 
-Once `watch` is running you can jump in another pane, use git commands and see how the impact on the repository graph.
+Once `watch` is running in a pane, you can open a separate pane, use git commands as usual and see how the impact on the repository graph.
 
 If you use this command often, a git alias comes in handy. Here is how to create one named `plog-watch`.
 
