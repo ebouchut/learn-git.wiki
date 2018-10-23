@@ -369,6 +369,26 @@ You can also list the differences on a commit by commit basis.
 git log -u master..develop -- path/to/file 
 ```
 
+## List branches and tags containing a commit
+
+Here is how to list the branches containing the commit whti SHA1 `123456` and the tags referencing this commit.
+
+```Shell
+git branch --all --contains 123456
+git tag --contains 123456
+```
+
+Below a handy git alias you can create once to performs both of these actions in one feel swoop.
+
+```Shell
+git config --global alias.whereis '!f() { echo Branches: >&2; git branch --all --contains "$1"; echo Tags: >&2; git tag --contains "$1"; }; f'
+```
+
+Once created you can use it on this computer logged in as you, like so.
+
+```Shell
+git whereis 123456
+```
 
 Where is the Working Directory?
 ------------------------------
