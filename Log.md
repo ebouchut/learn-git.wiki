@@ -400,6 +400,14 @@ git rev-parse --show-toplevel
 ```
 
 
+List the root commit
+----------------------
+
+```Shell
+git log --max-parents=0
+```
+
+
 List the commits of a deleted file
 ----------------------------------
 
