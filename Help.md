@@ -5,7 +5,7 @@ Help
 Display the man page about a git sub-command in the Command Line
 -----------------------------------------------------------------
 
-Here is how to display the man page for the git sub command `rebase` in the command line.
+Here is how to display the man page for the git sub command `rebase` from the command line.
 
 ```Shell
 git help rebase
