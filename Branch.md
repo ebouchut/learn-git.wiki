@@ -647,7 +647,7 @@ If `develop` has been checked out from `origin`, then this is equivalent to `ori
 List Release Branches not finished yet
 -----------------------------------------------
 
-Here is handy git alias I use to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into the `master`).
+Here is handy git alias I use to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into `master`).
 
 ```Shell
 git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
