@@ -647,8 +647,8 @@ If `develop` has been checked out from `origin`, then this is equivalent to `ori
 List Release Branches not finished yet
 -----------------------------------------------
 
-The command `git flow release start` does not check if a **remote** release branch already exists before creating a local one. It only checks if one exists **locally** which is a pity, because you can end up with more than one release branch!
-This is technically feasible but something that most of us want to avoid as it may prove very difficult to handle.
+The command `git flow release start` does not check if a **remote** release branch already exists before creating a local one. It only checks if one exists **locally** which is a pity!
+Because of this you may end up with more than one release branch and this something that I want to avoid as it may prove very difficult to handle.
 
 Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into `master`).
 
