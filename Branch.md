@@ -653,7 +653,7 @@ Here is handy git alias I use to **list** (local and remote) git flow **release 
 git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
 ```
 
-It follows the default git flow naming convention where each release branch starts with "release/".
+It follows the default git flow naming convention where each release branch starts with  `release/`.
 
 Once created, I can use this alias to see if there is release branch underway so that I do not create a new one as long as the existing release branch is not finished, like so:
 
