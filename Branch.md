@@ -657,7 +657,9 @@ Once created, I can use this alias to see if there is release branch underway so
 
 ```Shell
 git releases
+
   remotes/origin/release/1.10.0
 ```
 
-In this example `release 1.10.0` exists on `origin` and is not finished. I know that I must not create a new release up until this one is finished.
+In this example `release 1.10.0` exists on `origin` and is not finished. 
+I therefore now know that I must not create a new release up until this one is finished.
