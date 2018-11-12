@@ -650,7 +650,14 @@ List Git Flow Release Branches not finished yet
 Here is handy git alias I use to **list** (local and remote) **release branch(es) not finished yet** (ie. the ones not yet merged into the `master`).
 
 ```Shell
-git config alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
+git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
 ```
 
-I use it to see if there is release branch underway so that I do not create a new one as long as the existing release branch is not finished.
+Once created, I can use this alias to see if there is release branch underway so that I do not create a new one as long as the existing release branch is not finished, like so:
+
+```Shell
+git releases
+  remotes/origin/release/1.10.0
+```
+
+In this example `release 1.10.0` exists on `origin` and is not finished. I know that I must not create a new release up until this one is finished.
