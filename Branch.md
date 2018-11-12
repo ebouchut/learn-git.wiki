@@ -642,3 +642,15 @@ fi
 
 The shorthand reference `develop@{u}`denotes the `develop` branch on the upstream repository. 
 If `develop` has been checked out from `origin`, then this is equivalent to `origin/develop`.
+
+
+List Git Flow Release Branches not finished yet
+-----------------------------------------------
+
+Here is handy git alias I use to **list** (local and remote) **release branch(es) not finished yet** (ie. the ones not yet merged into the `master`).
+
+```Shell
+git config alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
+```
+
+I use it to see if there is release branch underway so that I do not create a new one as long as the existing release branch is not finished.
