@@ -143,3 +143,14 @@ git rev-parse --show-toplevel
 
   /Users/ebouchut/dev/my_project
 ```
+
+Dot Git Directory
+=================
+
+Displays the path of the `.git` folder for your current local git repository.
+
+```Shell
+git rev-parse --git-dir
+
+  /Users/ebouchut/dev/my_project/.git
+```
