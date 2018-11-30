@@ -666,3 +666,26 @@ git releases
 
 In this example `release 1.10.0` exists on `origin` and is not finished. 
 I therefore now know that I must not create a new release up until this one is finished.
+
+List Git Flow Hotfix Branches not finished yet
+-----------------------------------------------
+
+The command `git flow hotfix start` does not check if a **remote** release branch already exists before creating a local one. 
+Because of this you may end up with more than one hotfix branches.
+
+Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **hotfix branch(es) not finished yet** (ie. the ones not yet merged into `master`).
+
+```Shell
+git config --global alias.hotfixes '!git fetch ; git branch -a --no-merged origin/master | grep "$(git config --local --get gitflow.prefix.hotfix)" # List git flow hotfixes not finished yet'
+```
+
+Once created, I can use the `hotfixes` git alias to see if there is a hotfix branch underway so that I do not create a new one as long as the existing one not finished, like so:
+
+```Shell
+git hotfixes
+
+  remotes/origin/hotfix/1.10.1
+```
+
+In this example `hotfix 1.10.1` exists on `origin` and is not finished. 
+Now I know that I must not create a new hotfix up until this one is finished.
