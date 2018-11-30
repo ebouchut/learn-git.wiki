@@ -644,7 +644,7 @@ The shorthand reference `develop@{u}`denotes the `develop` branch on the upstrea
 If `develop` has been checked out from `origin`, then this is equivalent to `origin/develop`.
 
 
-List Release Branches not finished yet
+List Git Flow Release Branches not finished yet
 -----------------------------------------------
 
 The command `git flow release start` does not check if a **remote** release branch already exists before creating a local one. It only checks if one exists **locally** which is a pity!
@@ -653,12 +653,10 @@ Because of this you may end up with more than one release branch and this someth
 Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into `master`).
 
 ```Shell
-git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master   | grep "release/" # List git flow releases not finished yet'
+git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master | grep "$(git config --local --get gitflow.prefix.release)" # List git flow releases not finished yet'
 ```
 
-It follows the default git flow naming convention where each release branch starts with  `release/`.
-
-Once created, I can use the `releases` git alias to see if there is release branch underway so that I do not create a new one as long as the existing release branch is not finished, like so:
+Once created, I can use the `releases` git alias to see if there is a release branch underway so that I do not create a new one as long as the existing release branch is not finished, like so:
 
 ```Shell
 git releases
