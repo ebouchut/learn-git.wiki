@@ -135,13 +135,24 @@ git --exec-path
 
 Source: [Openwest 2015 - Ingy döt Net - "2 New Powerful Git Commands](https://youtu.be/sxiKRGCruHs?list=WL&t=1486)
 
+
 Project Root Directory
 ======================
 
+The command below displays the project's **absolute** root directory.
 ```Shell
 git rev-parse --show-toplevel
 
   /Users/ebouchut/dev/my_project
+```
+
+This command displays the project's root directory **relative** to the current directory
+
+```Shell
+cd src/main/java
+git rev-parse --show-cdup
+
+  ../../..
 ```
 
 Dot Git Directory
