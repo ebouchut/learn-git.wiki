@@ -631,7 +631,7 @@ Is a branch is up to date with origin
 ------------------------------------------
 
 Here is how to test if a branch is up to date with its remote counterpart in a shell script.
-Here we use `bash` to test f `develop` is up to date with `origin/develop`.
+Here we use `bash` to test if `develop` is up to date with `origin/develop`.
 The trick is to retrieve and compare the SHA1 of the tip of both the local and remote `develop` branches.
 If the SHA1s are different then the branch is not up to date.
 
