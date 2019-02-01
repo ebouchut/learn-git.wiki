@@ -599,9 +599,13 @@ Force Pull a Branch
 -------------------
 First off, make sure you do successfully set aside your stuff in the current working directory using stash for instance.
 To do the equivalent of a force pull for the current branch which AFAIK does not exist.
-This will first off clear the working directory and the cache/index then move the branch pointer to its remote counter part.
+This will first-off clear the working directory and the cache/index then move the branch pointer to its remote counter part.
 
 ```shell
+git fetch
+
+git checkout my_branch
+
 # Assuming you are on the branch my_branch
 git reset --hard  origin/my_branch
 ```
