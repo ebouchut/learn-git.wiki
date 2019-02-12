@@ -553,7 +553,7 @@ nothing to commit, working directory clean
 ```
 Long story short, use `-u` not to forget to stash untracked files.
 
-### What is in a stash and how is stored internally?
+### What is in a stash?
 
 Let's figure out what is in a stash.
 
@@ -603,6 +603,14 @@ stash@{0}^3      o  |  o stash@{0}^2  (Index state)
                     |/      
                HEAD o    stash@{0}^1 (Working Dir state)
                          aeb70d4
+```
+
+### List untracked files in a stash
+
+Cf. section above for details.
+
+```Shell
+git log --name-status -1 'stash@{0}^3'
 ```
 
 
