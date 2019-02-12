@@ -591,7 +591,7 @@ where:
   The **second** parent recorded holds the state of the index.
 - `U` = **Untracked** Files:  
   **`stash@{0}^3`**   
-  The **third** parent (when present, ie. you used git stash -u`) recorded the state of untracked files (if any) in the working tree.
+  The **third** parent (when present, ie. you used `git stash -u`) recorded the state of untracked files (if any) in the working tree.
 
 ```
                     o     stash@{0}  (stash commit)
