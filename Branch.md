@@ -581,16 +581,17 @@ Each one holds a specific information **at the time the stash was created**.
 
 As the order the parents matters I use this mnemonic to remember which is which  
 >  WIU = "Where Is this Untracked file?"
+
 where:
 - `W` = **Working Dir** reference (no commit here)  
  **`stash@{0}^1`**  
  The **first** parent was the `HEAD` of the working tree.
-- I = **Index** commit:  
+- `I` = **Index** commit:  
   **`stash@{0}^2`**  
   The **second** parent recorded holds the state of the index.
 - `U` = **Untracked** Files:  
   **`stash@{0}^3`**   
-  The **third** parent recorded the state of untracked files in the working tree.
+  The **third** parent (when present, ie. you used git stash -u`) recorded the state of untracked files (if any) in the working tree.
 
 ```
                     o     stash@{0}  (stash commit)
