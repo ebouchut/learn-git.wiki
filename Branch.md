@@ -572,7 +572,7 @@ committer Eric Bouchut <ebouchut@gmail.com> 1549981976 +0100
 ```
 
 When adding a stash, git creates a *stash commit*, pushes it on top of the stash stack.
-The reference *`stash@{0}`* denotes the *top of the stash stack* (ie. its most recent entry).
+The reference **`stash@{0}`** denotes the **top of the stash stack** (ie. its most recent entry).
 Of course each time you stash something else it is pushed downwards, `stash@{1}`, `stash@{2}` and so on.
 
 A stash commit has *3 parents* (let's call them W,I,U for now). 
@@ -582,14 +582,14 @@ Each one holds a specific information.
 As the order the parents matters I use this mnemonic to remember which is which  
 >  WIU = "Where Is this Untracked file?"
 where:
-- `W` = *Working Dir* reference (no commit here)  
- *`stash@{0}^1`*  
+- `W` = **Working Dir** reference (no commit here)  
+ **`stash@{0}^1`**  
  The first parent was the `HEAD` of the working tree at the time the stash was created  
 - I = *Index* commit:  
-  *`stash@{0}^2`*  
+  **`stash@{0}^2`**  
   The second parent recorded holds the state of the index at the time the stash was created.  
 - `U` = *Untracked* Files:  
-  *`stash@{0}^3`*   
+  **`stash@{0}^3`**   
   The third parent recorded the state of untracked files in the working tree at the time the stash was created.
 
 ```
