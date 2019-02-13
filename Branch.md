@@ -588,7 +588,7 @@ where:
  The **first** parent was the `HEAD` of the working tree.
 - `I` = **Index** commit:  
   **`stash@{0}^2`**  
-  The **second** parent recorded holds the state of the index.
+  The **second** parent recorded holds the state of the index (aka. _staging area_, ie. where the files you `git add` are stored).
 - `U` = **Untracked** Files:  
   **`stash@{0}^3`**   
   The **third** parent (when present, ie. you used `git stash -u`) recorded the state of untracked files (if any) in the working tree.
