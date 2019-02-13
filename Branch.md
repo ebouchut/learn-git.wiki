@@ -576,7 +576,7 @@ The reference **`stash@{0}`** denotes the **top of the stash stack** (ie. its mo
 Of course each time you stash something else it is pushed downwards, `stash@{1}`, `stash@{2}` and so on.
 
 A stash commit has **3 parents** (let's call them `W`,`I` and `U` for now). 
-You can take a look at the  parents in bold above example  (`git show command`).
+You can take a look at the  parents in the above example  (`git show command`).
 Each one holds a specific information **at the time the stash was created**.
 
 As the order the parents matters I use this mnemonic to remember which is which  
