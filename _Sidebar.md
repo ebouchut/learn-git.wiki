@@ -9,5 +9,6 @@
 * [[Submodule]]
 * [[Subrepo]]
 * [[Tag]]
+* [[Alias]]
 * [[Git Flow]]
 * [[Resources]]
