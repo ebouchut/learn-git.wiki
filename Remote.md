@@ -1,4 +1,4 @@
-## Changing the URL of a remote
+## Change the URL of a remote
 
 I recently cloned one of my github repository with hub using the wrong URL.
 ```shell
@@ -38,7 +38,15 @@ git remote -v
 In case you do not yet know [hub](https://github.com/github/hub) and are using github daily, I encourage you to give it a try. I find it is a must have because it adds many useful git subcommands to  create, clone (the command I used above), fork, browse a github repository, make github pull requests, push to multiple github remotes...
 
 
-## Pushing to 2 remotes using git
+## Make a local bare git repository
+
+```Shell
+git init --bare ~/git/repo/project.git
+cd /path/to/your/project
+git remote add origin ~/git/repo/project.git
+```
+
+## Push to 2 remotes using git
 
 Say I clone a repository from github.
 ```shell
@@ -84,7 +92,7 @@ git push -v
 [Source](http://stackoverflow.com/questions/14290113/git-pushing-code-to-two-remotes/14290145#14290145)
 
 
-## Pushing to 2 remotes using hub
+## Push to 2 remotes using hub
 
 First of make a private clone of your github repository.
 ```shell
