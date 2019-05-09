@@ -99,6 +99,23 @@ To get the name of the most recent tag reachable from a branch that is not the c
 git lasttag master
 ```
 
+Previous tag
+------------
+
+Create an global git alias named `previous-tag` like so.
+
+```shell
+git config --global alias.previous-tag '!git describe --abbrev=0 --tags \'$(git rev-list --tags --skip=1 --max-count=1) \\' '
+```
+
+You can then use it in whatever git repository on this machine while logged in as your user, like so:
+
+```
+git previous-tag
+1.10.5
+```
+
+
 Show the tag message
 --------------------
 List the tags along with the associated message (the first 99 lines)
