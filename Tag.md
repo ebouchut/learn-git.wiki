@@ -101,8 +101,8 @@ git lasttag master
 
 Previous tag
 ------------
-
-Create an global git alias named `previous-tag` like so.
+What is the tag before the latest one that is reachable from the current branch or `HEAD` if in detached-head (ie. you checked out a specific commit and are not on a branch).
+Create a global git alias named `previous-tag` like so.
 
 ```shell
 git config --global alias.previous-tag '!git describe --abbrev=0 --tags \'$(git rev-list --tags --skip=1 --max-count=1) \\' '
