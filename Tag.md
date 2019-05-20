@@ -63,6 +63,15 @@ Here is handy global git **alias** to list remote tags.
 git config --global alias.tags-remote '!git ls-remote --tags origin | grep -v "\^{}"'
 ```
 
+Once defined you can use it in whatever git repository of your local machine while logged in with the same user, like so:
+
+```Shell
+git tags-remote | grep '1\.01\.16-RC1'
+
+072ee8aac0894283e311ac740f31284cb7e796df        refs/tags/1.10.16-RC1
+```
+ 
+
 
 List all the tags containing a commit
 --------------------------------------
