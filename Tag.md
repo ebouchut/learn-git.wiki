@@ -57,6 +57,12 @@ b3ea6f6bee3c530479a67e04b62859d866263a71        refs/tags/1.2.1^{}
 00432c2fa059b24fdbf30b59fd4304a161ffb4d5        refs/tags/1.3.0^{}
 ```
 
+Here is handy global git **alias** to list remote tags.
+
+```Shell
+git config --global alias.tags-remote '!git ls-remote --tags origin | grep -v "\^{}"'
+```
+
 
 List all the tags containing a commit
 --------------------------------------
