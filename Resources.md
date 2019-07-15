@@ -17,6 +17,7 @@ Links
 * **FAQ**
     * [Code Q&A](https://code.i-harness.com/en/tagged/git) ⭐️ 
     * http://ohshitgit.com/
+* [Git Release Notes](https://github.com/git/git/tree/master/Documentation/RelNotes)
 
 Podcasts
 --------
