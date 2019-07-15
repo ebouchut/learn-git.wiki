@@ -148,7 +148,7 @@ git checkout -b my_branch --track origin/my_branch
 
 * When using git **version >= `1.6.6`** (Option 2)
 
-If there is single remote with a branch named `my_branch`:
+If there is **single remote** with a branch named `my_branch`:
 ```Shell
 git fetch
 git checkout my_branch
@@ -156,9 +156,18 @@ git checkout my_branch
 Branch my_branch set up to track remote branch my_branch from origin.
 Switched to a new branch 'my_branch'
 ```
+
 If there are **multiple remotes** with a branch named `my_branch`, git cannot guess the one you are talking about.
-In this case, use this instead to remove the ambiguity  
-`git checkout -b my_branch --track origin/my_branch`.
+In this case, it will probably checkout the last commit of the remote branch `my_branch` and won't create a local branch.  
+You will end-up in a **detached HEAD** state, ie on a specific commit instead of being on a newly created local branch.
+Here is a 2 step fix, to leave the detached HEAD state and create the local branch.
+First-off jump on another branch like `master` for instance.
+Then remove the ambiguity and specify the name of the local and remote branch so that git knows exactly where to check out the branch from and where to create it.
+
+```
+git checkout master`
+git checkout -b my_branch --track origin/my_branch
+```
 
 Stale Branches
 --------------
