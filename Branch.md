@@ -157,7 +157,8 @@ Branch my_branch set up to track remote branch my_branch from origin.
 Switched to a new branch 'my_branch'
 ```
 If there are **multiple remotes** with a branch named `my_branch`, git cannot guess the one you are talking about.
-In this case, use this instead to remove the ambiguity `git checkout -b my_branch --track origin/my_branch`.
+In this case, use this instead to remove the ambiguity  
+`git checkout -b my_branch --track origin/my_branch`.
 
 Stale Branches
 --------------
