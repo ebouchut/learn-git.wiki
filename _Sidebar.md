@@ -8,6 +8,7 @@
 * [[Remote]]
 * [[Submodule]]
 * [[Subrepo]]
+* [[Stash]]
 * [[Tag]]
 * [[Alias]]
 * [[Git Flow]]
