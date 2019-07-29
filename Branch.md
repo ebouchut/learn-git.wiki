@@ -283,6 +283,24 @@ Sources:
 * [Visual demonstration of what a git rebase does](http://www.wei-wang.com/ExplainGitWithD3/#)  (click git rebase)
 
 
+Interactive Rebase
+------------------
+
+When doing an interactive rebase of a feature branch (ie. a branch that branched of the `develop` branch) instead of counting how many commits before `HEAD` to start the interactive rebase you can instead simply use this trick which always works whatever the number of commits:
+
+```shell
+# Assuming, I'm on the feature "feature/XXX" (branched off develop like all git flow feature branches are)
+git rebase -i develop
+```
+
+If you are using the **Github flow** instead, ie. you are on the feature branch named say `XXX` branched off master:
+
+```shell
+# Assuming I'm on the feature "XXX" (branched off master)
+git rebase -i master
+```
+
+
 Keep merge commits when doing a git pull --rebase
 --------------------------------------------------
 
