@@ -286,7 +286,18 @@ Sources:
 Interactive Rebase
 ------------------
 
-When doing an interactive rebase of a feature branch (ie. a branch that branched of the `develop` branch) instead of counting how many commits before `HEAD` to start the interactive rebase you can instead simply use this trick which always works whatever the number of commits:
+When doing an interactive rebase of a feature branch you usually count how many commits before `HEAD` where to start the interactive rebase.
+For instance assuming you need to perform an interactive on the 4 most recent commits, you will do this:
+
+```shell
+git rebase -i HEAD~5    # interactive rebase on ] HEAD~4, HEAD]
+```
+
+This will rebase starting from commit `HEAD~5`not included (ie. `HEAD~4`) up to and including `HEAD`.
+
+Instead of counting each and every time the commits on which to perform an interactive rebase you can use instead this trick which always works whatever the number of commits.
+
+If you are using the **Git Flow** workflow then your feature branch branched of the `develop` branch
 
 ```shell
 # Assuming, I'm on the feature "feature/XXX" (branched off develop like all git flow feature branches are)
