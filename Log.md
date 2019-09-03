@@ -43,6 +43,8 @@ Below I compare the file `CHANGELOG.md` on the tip of branch `master` against th
 git diff --staged master -- CHANGELOG.md
 ```
 
+You can use either the option `--staged` or `--cached`, each one reflecting the naming variants for the same thing: staging area or cache.
+
 Compare (a File in) 2 Branches
 ------------------------------
 
