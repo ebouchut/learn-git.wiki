@@ -101,7 +101,7 @@ git describe --tags --abbrev=0
 ```
 ⚠  **Only** displays the most recent **local** tag **accessible through** HEAD (the tip of the current branch).
 
-If you do this quite frequently, you may benefit from creating the alias `lasttag` to have a name easier to remember.
+If you do this quite frequently, you may benefit from creating the **`lasttag`** alias, like this.
 
 ```Shell
 git config --global alias.lasttag "describe --tags --abbrev=0"
@@ -116,8 +116,10 @@ git lasttag master
 
 Previous tag
 ------------
-What is the tag before the latest one that is reachable from the current branch or `HEAD` if in detached-head (ie. you checked out a specific commit and are not on a branch).
-Create a global git alias named `previous-tag` like so.
+
+What is the **remote** tag before the latest one that is reachable from the current branch or `HEAD` if in detached-head (ie. you checked out a specific commit and are not on a branch).
+
+Create a global git alias named **`previous-tag`** like so.
 
 ```shell
 git config --global alias.previous-tag '!git describe --abbrev=0 --tags \'$(git rev-list --tags --skip=1 --max-count=1) \\' '
