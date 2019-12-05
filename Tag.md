@@ -69,8 +69,7 @@ Once defined you can use it in whatever git repository of your local machine whi
 git tags-remote | grep '1\.01\.16-RC1'
 
 072ee8aac0894283e311ac740f31284cb7e796df        refs/tags/1.10.16-RC1
-```
- 
+``` 
 
 
 List all the tags containing a commit
@@ -100,7 +99,7 @@ What is the most recent tag?
 ```Shell
 git describe --tags --abbrev=0
 ```
-⚠  **Only** displays the most recent tag **accessible through** HEAD (the tip of the current branch).
+⚠  **Only** displays the most recent **local** tag **accessible through** HEAD (the tip of the current branch).
 
 If you do this quite frequently, you may benefit from creating the alias `lasttag` to have a name easier to remember.
 
@@ -108,6 +107,7 @@ If you do this quite frequently, you may benefit from creating the alias `lastta
 git config --global alias.lasttag "describe --tags --abbrev=0"
 ```
 From now on, you can use  `git lasttag` to get the same result.
+
 To get the name of the most recent tag reachable from a branch that is not the current one, simply append the name of the branch to the `lasttag` sub command, like so:
 ```Shell
 # Assuming we are not on the branch master
