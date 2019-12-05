@@ -97,6 +97,7 @@ What is the most recent tag?
 ----------------------------
 
 ```Shell
+git fetch
 git describe --tags --abbrev=0
 ```
 ⚠  **Only** displays the most recent **local** tag **accessible through** HEAD (the tip of the current branch).
@@ -111,6 +112,7 @@ From now on, you can use  `git lasttag` to get the same result.
 To get the name of the most recent tag reachable from a branch that is not the current one, simply append the name of the branch to the `lasttag` sub command, like so:
 ```Shell
 # Assuming we are not on the branch master
+git fetch
 git lasttag master
 ```
 
