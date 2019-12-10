@@ -80,7 +80,7 @@ Once the feature is complete, it is merged into `develop` to make it available i
 This feature branch then reaches the end of its life and should be removed locally and on the remote.  
 No more code must be committed to a feature branch that has been merged or else it will be lost forever.
 - [**Release Branch**:  `release/A.B.C`](#release)  
-A branch forked-off `develop` to to release the code available in `develop` at that time.
+A branch forked-off `develop` to release the code available in `develop` at that time.
 **Bugs found when testing the release** are **fixed on the release branch**.
 When the release is considered complete, it is merged into `master` and `develop`.
 A release tag is added on `master`.  
@@ -95,9 +95,19 @@ Then the hotfix branch should be removed locally and from the remote repository.
 ### Naming Convention
 
 Git Flow does not enforce a naming convention for feature, release and hotfix branches, nor even tags.  
-The names and conventions I use here are only for example purposes. It is up to you to choose the one that floats your boat.  
+The names and conventions I use here are only for example purposes. 
+It is up to you to choose the one that floats your boat.  
 However *git flow*  can be configured to fit your needs. [More about this here](#configure).
+Its default configuration uses prefixes to distinguish git flow branches from other branches, that is:
+- `release/` is the prefix of a release branch. Say you ask git flow to create the `1.0.0`, you then end up with a branch named `release/1.0.0`.
+- `hotfix/`  is the prefix of a hotfix branch. Say you ask git flow to create the hotfix `1.0.1, you then end up with a branch named `hotfix/1.0.1`.
 
+TLDR; When asked, use the default git flow configuration.
+
+Tags are created at the end of a release (`1.0.0`) and at the end of a hotfix (`1.0.1`).
+If you do not use (the default) git flow branch prefixes for releases and hotfixes you may end up with an ambiguity that git will not be able to resolve when you mention `1.0.0` for instance. Does that denotes the release `1.0.0` or the tag `1.0.0` ;-)! You would then need to use `refs/tags/1.0.0` to denote the release tag  and `refs/heads/1.0.0` to denote the release branch.
+This is a cumbersome issue and this is why these prefixes are aimed to solve. 
+Therefore use them.
 
 Setup
 ------
