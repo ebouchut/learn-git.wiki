@@ -98,7 +98,7 @@ Git Flow does not enforce a naming convention for feature, release and hotfix br
 The names and conventions I use here are only for example purposes. 
 It is up to you to choose the one that floats your boat.  
 However *git flow*  can be configured to fit your needs. [More about this here](#configure).
-Its default configuration uses prefixes to distinguish git flow branches from other branches, that is:
+Its default configuration uses prefixes to distinguish git flow branches from other branches and tags, that is:
 - `release/` is the prefix of a release branch. Say you ask git flow to create the release `1.0.0`, when using the default configuration, you then end up with a branch named `release/1.0.0`.
 - `hotfix/`  is the prefix of a hotfix branch. Say you ask git flow to create the hotfix `1.0.1`, you then end up with a branch named `hotfix/1.0.1`.
 
