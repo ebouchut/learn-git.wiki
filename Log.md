@@ -380,7 +380,7 @@ git branch --all --contains 123456
 git tag --contains 123456
 ```
 
-Below a handy git alias you can create once to performs both of these actions in one feel swoop.
+Below a handy git alias you can create once to perform both of these actions in one feel swoop.
 
 ```Shell
 git config --global alias.whereis '!f() { echo Branches: >&2; git branch --all --contains "$1"; echo Tags: >&2; git tag --contains "$1"; }; f'
