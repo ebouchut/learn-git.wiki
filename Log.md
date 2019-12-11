@@ -425,7 +425,7 @@ Each line contains (among other things) the path of a removed file and the SHA1 
 
 
 ```Shell
-log --diff-filter=D --summary | sed -n -e '/^commit/h' -e '\:/:{' -e G -e 's/\ncommit \(.*\)/ \1/gp' -e '}'
+git log --diff-filter=D --summary | sed -n -e '/^commit/h' -e '\:/:{' -e G -e 's/\ncommit \(.*\)/ \1/gp' -e '}'
 ```
 
 
