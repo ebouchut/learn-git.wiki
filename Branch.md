@@ -641,7 +641,7 @@ List Git Flow Release Branches not finished yet
 The command `git flow release start` does not check if a **remote** release branch already exists before creating a local one. It only checks if one exists **locally** which is a pity!
 Because of this you may end up with more than one release branch and this something that I want to avoid as it may prove very difficult to handle.
 
-Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into `master`).
+ℹ️Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **release branch(es) not finished yet** (ie. the ones not yet merged into `master`).
 
 ```Shell
 git config --global alias.releases '!git fetch ; git branch -a --no-merged origin/master | grep "$(git config --local --get gitflow.prefix.release)" # List git flow releases not finished yet'
@@ -664,7 +664,7 @@ List Git Flow Hotfix Branches not finished yet
 The command `git flow hotfix start` does not check if a **remote** release branch already exists before creating a local one. 
 Because of this you may end up with more than one hotfix branches.
 
-Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **hotfix branch(es) not finished yet** (ie. the ones not yet merged into `master`).
+ℹ️Here comes *git* to the rescue with a handy git alias to **list** (local and remote) git flow **hotfix branch(es) not finished yet** (ie. the ones not yet merged into `master`).
 
 ```Shell
 git config --global alias.hotfixes '!git fetch ; git branch -a --no-merged origin/master | grep "$(git config --local --get gitflow.prefix.hotfix)" # List git flow hotfixes not finished yet'
