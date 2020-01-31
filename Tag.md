@@ -234,13 +234,15 @@ git push --tags origin
 
 Push both commits and related tags to a remote
 -----------------------------------------------
-From git 1.8.3 onwards, you can use the option `--follow-tags`  to push both commits from a branch and only tags that are annotated and related to these commits.
+From git 1.8.3 onwards, you can use the option `--follow-tags`  to push both a branch/ref and only the **annotated tags** reachable from this ref.
+
 ```shell
 git push --follow-tags  origin  my_branch
 ```
+
 This pushes to the remote `origin` both:
-* the commits of the branch `my_branch`
-* only the annotated tags related to pushed commits from the branch `my_branch`
+* the branch `my_branch`
+* only the annotated tags reachable from `my_branch` and present in `.git/refs/tags` (which is no longer the case after launching `git gc` which moves them to `.git/packed-refs`).
 
 In order to make this a default every time you push to a remote, without having to specify the option `--follow-tags`, set the global git configuration option `push.followTags` to `true`, like so:
 ```shell
