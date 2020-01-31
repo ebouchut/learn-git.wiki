@@ -232,7 +232,7 @@ Here is how to push all local tags to the remote ` origin`.
 git push --tags origin
 ```
 
-Push both commits and related tags to a remote
+Push both commits and tags to a remote
 -----------------------------------------------
 From git 1.8.3 onwards, you can use the option `--follow-tags`  to push both a branch/ref and only the **annotated tags** reachable from this ref.
 
