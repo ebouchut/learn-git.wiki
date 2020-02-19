@@ -1,6 +1,7 @@
 * [[Configuration]]
   * [[Ignore Files and Folders]]
   * [[End of Line (CR+LF, LF)]]
+  * [[Aliases]]
   * [[Hide Files]]
 * [[Branch]]
 * [[Commit]]
