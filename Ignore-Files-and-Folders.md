@@ -55,7 +55,7 @@ Find the rule ignoring a File
 
 When you do not see a file that you modified in `git status` output this means it is either unknown to git yet or most of the time it is ignored.
 In order to find which rule asks git to ignore a file you need to take a look at the 3 files mentioned above.
-But there is a recent handy git sub-command to do this: `check-ignore`.
+But there is a recent handy git sub-command to do this: **`check-ignore`**.
 
 ```Shell
 git check-ignore -v test/models/.user_test.rb.un~
