@@ -403,7 +403,7 @@ http://stackoverflow.com/a/15729420/386517
 Create an empty commit
 ----------------------
 ```Shell
-git commit --allow-empty -m "Description"
+git commit  -m "Description" --allow-empty
 ```
 
 Find the SHA1 of the Tree of a Commit
