@@ -106,7 +106,7 @@ TLDR; When asked, use the default git flow configuration.
 
 Tags are created at the end of a release (`1.0.0`) and at the end of a hotfix (`1.0.1`).
 If you do not use (the default) git flow branch prefixes for releases and hotfixes you may end up with an ambiguity that git will not be able to resolve when you mention `1.0.0` for instance. Does that denotes the release `1.0.0` or the tag `1.0.0` ;-)! You would then need to use `refs/tags/1.0.0` to denote the release tag  and `refs/heads/1.0.0` to denote the release branch.
-This is a cumbersome issue and this is why these prefixes are aimed to solve. 
+This is a cumbersome issue and this is what these prefixes are aimed to solve. 
 Therefore use them.
 
 Setup
