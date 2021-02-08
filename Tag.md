@@ -35,7 +35,7 @@ git tag -l | sort -V
 1.8.2.12
 ```
 
-ℹ️This is so useful that I created the handy git alias `git tags` for this:
+ℹ️ This is so useful that I created the handy git alias `git tags` for this:
 
 ```
 git config --global alias.tags '!git tag -l | sort -V'
@@ -57,7 +57,7 @@ b3ea6f6bee3c530479a67e04b62859d866263a71        refs/tags/1.2.1^{}
 00432c2fa059b24fdbf30b59fd4304a161ffb4d5        refs/tags/1.3.0^{}
 ```
 
-ℹ️Here is handy global git **alias** to list remote tags.
+ℹ️ Here is a handy global git **alias** to list remote tags.
 
 ```Shell
 git config --global alias.tags-remote '!git ls-remote --tags origin | grep -v "\^{}"'
@@ -102,7 +102,7 @@ git describe --tags --abbrev=0
 ```
 ⚠️  **Only** displays the most recent **local** tag **accessible through** HEAD (the tip of the current branch).
 
-ℹ️If you do this quite frequently, you may benefit from creating the **`lasttag`** alias, like this.
+ℹ️ If you do this quite frequently, you may benefit from creating the **`lasttag`** alias, like this.
 
 ```Shell
 git config --global alias.lasttag "describe --tags --abbrev=0"
@@ -121,7 +121,7 @@ Previous tag
 
 What is the **remote** tag before the latest one that is reachable from the current branch or `HEAD` if in detached-head (ie. you checked out a specific commit and are not on a branch).
 
-ℹ️Create a global git alias named **`previous-tag`** like so.
+ℹ️ Create a global git alias named **`previous-tag`** like so.
 
 ```shell
 git config --global alias.previous-tag '!git describe --abbrev=0 --tags \'$(git rev-list --tags --skip=1 --max-count=1) \\' '
