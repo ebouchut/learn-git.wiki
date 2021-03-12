@@ -51,3 +51,4 @@ Sources
 
 - https://stackoverflow.com/q/3206843/386517
 - http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/
+- https://docs.github.com/en/github/using-git/configuring-git-to-handle-line-endings
