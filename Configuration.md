@@ -99,6 +99,9 @@ Congratulations. You now have a better diff/log/show output.
 
 [[https://github.com/ebouchut/learning-git/blob/master/img/diff-highlight.png|alt=diff-hightlight]]
 
+Another option:
+`git diff --color-words='[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+'`
+
 Source: 
 * http://stackoverflow.com/a/15149253/386517
 * https://www.viget.com/articles/dress-up-your-git-diffs-with-word-level-highlights
