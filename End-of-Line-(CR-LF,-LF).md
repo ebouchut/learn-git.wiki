@@ -41,7 +41,7 @@ core.autocrlf
 When committing a text file to the repository git replaces `CR+LF` with `LF`. 
 When checking out a text file from the repository git replaces `LF` with `CR+LF`.
  
-- On **Linux**: **`git config core.autocrlf input`**
+- On **Linux**: **`git config --global core.autocrlf input`**
 
 When committing a text file to the repository git replaces `CR+LF` with `LF`. 
 When checking out a text file from the repository git does not do any replacement.
