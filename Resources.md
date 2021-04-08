@@ -42,4 +42,4 @@ Videos
 
 Mailing-Lists
 ----
-    * [GitRevNews](https://git.github.io/rev_news/rev_news/) This **mailing-list** highlights the new features and recent developments made on git, an interview, and useful links.
+* [GitRevNews](https://git.github.io/rev_news/rev_news/) This **mailing-list** highlights the new features and recent developments made on git, an interview, and useful links.
