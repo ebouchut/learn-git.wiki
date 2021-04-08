@@ -5,7 +5,6 @@ Links
 -----
 
 * [Git Flight Rules](https://github.com/k88hudson/git-flight-rules) Solutions to common problems with git.
-* [GitRevNews](https://git.github.io/rev_news/rev_news/) This **mailing-list** highlights the new features and recent developments made on git, an interview and useful links.
 * Git for **Visual** Learners
     * [Git Resources for Visual Learners](https://changelog.com/posts/git-resources-for-visual-learners)  ⭐️
     * [ExplainGitWithD3](https://web.archive.org/web/20170620102259/www.wei-wang.com/ExplainGitWithD3/)  ⭐️
@@ -40,3 +39,6 @@ Videos
 * Git Internals
     * [Introduction to Git - talk by Scott Chacon](https://www.youtube.com/watch?v=xbLVvrb2-fY)
     * [Dissecting Git Guts - Melissa Xie](https://www.youtube.com/watch?v=Y2Msq90ZknI) ⭐️
+
+* Mailing-Lists
+    * * [GitRevNews](https://git.github.io/rev_news/rev_news/) This **mailing-list** highlights the new features and recent developments made on git, an interview and useful links.
