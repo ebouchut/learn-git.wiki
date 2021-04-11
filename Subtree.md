@@ -7,10 +7,25 @@ You want to extract the client code in another branch named for instance `client
 That is the `client` branch will only contain the commits related to the `client/` folder.
 
 ```shell
-cd monorepo
+cd $DEV/monorepo
 
 git checkout master
 git subtree split --prefix=client -b client
 ```
 
-The next will be to push this branch to another repository.
+We will now push this branch to another repository.
+
+## Create a new Repository out of the Extracted Branch
+
+TODO: Give a bit of context
+
+```shell
+cd $DEV
+mkdir client-repo
+cd client-repo
+
+git init --bare
+
+cd $DEV/monorepo
+git push $DEV/client-repo client:master
+```
