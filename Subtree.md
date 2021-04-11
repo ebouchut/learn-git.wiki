@@ -29,3 +29,5 @@ git init --bare
 cd $DEV/monorepo
 git push $DEV/client-repo client:master
 ```
+
+TODO: See https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
