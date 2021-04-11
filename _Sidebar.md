@@ -9,6 +9,7 @@
 * [[Remote]]
 * [[Submodule]]
 * [[Subrepo]]
+* [[Subtree]]
 * [[Stash]]
 * [[Tag]]
 * [[Alias]]
