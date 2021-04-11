@@ -240,6 +240,39 @@ No need to say that as this branch is public, this may cause problem if someone 
 git push -u origin new
 ```
 
+Rename the master branch to main
+--------------------------------
+
+```shell
+git checkout master
+
+# Rename master to main
+git branch -m master main
+
+# Push main to origin/master
+git push origin HEAD:master
+
+# Push main to origin/main
+git push origin HEAD
+
+# Update all of your CI pipelines referencing master
+
+# Rename the **default** branch main here:
+#   https://github.com/YOU/YOUR_PROJECT/settings/branches
+
+# Remove the local branch master
+git checkout main
+git branch -D master
+
+# Unset the removed upstream branch origin/master
+git branch --unset-upstream
+
+# Set the new upstream branch as origin/main
+git push --set-upstream origin main
+
+# Delete origin/master
+git push origin --delete master
+```
 
 Create a Branch after the fact
 ------------------------------
