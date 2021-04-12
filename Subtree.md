@@ -33,7 +33,6 @@ Let's now push the `client` branch to a new repository.
 cd $DEV
 mkdir client-repo
 cd client-repo
-
 git init --bare
 
 # Push the extracted branch `client` to the new `client-repo` repository
