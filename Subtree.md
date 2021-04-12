@@ -39,6 +39,17 @@ git push $DEV/client-repo client:master
 cd $DEV/client-repo
 git remote add origin git@github.com:ebouchut/client-repo.git
 git push origin master
+
+# Remove the extracted folder `client`
+cd $DEV/client-server-repo
+git rm -r client/
+git add -A
+git commit -m "Remove client folder" -m "Extracted in its own repository: client-repo"
+
+# Replace the extracted folder with an external dependency to the `client-repo` repository
+cd $DEV/client-server-repo
+git remote add client git@github.com:ebouchut/client-repo.git
+git subtree add --prefix=client client master
 ```
 
 TODO: See https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
