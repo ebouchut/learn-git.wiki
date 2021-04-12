@@ -1,10 +1,17 @@
 
-## Extract a folder in a Separate Branch
+## Split a Git Repository
 
-Assuming we have a monorepo named `client-server-repo`, ie. a single git repository, containing the code for both the server and client.
-You want to extract the client code in another branch named for instance `client`.
-> The below command splits the `client/` folder in a `client` branch.
-That is the `client` branch will only contain the commits related to the `client/` folder.
+Assuming we have a monorepo named `client-server-repo`.  
+It is a single git repository, containing the code for 2 projects, ie. both the server and the client code.  
+We want to split the repository into 2 distinct repositories, extracting the client code in a new repository (`client-repo`) and keep only the server code in the original repository. Ultimately, at the end of this process, we will rename the source repository `server-repo`.  
+Using `git subtree` this can be done in a 2 steps process:
+- extract the folder and its commits in a new branch 
+- create and new repository where we will push the extracted code
+
+### Extract a Folder in a Branch
+
+First thing is to extract the *client* code in a new branch named for instance `client`.
+> The below command splits the `client/` folder in a `client` branch containing only the commits related to the `client/` folder.
 
 ```shell
 cd $DEV/client-server-repo
@@ -12,21 +19,26 @@ cd $DEV/client-server-repo
 git checkout master
 git subtree split --prefix=client -b client
 ```
-We are now ready to push the `client` branch to a new repository.
+Let's now push the `client` branch to a new repository.
 
 ## Create a new Repository out of the Extracted Branch
 
-TODO: Give a bit of context
-
 ```shell
+# Create the new client-repo repository
 cd $DEV
 mkdir client-repo
 cd client-repo
 
 git init --bare
 
+# Push the extracted branch `client` to the new `client-repo` repository
 cd $DEV/client-server-repo
 git push $DEV/client-repo client:master
+
+# Push the `master` branch from the `client-repo` local repository to the remote `origin` repository
+cd $DEV/client-repo
+git remote add origin git@github.com:ebouchut/client-repo.git
+git push origin master
 ```
 
 TODO: See https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
