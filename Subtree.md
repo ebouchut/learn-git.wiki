@@ -1,19 +1,18 @@
 
-## Put a folder in a Separate Branch
+## Extract a folder in a Separate Branch
 
-Assuming we have a monorepo, ie. a single git repository, containing both the back-end (server) and front-end (client) code.
+Assuming we have a monorepo named `client-server-repo`, ie. a single git repository, containing the code for both the server and client.
 You want to extract the client code in another branch named for instance `client`.
 > The below command splits the `client/` folder in a `client` branch.
 That is the `client` branch will only contain the commits related to the `client/` folder.
 
 ```shell
-cd $DEV/monorepo
+cd $DEV/client-server-repo
 
 git checkout master
 git subtree split --prefix=client -b client
 ```
-
-We will now push this branch to another repository.
+We are now ready to push the `client` branch to a new repository.
 
 ## Create a new Repository out of the Extracted Branch
 
@@ -26,7 +25,7 @@ cd client-repo
 
 git init --bare
 
-cd $DEV/monorepo
+cd $DEV/client-server-repo
 git push $DEV/client-repo client:master
 ```
 
