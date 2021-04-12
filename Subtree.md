@@ -35,7 +35,7 @@ mkdir client-repo
 cd client-repo
 git init --bare
 
-# Push the extracted branch `client` to the new `client-repo` repository
+# Push the extracted `client` branch to the new `client-repo` repository
 cd $DEV/client-server-repo
 git push $DEV/client-repo client:master
 
@@ -45,7 +45,7 @@ git remote add origin git@github.com:ebouchut/client-repo.git
 git push origin master
 ```
 
-## Remove the Extracted folder and Replace it with a Subtree Dependency
+## Remove the Extracted folder and "Replace" it with a Subtree Dependency
 
 ```shell
 # Remove the extracted folder `client`
@@ -54,10 +54,13 @@ git rm -r client/
 git add -A
 git commit -m "Remove client folder" -m "Extracted in its own repository: client-repo"
 
-# Replace the extracted folder with an external dependency to the `client-repo` repository
+# "Replace" the extracted folder with an external dependency to the `client-repo` repository
 cd $DEV/client-server-repo
 git remote add client git@github.com:ebouchut/client-repo.git
 git subtree add --prefix=client client master
 ```
+where:
+- `--prefix=client` denotes the folder 
+- `-b client` denotes a new branch in the current repository where to store the extracted folder/commits
 
 TODO: See https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
