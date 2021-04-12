@@ -4,10 +4,10 @@
 Assuming we have a monorepo named `client-server-repo`.  
 It is a single git repository, containing the code for 2 projects, ie. both the server and the client code.  
 We want to split the repository into 2 distinct repositories, extracting the client code in a new repository (`client-repo`) and keep only the server code in the original repository. Ultimately, at the end of this process, we will rename the source repository `server-repo`.  
-Using `git subtree` this can be done in a 2 steps process:
-1. extract the folder and its commits in a new branch 
-2. create and new repository where to push the extracted code
-3.
+Using `git subtree` this can be done like so:
+1. Extract the folder and its commits into a new branch
+2. Create a new repository and push the extracted code there
+3. Remove the extracted folder from the source repository and replace it with a subtree dependency
 
 ### Extract a Folder into a new Branch
 
