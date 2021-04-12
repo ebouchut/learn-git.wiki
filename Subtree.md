@@ -12,7 +12,7 @@ Using `git subtree` this can be done like so:
 ### Extract a Folder into a new Branch
 
 First thing is to extract the *client* code in a new branch named for instance `client`.
-> The below command splits the `client/` folder in a `client` branch containing only the commits related to the `client/` folder.
+> The below command splits the `client/` folder in a `client` branch and replays there all the commits related to the `client/` folder.
 
 ```shell
 cd $DEV/client-server-repo
