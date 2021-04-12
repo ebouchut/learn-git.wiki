@@ -19,6 +19,10 @@ cd $DEV/client-server-repo
 git checkout master
 git subtree split --prefix=client -b client
 ```
+where:
+- `--prefix=client` denotes the folder to extract
+- `-b client` denotes a new branch in the current repository where to store the extracted folder/commits
+
 Let's now push the `client` branch to a new repository.
 
 ## Create a new Repository out of the Extracted Branch
