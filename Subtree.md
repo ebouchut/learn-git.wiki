@@ -60,8 +60,9 @@ git remote add client git@github.com:ebouchut/client-repo.git
 git subtree add --prefix=client client master
 ```
 where:
-- `--prefix=client` denotes the folder (where to bring back the subtree)
-- `master` denotes the branch to use (for the client code)
-- `client` denotes the name of the remote where to search for the `master` branch
+- `--prefix=client` defines the folder (where to bring back the subtree)
+- `client` denotes the name of the remote repository for the client project
+- `master` denotes the branch to use from the client remote
+
 
 TODO: See https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
