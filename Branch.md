@@ -572,6 +572,20 @@ In this cse, *rename the branch using its non ambiguous full name (the long ref 
 git branch -m refs/heads/origin/my_branch  my_branch
 ```
 
+Run a Dry-Run Merge
+--------------------
+Sometimes you need to check what a merge would do without really doing it.
+As `git merge` does not provide the usual `--dry-run` option, here is an alternative.
+
+```shell
+git merge --no-commit --no-ff my_branch
+
+# Now, check things are as expected
+git diff --cached
+
+# Abort the merge
+git merge --abort
+```
 
 
 Merge a branch without doing a git checkout beforehand
