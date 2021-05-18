@@ -1,5 +1,19 @@
-fatal: CRLF would be replaced by LF in file
---------------------------------------------
+core.autocrlf
+--------------
+
+- On **Windows**: **`git config --global core.autocrlf true`**
+
+When committing a text file to the repository git replaces `CR+LF` with `LF`. 
+When checking out a text file from the repository git replaces `LF` with `CR+LF`.
+ 
+- On **Linux** (or MacOS): **`git config --global core.autocrlf input`**
+
+When committing a text file to the repository git replaces `CR+LF` with `LF`. 
+When checking out a text file from the repository git does not do any replacement.
+
+
+Error fatal: CRLF would be replaced by LF
+-----------------------------------------
 
 When trying to add a file that contains `CR+LF` to the index (staging area), 
 git refuses to do it and displays this fatal error 
@@ -18,10 +32,12 @@ I add to the index a file with `CR+LF` (that comes from Windows) but git refuses
 Why this error?
 Git uses this fatal error message to inform us the file may be inconsistent once checked out from the repository because it won't contain the `CR+LF` it had initially but `LF` instead.
 
-The solution is to convert `CR+LF` to `LF` before adding this file to the index (aka. staging area).
+- solution 1) convert `CR+LF` to `LF` before adding this file to the index (aka. staging area) using `dos2unix`
+- solution 2) Set `core.safecrlf` to `warn` in order to transform the above error into a warning and allow the conversion to occur
+- Solution 3) Use a `.gitattributes` file to define the line-ending conversions. [Read more...](https://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/)
 
-Convert CR+LF into LF
----------------------
+Use dos2unix to Convert CR+LF into LF
+-------------------------------------
 
 Here is how to convert `CR+LF` into `LF` in a text file `file_with_crlf.txt` (before adding it to the index).
 
@@ -34,25 +50,13 @@ git add file_with_crlf.txt       # No fatal error this time
 where `-k` asks _dos2unix_ to keep the file dates unchanged
 
 
-core.autocrlf
---------------
-
-- On **Windows**: **`git config --global core.autocrlf true`**
-
-When committing a text file to the repository git replaces `CR+LF` with `LF`. 
-When checking out a text file from the repository git replaces `LF` with `CR+LF`.
- 
-- On **Linux** (or MacOS): **`git config --global core.autocrlf input`**
-
-When committing a text file to the repository git replaces `CR+LF` with `LF`. 
-When checking out a text file from the repository git does not do any replacement.
-
 core.safecrlf
 -------------
 
 When the value of `core.safecrlf` is either `true` or `warn`, Git checks if the conversion specified by `core.autocrlf` is not reversible:
 * if `true`, Git refuses to do the conversion (error) and prints an **error** message `Error: fatal: CRLF would be replaced by LF`.
 * if `warn`, Git does the conversion but only prints the above **warning** message. 
+
 
 Sources
 -------
