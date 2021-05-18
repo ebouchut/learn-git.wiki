@@ -14,11 +14,11 @@ FYI, I'm running git on MacOS and configured git like so `git config --global co
 which means that when I commit text files to the repository git converts `CR+LF` into `LF`.
 It however does not do this conversion the other way around (ie. when I check out files from the repository).
 
-I add to the index a file with `CR+LF` (that comes from Windows) but git refuses to do so because this operation cannot be reversed. Why?  When git stores this text file to the repository it replaces the `CR+LF` with `LF`, and this is perfectly fine. However when copying this file from the repository to the working directory (checking it out) it leaves `LF` unchanged and won't perform the opposite operation.
+I add to the index a file with `CR+LF` (that comes from Windows) but git refuses to do so because this operation cannot be reversed. Why?  When git stores this text file to the repository it replaces the `CR+LF` with `LF`, and this is perfectly fine. However, when copying this file from the repository to the working directory (checking it out) it leaves `LF` unchanged and won't perform the opposite operation.
 Why this error?
-Git uses this fatal error message to inform us the file may be inconsistent once checked out from the repository, because it won't contain the `CR+LF` it had initially but `LF` instead.
+Git uses this fatal error message to inform us the file may be inconsistent once checked out from the repository because it won't contain the `CR+LF` it had initially but `LF` instead.
 
-The solution is to convert `CR+LF` to `LF` before adding this file to the index.
+The solution is to convert `CR+LF` to `LF` before adding this file to the index (aka. staging area).
 
 Convert CR+LF into LF
 ---------------------
@@ -33,6 +33,7 @@ git add file_with_crlf.txt       # No fatal error this time
 
 where `-k` asks _dos2unix_ to keep the file dates unchanged
 
+
 core.autocrlf
 --------------
 
@@ -41,10 +42,17 @@ core.autocrlf
 When committing a text file to the repository git replaces `CR+LF` with `LF`. 
 When checking out a text file from the repository git replaces `LF` with `CR+LF`.
  
-- On **Linux**: **`git config --global core.autocrlf input`**
+- On **Linux** (or MacOS): **`git config --global core.autocrlf input`**
 
 When committing a text file to the repository git replaces `CR+LF` with `LF`. 
 When checking out a text file from the repository git does not do any replacement.
+
+core.safecrlf
+-------------
+
+When the value of `core.safecrlf` is either `true` or `warn`, Git checks if the conversion specified by `core.autocrlf` is not reversible:
+* if `true`, Git refuses to do the conversion (error) and prints an **error** message `Error: fatal: CRLF would be replaced by LF`.
+* if `warn`, Git does the conversion but only prints the above **warning** message. 
 
 Sources
 -------
