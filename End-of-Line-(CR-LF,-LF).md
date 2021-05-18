@@ -19,6 +19,8 @@ When trying to add a file that contains `CR+LF` to the index (staging area),
 git refuses to do it and displays this fatal error 
     `fatal: CRLF would be replaced by LF in file_with_crlf.txt`
 
+This is because of a Windows file containing `CR+LF` line-endings was added to working directory.
+
 ```Shell
 git add file_with_crlf.txt
 Error: fatal: CRLF would be replaced by LF in file_with_crlf.txt
