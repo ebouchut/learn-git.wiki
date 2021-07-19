@@ -5,6 +5,7 @@
 * [[Branch]]
 * [[Commit]]
 * [[Help]]
+* [[Index]]
 * [[Log]]
 * [[Remote]]
 * [[Submodule]]
