@@ -1,4 +1,4 @@
-### Show the content of the Index
+## Show the content of the Index
 
 ```shell
 git ls-files -stage
