@@ -76,7 +76,7 @@ Of course, each time you stash something else it is pushed downwards. Hence:
 - `stash@{1}` denotes the second to last stash created,
 - `stash@{2}` denotes the third to last stash created, and so on.
 
-A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output of the above `git show` command):
+A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output of the above `git show` command above):
 - **`stash@{0}^1`** denotes the **first** parent of the stash commit (`W`).  
  This was the current commit (`HEAD`) at the time of the stash.
 - **`stash@{0}^2`** denotes the **second** parent of the stash commit (`I`).  
