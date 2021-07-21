@@ -83,7 +83,7 @@ Each parent of the stash commit holds specific information **at the time the sta
   The _Index_ is aka. as the _staging area_. This is where the files you ad with `git add` are stored before they can be committed.
 - **`stash@{0}^3`** denotes the **third** parent (`U`)
   This commit contains the **untracked files** present in the working tree at the time of the stash.
-  `git stash` creates it only when you use the `-u` option.
+  `git stash` creates it only when you use the `-u` option.  
   An untracked file is a file git does not know yet. It is not under version control, hence not in the Index, nor in the repository.
 ```
                     o     stash@{0}  (stash commit)
