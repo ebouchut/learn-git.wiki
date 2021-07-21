@@ -102,10 +102,10 @@ stash@{0}^3     o   |   o stash@{0}^2  (I: Index state)
                          aeb70d4
 ```
 
-> Why do we need to dive deep in the inner workings of the system?
+> Why do we need to dive deep into the inner workings of the system?
 
-Because we need to know what is under the hood to be able to list and show the untracked files in a stash commit.
-Because up until version 2.32, git did not offer a simple way to do this and we needed to know the internals of git stash to find a workaround. You are now ready to understand the next paragraphs.
+Because up until version 2.32, git did not offer a simple way to list and show the untracked files in a stash commit.
+This is why we need to know what is the internals of `git stash` to do this. You are now ready to understand the next paragraphs.
 
 ### List untracked files in a stash
 
