@@ -91,14 +91,14 @@ The stash commit `stash@{0}` (`S`) is a merge commit that also contains the trac
 
 ```
                     o     stash@{0}  
-                   /|\    (S: stash commit = merge + changed tracked files in the working dir)
+                   /|\    (W: stash commit = merge + changed tracked files in the working dir)
                   / | \   117aaf2
                  /  |  \
 stash@{0}^3     o   |   o stash@{0}^2  (I: Index state)
 (U: Untracked files)|   | fb98a74
  7528cdc            |  /
                     | /      
-               HEAD o    stash@{0}^1 (W: Current Commit at the time of the stash)
+               HEAD o    stash@{0}^1 (S: Current Commit at the time of the stash)
                          aeb70d4
 ```
 
