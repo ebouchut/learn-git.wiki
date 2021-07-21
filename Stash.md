@@ -108,6 +108,7 @@ Because we need to know what is under the hood to be able to list and show the u
 Because up until version 2.32, git did not offer a simple way to do this and we needed to know the internals of git stash to find a workaround. You are now ready to understand the next paragraphs.
 
 ### List untracked files in a stash
+
 Here is how to list the name of untracked files in a stash commit.
 
 From [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30) onwards `git show` now has the `--only-untracked` option to list the untracked files of a stash.
@@ -116,14 +117,36 @@ From [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/Re
 git stash show --only-untracked --name-only 'stash@{0}'
 ```
 
-Before git version 2.32, we can use instead the following 2 alternatives:
+Before git version 2.32, we can use instead one of the following 2 alternatives:
 
 ```Shell
 git show --name-only 'stash@{0}^3:'
 ```
+Please note the colon sign (`:`) at the end.
 
 ```Shell
 git ls-tree -r 'stash@{0}^3' --name-only
+```
+
+
+### Content of untracked files in a stash
+
+Here is how to view the content of the untracked files in a stash commit.
+
+From [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30) onwards you can use the  `--only-untracked` option of `git show`.
+
+```Shell
+git stash show --only-untracked 'stash@{0}'
+```
+
+Before git version 2.32, we can use instead one of the following 2 alternatives:
+
+```Shell
+git show 'stash@{0}^3'
+```
+
+```Shell
+git log -p 'stash@{0}^3'
 ```
 
 
