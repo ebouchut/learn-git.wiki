@@ -118,6 +118,6 @@ git ls-tree -r 'stash@{0}^3' --name-only
 
 And since [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30), the `git show` subcommand offers the `--only-untracked` option to list the untracked files of a stash commit.
 ```Shell
-git show --only-untracked --name-status 'stash@{0}'
+git stash show --only-untracked --name-only 'stash@{0}'
 ```
 
