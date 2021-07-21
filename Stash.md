@@ -71,13 +71,14 @@ committer Eric Bouchut <ebouchut@gmail.com> 1549981976 +0100
 
 When adding a stash, git creates a *stash commit*, pushes it on top of the stash stack.
 This shifts existing stash entries downwards (if any).
-The reference **`stash@{0}`** always denotes the **top of the stash stack** (ie. its most recent entry).
-Of course, each time you stash something else it is pushed downwards. Hence:
+The reference **`stash@{0}`** always denotes the **top of the stash stack**.
+Each time you stash something else it is pushed downwards, hence:
+- `stash@{0}` denotes the most recent stash created,
 - `stash@{1}` denotes the second to last stash created,
 - `stash@{2}` denotes the third to last stash created, and so on.
 
 A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output of the above `git show` command above):
-- **`stash@{0}^1`** denotes the **first** parent of the stash commit (`W`).  
+- **`stash@{0}^1`** denotes the **first** parent of the stash commit (`S`).  
  This was the current commit (`HEAD`) at the time of the stash.
 - **`stash@{0}^2`** denotes the **second** parent of the stash commit (`I`).  
   It is a commit with the changesets present in the **Index** at the time of the stash.  
@@ -87,7 +88,7 @@ A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output
   `git stash` creates it only when you use the `-u` option.  
   An untracked file is a file git does not know yet. It is not under version control, hence not in the Index, nor in the repository.
 
-The stash commit `stash@{0}` (`S`) is a merge commit that also contains the tracked files of the working dir that were modified at the time of the stash.
+The stash commit `stash@{0}` (`W`) is a merge commit that also contains the tracked files of the working dir that were modified at the time of the stash.
 
 ```
                     o     stash@{0}  
