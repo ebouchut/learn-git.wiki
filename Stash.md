@@ -3,10 +3,10 @@ Keep files aside (stash)
 -------------------------
 
 Say you want to set aside your current work in order to fix a bug, or jump on another branch temporarily then come back to what you were doing later on.
-The stash git subcommand offers you  way to keep aside the files of the working area.
+The stash git subcommand offers you a way to keep aside the files of the working area.
 
 In the example below, my repository is _dirty_. 
-There are two files that I'm currently working on `README.md` (tracked ie. under version control) and `LICENSE.md` (which is fresh new, not under version that is an untracked file). 
+There are two files that I'm currently working on `README.md` (tracked ie. under version control) and `LICENSE.md` (which is fresh new, not under version control that is an untracked file). 
 
 ```shell
 git status
@@ -40,7 +40,7 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 ```
 
-If instead I want to stash both tracked and untracked files, that is all my current work in progress (both `README.md` and `LICENSE.md`) I need to use the `-u` flag, like so:
+If instead, I want to stash both tracked and untracked files, that is all my current work in progress (both `README.md` and `LICENSE.md`) I need to use the `-u` flag, like so:
 ```shell
 $ git stash -u
 
@@ -70,12 +70,13 @@ committer Eric Bouchut <ebouchut@gmail.com> 1549981976 +0100
 ```
 
 When adding a stash, git creates a *stash commit*, pushes it on top of the stash stack.
-This shifts existing stash entries downwards.
+This shifts existing stash entries downwards (if any).
 The reference **`stash@{0}`** always denotes the **top of the stash stack** (ie. its most recent entry).
-Of course, each time you stash something else it is pushed downwards, `stash@{1}`, `stash@{2}`, and so on.
+Of course, each time you stash something else it is pushed downwards. Hence:
+- `stash@{1}` denotes the second to last stash created,
+- `stash@{2}` denotes the third to last stash created, and so on.
 
-A **stash commit** is a **merge commit** with **2 or 3 parents** in the output of the above `git show` command.
-Each parent of the stash commit holds specific information **at the time the stash was created**.:
+A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output of the above `git show` command):
 - **`stash@{0}^1`** denotes the **first** parent of the stash commit (`W`).  
  This was the current commit (`HEAD`) at the time of the stash.
 - **`stash@{0}^2`** denotes the **second** parent of the stash commit (`I`).  
@@ -86,33 +87,42 @@ Each parent of the stash commit holds specific information **at the time the sta
   `git stash` creates it only when you use the `-u` option.  
   An untracked file is a file git does not know yet. It is not under version control, hence not in the Index, nor in the repository.
 ```
-                    o     stash@{0}  (stash commit)
-                   /|\    (W: modified tracked files from the working dir)
+
+The stash commit `stash@{0}` (`S`) is a merge commit that also contains the tracked files of the working dir that were modified at the time of the stash.
+
+                    o     stash@{0}  
+                   /|\    (S: stash commit = merge + changed tracked files in the working dir)
                   / | \   117aaf2
                  /  |  \
-stash@{0}^3     o   |   o stash@{0}^2  (Index state)
-(Untracked files)   |   | fb98a74
+stash@{0}^3     o   |   o stash@{0}^2  (I: Index state)
+(U: Untracked files)   |   | fb98a74
  7528cdc            |  /
                     | /      
-               HEAD o    stash@{0}^1 (Current Commit at the time of the stash)
+               HEAD o    stash@{0}^1 (W: Current Commit at the time of the stash)
                          aeb70d4
 ```
 
+> Why do we need to dive deep in the inner workings of the system?
+Because we need to know what is under the hood to be able to list and show the untracked files in a stash commit.
+Because up until version 2.32, git did not offer a simple way to do this and we needed to know the internals of git stash to find a workaround. You are now ready to understand the next paragraphs.
+
 ### List untracked files in a stash
-
-Before git version 2.32, you can use the following 2 options:
-
-```Shell
-git show --name-status 'stash@{0}^3:'
-```
-
-```Shell
-git ls-tree -r 'stash@{0}^3' --name-only
-```
+Here is how to list the name of untracked files in a stash commit.
 
 From [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30) onwards `git show` now has the `--only-untracked` option to list the untracked files of a stash.
 
 ```Shell
 git stash show --only-untracked --name-only 'stash@{0}'
 ```
+
+Before git version 2.32, we can use instead the following 2 alternatives:
+
+```Shell
+git show --name-only 'stash@{0}^3:'
+```
+
+```Shell
+git ls-tree -r 'stash@{0}^3' --name-only
+```
+
 
