@@ -50,7 +50,6 @@ On branch master
 Your branch is up-to-date with 'origin/master'.
 nothing to commit, working directory clean
 ```
-Long story short, use `-u` not to forget to stash untracked files.
 
 ### What is in a stash?
 
@@ -71,27 +70,27 @@ committer Eric Bouchut <ebouchut@gmail.com> 1549981976 +0100
 ```
 
 When adding a stash, git creates a *stash commit*, pushes it on top of the stash stack.
-The reference **`stash@{0}`** denotes the **top of the stash stack** (ie. its most recent entry).
-Of course each time you stash something else it is pushed downwards, `stash@{1}`, `stash@{2}` and so on.
+This shifts existing stash entries downwards.
+The reference **`stash@{0}`** always denotes the **top of the stash stack** (ie. its most recent entry).
+Of course, each time you stash something else it is pushed downwards, `stash@{1}`, `stash@{2}`, and so on.
 
-A stash commit has **3 parents** (let's call them `W`,`I` and `U` for now). 
-You can take a look at the  parents in the above example  (`git show command`).
-Each one holds a specific information **at the time the stash was created**.
-
-As the order the parents matters I use this mnemonic to remember which is which  
->  WIU = "Where Is this Untracked file?"
+A stash commit is a merge commit with **3 parents** (let's call them `W`, `I`, and `U` for now). 
+You can take a look at the parents in the output of the above `git show` command.
+Each one holds specific information **at the time the stash was created**.
 
 where:
-- `W` = **Working Dir** reference (no commit here)  
- **`stash@{0}^1`**  
- The **first** parent was the `HEAD` of the working tree.
+- `W` = **Working Dir** reference.  
+ The **`stash@{0}^1`**  reference denotes the **first** parent of the stash commit.  
+ This was the current commit (`HEAD`) at the time of the stash.
 - `I` = **Index** commit:  
-  **`stash@{0}^2`**  
-  The **second** parent recorded holds the state of the index (aka. _staging area_, ie. where the files you `git add` are stored).
+  The **`stash@{0}^2`**  revision is the **second** parent of the stash commit.  
+  It is a commit with the change sets present in the Index at the time of the stash.  
+  The _Index_ is aka. as the _staging area_. This is where the files you `git add` are stored before they can be committed.
 - `U` = **Untracked** Files:  
-  **`stash@{0}^3`**   
-  The **third** parent recorded the state of untracked files in the working tree (if you used `git stash -u`).
-
+  The revision **`stash@{0}^3`** denotes the **third** parent.
+  This is a commit with the untracked files present in the working tree at the of the stash.
+  It is created only when you use `git stash` with the `-u` option.
+  The untracked files are files that git does not know yet (ie. not under version control) not in the Index, nor in the repository.
 ```
                     o     stash@{0}  (stash commit)
                    /|\
