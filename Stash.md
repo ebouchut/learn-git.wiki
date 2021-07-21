@@ -86,10 +86,10 @@ A **stash commit** is a **merge commit** with **2 or 3 parents** (See the output
   This commit contains the **untracked files** present in the working tree at the time of the stash.
   `git stash` creates it only when you use the `-u` option.  
   An untracked file is a file git does not know yet. It is not under version control, hence not in the Index, nor in the repository.
-```
 
 The stash commit `stash@{0}` (`S`) is a merge commit that also contains the tracked files of the working dir that were modified at the time of the stash.
 
+```
                     o     stash@{0}  
                    /|\    (S: stash commit = merge + changed tracked files in the working dir)
                   / | \   117aaf2
@@ -103,6 +103,7 @@ stash@{0}^3     o   |   o stash@{0}^2  (I: Index state)
 ```
 
 > Why do we need to dive deep in the inner workings of the system?
+
 Because we need to know what is under the hood to be able to list and show the untracked files in a stash commit.
 Because up until version 2.32, git did not offer a simple way to do this and we needed to know the internals of git stash to find a workaround. You are now ready to understand the next paragraphs.
 
