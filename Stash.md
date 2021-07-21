@@ -106,7 +106,7 @@ stash@{0}^3      o  |  o stash@{0}^2  (Index state)
 
 ### List untracked files in a stash
 
-Cf. section above for details.
+Before git version 2.32, you can use the following 2 options:
 
 ```Shell
 git show --name-status 'stash@{0}^3:'
@@ -116,7 +116,8 @@ git show --name-status 'stash@{0}^3:'
 git ls-tree -r 'stash@{0}^3' --name-only
 ```
 
-And since [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30), the `git show` subcommand offers the `--only-untracked` option to list the untracked files of a stash commit.
+From [git version 2.32](https://github.com/git/git/blob/v2.32.0/Documentation/RelNotes/2.32.0.txt#L30) onwards `git show` now has the `--only-untracked` option to list the untracked files of a stash.
+
 ```Shell
 git stash show --only-untracked --name-only 'stash@{0}'
 ```
