@@ -33,7 +33,7 @@ Videos
 * [Git and Github Concepts](https://www.youtube.com/watch?v=vR-y_2zWrIE&list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF) by FreeCodeCamp
 * Video Courses
     * [Udacity - How to Use Git and Github](https://www.class-central.com/mooc/2661/udacity-how-to-use-git-and-github)
-    * [How to contribute to an opensource project on Github](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) by [Kent C. Dodds](https://kentcdodds.com/)
+    * [How to contribute to an open source project on Github](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github) by [Kent C. Dodds](https://kentcdodds.com/)
     * [Practical Git For Everyday Professional Use](https://egghead.io/courses/practical-git-for-everyday-professional-use) by [Trevor Miller](https://github.com/trevordmiller)
 * Git Internals
     * [Introduction to Git - talk by Scott Chacon](https://www.youtube.com/watch?v=xbLVvrb2-fY)
