@@ -36,6 +36,7 @@ Videos
 * Git Internals
     * [Introduction to Git - talk by Scott Chacon](https://www.youtube.com/watch?v=xbLVvrb2-fY)
     * [Dissecting Git Guts - Melissa Xie](https://www.youtube.com/watch?v=Y2Msq90ZknI) ⭐️
+    * [Git Stash Internals](https://ericbouchut.com/2021/07/22/git-stash-internals/)
 
 Mailing-Lists
 ----
