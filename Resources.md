@@ -4,7 +4,7 @@ Git Resources
 Links
 -----
 
-* [How to get better with Git](https://www.anavela.dev/how-to-get-better-with-git)
+* [How to get better with Git](https://www.anavela.dev/how-to-get-better-with-git) ⭐️ A bunch of good resources
 * [Git Flight Rules](https://github.com/k88hudson/git-flight-rules) Solutions to common problems with git.
 * Git for **Visual** Learners
     * [Git Resources for Visual Learners](https://changelog.com/posts/git-resources-for-visual-learners)  ⭐️
