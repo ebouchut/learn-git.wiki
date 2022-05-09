@@ -335,6 +335,16 @@ git log 1.7.0.22..master
 #   git log master --not 1.7.0.22
 ```
 
+List all Commits from a Merged Branch
+---------------
+
+Here is how to get all the commits from the `feature/123` branch that was merged in `master`.
+Assuming the SHA1 of the merge commit is `abc`.
+
+```Shell
+git log abc^-
+```
+
 ## List files in the repository 
 
 ### List files in in the current branch
