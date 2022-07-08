@@ -22,11 +22,15 @@ In order to transform a long SHA1 into a short one, we can use cut like so:
 ```Shell
 # Long SHA1
 git rev-parse master
-  242d362cf1b5ccce4be5e23e10f1fa3474cdf828
+242d362cf1b5ccce4be5e23e10f1fa3474cdf828
+
+# Short SHA1
+git rev-parse --short master
+242d362
 
 # Short SHA1
 git rev-parse master | cut -c 1-7
-  242d362
+242d362
 ```
 This example displays the long and short version of the SHA1 of the local `master`branch.
 
