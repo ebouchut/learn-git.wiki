@@ -567,7 +567,7 @@ git branch my_branch origin/my_branch
 
 * You have commits on the branch that are not yet pushed to `origin`
 
-In this cse, *rename the branch using its non ambiguous full name (the long ref name: `refs/heads/origin/my_branch`)
+In this case, rename the branch using its non ambiguous full name (the long ref name: `refs/heads/origin/my_branch`)
 ```shell
 git branch -m refs/heads/origin/my_branch  my_branch
 ```
