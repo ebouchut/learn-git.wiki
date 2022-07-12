@@ -517,7 +517,7 @@ Git finds a local branch named `origin/my_branch` which is an **ambiguous** name
 I found 2 ways to find to spot the problem:
 
 * branch -lvv
-* git for-each-ref
+* git show-ref
 
 ```shell
 git branch -lvv  # Output: branch_name SHA-1 [tracked_remote_branch] latest_commit_message 
