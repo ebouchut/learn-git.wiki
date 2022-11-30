@@ -413,6 +413,10 @@ Create an empty commit
 git commit  -m "Description" --allow-empty
 ```
 
+Making the very first commit an empty one may prove to be helpful should you need to amend/rebase the second commit.
+Without an empty commit you simply cannot do it.
+I often use this trick when creating the git repository of a Rails app where the message of the first/empty commit holds a short description of what the App is about.
+
 Find the SHA1 of the Tree of a Commit
 -------------------------------------
 
