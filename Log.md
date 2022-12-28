@@ -415,10 +415,15 @@ git rev-parse --show-toplevel
 List the root commit
 ----------------------
 
+Log the very first commit of the current branch:
 ```Shell
 git log --max-parents=0
 ```
 
+Display the SA1 of the very first commit:
+```shell
+git log --max-parents=0 --format=%H
+```
 
 List the commits of a deleted file
 ----------------------------------
