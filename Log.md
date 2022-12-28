@@ -420,7 +420,7 @@ Log the very first commit of the current branch:
 git log --max-parents=0
 ```
 
-Display the SA1 of the very first commit:
+Display the SHA1 of the very first commit:
 ```shell
 git log --max-parents=0 --format=%H
 ```
