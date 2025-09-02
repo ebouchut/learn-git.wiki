@@ -257,7 +257,7 @@ It is based on the alias `plog` (see "Pretty Log" above), so if you have not alr
 
 ```shell
 # One time configuration
-git config --global alias.today `!git plog --since "one week ago" --author="$(git config user.name) <$(git config user.email)>"'
+git config --global alias.week `!git plog --since "one week ago" --author="$(git config user.name) <$(git config user.email)>"'
 ```
 
 You can then use it like so.
